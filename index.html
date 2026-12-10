@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tawhid Rahman &mdash; AI Architecture &amp; Enterprise Automation</title>
-<meta name="description" content="Tawhid Rahman designs and builds AI-powered operational automation systems for enterprises. CEO of Softograph. Architecture references, diagnostic methodologies, and frameworks.">
+<title>Tawhid Rahman | AI systems architect</title>
+<meta name="description" content="Tawhid Rahman designs and builds AI systems that work in production. Architecture references, data analysis and interactive visual stories.">
 <meta name="author" content="Tawhid Rahman">
-<meta property="og:title" content="Tawhid Rahman — AI Architecture & Enterprise Automation">
-<meta property="og:description" content="Architecture references, diagnostic methodologies, and frameworks for building AI-powered operational automation systems.">
+<meta property="og:title" content="Tawhid Rahman | AI systems architect">
+<meta property="og:description" content="Tawhid Rahman designs and builds AI systems that work in production. Architecture references, data analysis and interactive visual stories.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rahman-tawhid.github.io/">
 <meta property="og:image" content="https://rahman-tawhid.github.io/assets/og.png">
@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/home.js" defer></script>
 </head>
 <body>
 
@@ -49,58 +50,71 @@
 
   <section class="home-hero dots">
     <div>
-      <h1>Building AI systems that run companies.</h1>
-      <p class="lead">I design and build AI-powered operational automation for enterprises, and I run it on my own company first. The work below documents the architecture, the failures behind each rule, and the patterns that held up.</p>
-      <div class="facts"><span><b>Founder &amp; CEO</b>, Softograph</span><span>Since <b>2012</b></span><span><b>13</b> published references</span></div>
+      <p class="eyebrow">Tawhid Rahman &middot; AI systems architect</p>
+      <h1>I design and build AI systems that work in production.</h1>
+      <p class="lead">Agent runtimes, governed memory and orchestration, built hands-on and run in production at <a href="https://softograph.com/">Softograph</a>, the software company I founded in 2012. This site documents the architecture, the analysis behind it, and a set of interactive visual stories.</p>
+      <nav class="focus" aria-label="Areas of work"><a href="#architecture">Systems architecture</a><a href="#analysis">Data science</a><a href="#visual-stories">Visual explanation</a></nav>
       <div class="home-links"><a class="primary" href="#work">Read the work</a><a href="mailto:tawhid@softograph.com">Get in touch</a></div>
     </div>
     <div class="photo-frame"><img src="/assets/portrait.jpg" width="805" height="1000" alt="Tawhid Rahman"></div>
   </section>
 
   <section id="work">
-    <a class="feat-card" href="/work/governed-agent-memory.html">
-      <div class="feat-text">
-        <span class="kind">Start here &middot; Systems architecture</span>
-        <h2>Governed Memory for Multi-Agent Systems</h2>
-        <p>A three-tier state architecture for keeping eight AI agent contexts consistent with no single writer and no transactions. Schemas, a promotion state machine, tombstone write-sets, and the failure behind each rule.</p>
-        <span class="meta">2026 &middot; ~16 min read</span>
-      </div>
-      <div class="feat-art"><svg aria-hidden="true"><use href="#g-stack"/></svg></div>
-    </a>
+    <div class="filters" role="group" aria-label="Filter the work by category" hidden>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="architecture" aria-pressed="false">Architecture<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="methods" aria-pressed="false">Methods<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="analysis" aria-pressed="false">Analysis<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="visual-stories" aria-pressed="false">Visual stories<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="essays" aria-pressed="false">Essays<span class="n"></span></button>
+    </div>
+    <p class="sr-only" id="filter-status" role="status"></p>
+    <div id="architecture">
+      <a class="feat-card" data-cat="architecture" data-date="2026-09" href="/work/governed-agent-memory.html">
+        <div class="feat-text">
+          <span class="kind">Start here &middot; Systems architecture</span>
+          <h2>Governed Memory for Multi-Agent Systems</h2>
+          <p>A three-tier state architecture for keeping eight AI agent contexts consistent with no single writer and no transactions. Schemas, a promotion state machine, tombstone write-sets, and the failure behind each rule.</p>
+          <span class="meta">Sep 2026 &middot; ~16 min read</span>
+        </div>
+        <div class="feat-art"><svg aria-hidden="true"><use href="#g-stack"/></svg></div>
+      </a>
+    </div>
   </section>
 
   <section class="shelf" id="systems">
     <div class="shelf-head"><h2>More systems architecture</h2><p class="shelf-note">How the systems are built, with diagrams and schemas</p></div>
     <div class="grid two">
-      <a class="item wide" href="/work/loop-graph-runtime.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-graph"/></svg></div><div class="body"><span class="kind">Build reference</span><h3>Building a Loop and Graph Runtime for Agents</h3><p>How a linear agent runner became a loop and graph runtime. Harness, verifier, loop, graph, registry, planner and autonomy ledger, in build order, with the question each layer had to settle and the alternatives set aside.</p><span class="meta">2026 &middot; ~24 min read</span></div></a>
-      <a class="item" href="/work/continuum.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-layers"/></svg></div><div class="body"><span class="kind">Architecture reference</span><h3>Continuum</h3><p>A skill-based AI automation architecture that decomposes business operations into composable, orchestrated workflows. Four layers (Skills, Agents, Workflows, Intelligence) running a company.</p><span class="meta">2026 &middot; ~18 min read</span></div></a>
-      <a class="item" href="/work/portable-ai-orchestration.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-nodes"/></svg></div><div class="body"><span class="kind">Cross-industry architecture</span><h3>Portable AI Orchestration</h3><p>How one composition architecture adapts across industries. The methodology for isolating domain knowledge from the orchestration substrate, and what changes when the vertical changes.</p><span class="meta">2026 &middot; ~20 min read</span></div></a>
+      <a class="item wide" data-cat="architecture" data-date="2026-09" href="/work/loop-graph-runtime.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-graph"/></svg></div><div class="body"><span class="kind">Build reference</span><h3>Building a Loop and Graph Runtime for Agents</h3><p>How a linear agent runner became a loop and graph runtime. Harness, verifier, loop, graph, registry, planner and autonomy ledger, in build order, with the question each layer had to settle and the alternatives set aside.</p><span class="meta">Sep 2026 &middot; ~24 min read</span></div></a>
+      <a class="item" data-cat="architecture" data-date="2026-06" href="/work/portable-ai-orchestration.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-nodes"/></svg></div><div class="body"><span class="kind">Architecture reference</span><h3>Portable AI Orchestration</h3><p>How one composition architecture adapts across industries. The methodology for isolating domain knowledge from the orchestration substrate, and what changes when the vertical changes.</p><span class="meta">Jun 2026 &middot; ~20 min read</span></div></a>
+      <a class="item" data-cat="architecture" data-date="2026-05" href="/work/continuum.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-layers"/></svg></div><div class="body"><span class="kind">Architecture reference</span><h3>Continuum</h3><p>A skill-based AI automation architecture that decomposes business operations into composable, orchestrated workflows. Four layers (Skills, Agents, Workflows, Intelligence) running a company.</p><span class="meta">May 2026 &middot; ~18 min read</span></div></a>
+      <a class="item wide" data-cat="essays" data-date="2026-06" id="essays" href="/work/reasoning-topology.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-loop"/></svg></div><div class="body"><span class="kind">Essay</span><h3>The Reasoning Topology</h3><p>What sits above the loop. AI engineering cycled through four paradigm shifts in eighteen months (discipline, harness, loop), and each one exposed a ceiling the previous layer couldn&rsquo;t reach. The coordination layer where loops interact doesn&rsquo;t have a name yet.</p><span class="meta">Jun 2026 &middot; ~10 min read</span></div></a>
     </div>
   </section>
 
   <section class="shelf" id="methods">
     <div class="shelf-head"><h2>Methods and frameworks</h2><p class="shelf-note">How to assess and sequence the work</p></div>
     <div class="grid two">
-      <a class="item" href="/work/ai-composition-architecture.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-layers"/></svg></div><div class="body"><span class="kind">Diagnostic methodology</span><h3>AI Composition Architecture</h3><p>The methodology for evaluating whether an organisation&rsquo;s operations are composition-ready. Where human-judgment boundaries belong, why most orchestration fails, and what the diagnostic looks like before any tool is touched.</p><span class="meta">2026 &middot; ~20 min read</span></div></a>
-      <a class="item" href="/work/ai-agent-build-gradient.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-steps"/></svg></div><div class="body"><span class="kind">Maturity framework</span><h3>The AI Agent Build Gradient</h3><p>From first skill to autonomous operation. The decision gates between stages, the failure modes at each transition, and how build sequence determines whether a system compounds or collapses.</p><span class="meta">2026 &middot; ~22 min read</span></div></a>
+      <a class="item" data-cat="methods" data-date="2026-06" href="/work/ai-composition-architecture.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-layers"/></svg></div><div class="body"><span class="kind">Diagnostic methodology</span><h3>AI Composition Architecture</h3><p>The methodology for evaluating whether an organisation&rsquo;s operations are composition-ready. Where human-judgment boundaries belong, why most orchestration fails, and what the diagnostic looks like before any tool is touched.</p><span class="meta">Jun 2026 &middot; ~20 min read</span></div></a>
+      <a class="item" data-cat="methods" data-date="2026-06" href="/work/ai-agent-build-gradient.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-steps"/></svg></div><div class="body"><span class="kind">Maturity framework</span><h3>The AI Agent Build Gradient</h3><p>From first skill to autonomous operation. The decision gates between stages, the failure modes at each transition, and how build sequence determines whether a system compounds or collapses.</p><span class="meta">Jun 2026 &middot; ~22 min read</span></div></a>
     </div>
   </section>
 
-  <section class="shelf" id="data">
-    <div class="shelf-head"><h2>Data science and visualization</h2><p class="shelf-note">Analysis on real data, and interactive presentation</p></div>
+  <section class="shelf" id="analysis">
+    <div class="shelf-head"><h2>Data science</h2><p class="shelf-note">Analysis on real data</p></div>
     <div class="grid two">
-      <a class="item wide" href="/work/agent-readiness-commercial-web.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-agent"/></svg></div><div class="body"><span class="kind">Original analysis</span><h3>Agent Readiness on the Commercial Web</h3><p>A probe of 369 B2B software websites for the signals AI agents read, against Cloudflare Radar&rsquo;s scan of the popular web. Where the sites are ready, a website builder, a CDN switch or a docs host usually made them so, and those defaults now speak for the company.</p><span class="meta">2026 &middot; ~10 min read</span></div></a>
-      <a class="item" href="/work/knowledge-graph-network-analysis.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-net"/></svg></div><div class="body"><span class="kind">Network analysis</span><h3>Network Analysis of a Personal Knowledge Graph</h3><p>1,426 Obsidian notes parsed into a typed graph, projected, partitioned with Leiden and tested against a bipartite null model. Fourteen clusters of ideas, Guimer&agrave;-Amaral roles, an interactive map, and a learned decision tree for which notes get promoted.</p><span class="meta">2026 &middot; ~24 min read &middot; Interactive</span></div></a>
-      <a class="item" href="/work/putting-a-price-on-ai-mistakes.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-threshold"/></svg></div><div class="body"><span class="kind">Decision analysis</span><h3>Putting a Price on AI Mistakes</h3><p>Why the most accurate classifier is often not the most profitable one. A churn model on 7,043 public customer records, the four outcomes priced in dollars, and the break-even threshold that moved net value by 22% while accuracy fell 11 points.</p><span class="meta">2026 &middot; ~9 min read</span></div></a>
-      <a class="item" href="/earth-history/"><div class="thumb"><svg aria-hidden="true"><use href="#g-globe"/></svg></div><div class="body"><span class="kind">Interactive visualization</span><h3>Earth History</h3><p>An experimental interactive visualization for effective communication and data presentation. 4.5 billion years of palaeogeography, climate and biosphere on a single scrubbable timeline, without flattening the data behind it.</p><span class="meta">2026 &middot; Interactive</span></div></a>      <a class="item" href="/shannon-game/"><div class="thumb"><svg aria-hidden="true"><use href="#g-guess"/></svg></div><div class="body"><span class="kind">Interactive visualization</span><h3>Shannon Game</h3><p>Claude Shannon&rsquo;s 1951 guessing game, rebuilt as an interactive story about the entropy of English. Guess a hidden text letter by letter, get your own estimate in bits per letter, and compare it with Shannon&rsquo;s and with two later experiments.</p><span class="meta">2026 &middot; Interactive</span></div></a>
-      <a class="item" href="/six-core-concepts/"><div class="thumb"><svg aria-hidden="true"><use href="#g-line"/></svg></div><div class="body"><span class="kind">Interactive visualization</span><h3>The Six Core Concepts of Mathematics, Visualized</h3><p>Numbers, algebra, geometry, probability, analysis and dynamics in 79 short steps for readers aged 12 to 16, each one something to drag, tap or guess. Measure the Earth with Eratosthenes&rsquo; two shadows, watch a traffic jam form on a ring road with no accident behind it, and follow the Adriatic fish catch that led Vito Volterra to his predator and prey rule. Every number on screen is cited.</p><span class="meta">2026 &middot; Interactive</span></div></a>
+      <a class="item wide" data-cat="analysis" data-date="2026-12" href="/work/agent-readiness-commercial-web.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-agent"/></svg></div><div class="body"><span class="kind">Original analysis</span><h3>Agent Readiness on the Commercial Web</h3><p>A probe of 369 B2B software websites for the signals AI agents read, against Cloudflare Radar&rsquo;s scan of the popular web. Where the sites are ready, a website builder, a CDN switch or a docs host usually made them so, and those defaults now speak for the company.</p><span class="meta">Dec 2026 &middot; ~10 min read</span></div></a>
+      <a class="item" data-cat="analysis" data-date="2026-09" href="/work/knowledge-graph-network-analysis.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-net"/></svg></div><div class="body"><span class="kind">Network analysis</span><h3>Network Analysis of a Personal Knowledge Graph</h3><p>1,426 Obsidian notes parsed into a typed graph, projected, partitioned with Leiden and tested against a bipartite null model. Fourteen clusters of ideas, Guimer&agrave;-Amaral roles, an interactive map, and a learned decision tree for which notes get promoted.</p><span class="meta">Sep 2026 &middot; ~24 min read &middot; Interactive</span></div></a>
+      <a class="item" data-cat="analysis" data-date="2026-09" href="/work/putting-a-price-on-ai-mistakes.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-threshold"/></svg></div><div class="body"><span class="kind">Decision analysis</span><h3>Putting a Price on AI Mistakes</h3><p>Why the most accurate classifier is often not the most profitable one. A churn model on 7,043 public customer records, the four outcomes priced in dollars, and the break-even threshold that moved net value by 22% while accuracy fell 11 points.</p><span class="meta">Sep 2026 &middot; ~9 min read</span></div></a>
     </div>
   </section>
 
-  <section class="shelf" id="essays">
-    <div class="shelf-head"><h2>Essays</h2><p class="shelf-note">Arguments about where the field is heading</p></div>
-    <div class="grid two">
-      <a class="item wide" href="/work/reasoning-topology.html"><div class="thumb"><svg aria-hidden="true"><use href="#g-loop"/></svg></div><div class="body"><span class="kind">Thought leadership</span><h3>The Reasoning Topology</h3><p>What sits above the loop. AI engineering cycled through four paradigm shifts in eighteen months (discipline, harness, loop), and each one exposed a ceiling the previous layer couldn&rsquo;t reach. The coordination layer where loops interact doesn&rsquo;t have a name yet.</p><span class="meta">2026 &middot; ~10 min read</span></div></a>
+  <section class="shelf" id="visual-stories">
+    <div class="shelf-head"><h2>Visual stories</h2><p class="shelf-note">Interactive explanations of science and mathematics</p></div>
+    <div class="grid">
+      <a class="item" data-cat="visual-stories" data-date="2026-12-10" href="/six-core-concepts/"><div class="thumb"><svg aria-hidden="true"><use href="#g-line"/></svg></div><div class="body"><span class="kind">Mathematics</span><h3>The Six Core Concepts of Mathematics, Visualized</h3><p>Numbers, algebra, geometry, probability, analysis and dynamics in 79 short steps for readers aged 12 to 16, each one something to drag, tap or guess. Every number on screen is cited.</p><span class="meta">Dec 2026 &middot; Interactive</span></div></a>
+      <a class="item" data-cat="visual-stories" data-date="2026-11" href="/shannon-game/"><div class="thumb"><svg aria-hidden="true"><use href="#g-guess"/></svg></div><div class="body"><span class="kind">Information theory</span><h3>Shannon Game</h3><p>Claude Shannon&rsquo;s 1951 guessing game, rebuilt as an interactive story about the entropy of English. Guess a hidden text letter by letter, get your own estimate in bits per letter, and compare it with Shannon&rsquo;s and with two later experiments.</p><span class="meta">Nov 2026 &middot; Interactive</span></div></a>
+      <a class="item" data-cat="visual-stories" data-date="2026-09" href="/earth-history/"><div class="thumb"><svg aria-hidden="true"><use href="#g-globe"/></svg></div><div class="body"><span class="kind">Earth science</span><h3>Earth History</h3><p>4.5 billion years of palaeogeography, climate and biosphere on a single scrubbable timeline, without flattening the data behind it.</p><span class="meta">Sep 2026 &middot; Interactive</span></div></a>
     </div>
   </section>
 
