@@ -8,7 +8,7 @@
 <meta name="author" content="Tawhid Rahman">
 <meta name="keywords" content="AI systems, exit criteria, acceptance tests, work in progress, Little's law, personal AI assistant, refinement">
 <meta property="og:title" content="Exit Criteria for Refining a Personal AI System">
-<meta property="og:description" content="Engineering a Personal AI Chief of Staff, Part 1 of 8. Exit tests, refinement windows, a fixed order and a cap on open work, and what happened in the first three weeks.">
+<meta property="og:description" content="Engineering a Personal AI Chief of Staff, Part 1 of 9. Exit tests, refinement windows, a fixed order and a cap on open work, and what happened in the first three weeks.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://rahman-tawhid.github.io/work/exit-criteria-refining-personal-ai-system.html">
 <meta property="og:image" content="https://rahman-tawhid.github.io/assets/og.png">
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
-<style>.series{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.2rem 0 1.4rem;padding:.7rem .95rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;font-size:.86rem;color:var(--text-secondary)}.series b{font-weight:600;color:var(--text-primary)}.series .part{font-family:var(--mono);font-size:.78rem;color:var(--accent)}.series ol{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}.series li{width:1.55rem;height:1.55rem;display:grid;place-items:center;border:1px solid var(--border);border-radius:5px;font-family:var(--mono);font-size:.72rem;color:var(--text-tertiary)}.series li.on{background:var(--accent);border-color:var(--accent);color:#fff}.series li a{color:inherit;text-decoration:none;display:block;width:100%;text-align:center}</style>
+<style>.series{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.2rem 0 1.4rem;padding:.7rem .95rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;font-size:.86rem;color:var(--text-secondary)}.series b{font-weight:600;color:var(--text-primary)}.series .part{font-family:var(--mono);font-size:.78rem;color:var(--accent)}.series ol{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}.series li{width:1.55rem;height:1.55rem;display:grid;place-items:center;border:1px solid var(--border);border-radius:5px;font-family:var(--mono);font-size:.72rem;color:var(--text-tertiary)}.series li.on{background:var(--accent);border-color:var(--accent);color:#fff}.series li a{color:inherit;text-decoration:none;display:block;width:100%;text-align:center}.cos .area{cursor:default}.cos .area rect.box{transition:stroke-width .15s,fill .15s}.cos .area:hover rect.box,.cos .area:focus rect.box{stroke-width:2.6;fill:#E7EEFF}.cos .area:hover .spoke,.cos .area:focus .spoke{stroke:#1F4FE0;stroke-width:2}.cos .area:focus{outline:none}</style>
 </head>
 <body class="fig-scroll">
 <header class="site-header">
@@ -29,23 +29,90 @@
 </header>
 <div class="page-wrapper">
 <nav class="toc-rail" aria-label="Table of contents"><h3>Contents</h3>
-<a href="#audit">What the audit found</a><a href="#why">Why refinement does not end</a><a href="#exit-tests">Exit tests</a><a href="#windows">Windows, order and a cap</a><a href="#broke">What broke</a><a href="#results">Results so far</a><a href="#limits">Limits</a><a href="#sources">Sources</a>
+<a href="#system">What the system does</a><a href="#audit">What the audit found</a><a href="#why">Why refinement does not end</a><a href="#exit-tests">Exit tests</a><a href="#windows">Windows, order and a cap</a><a href="#broke">What broke</a><a href="#results">Results so far</a><a href="#limits">Limits</a><a href="#sources">Sources</a>
 </nav>
 <main class="main-content">
 
 <section class="hero">
   <p class="hero-eyebrow">Systems Architecture &middot; Series</p>
   <h1>Exit Criteria for Refining a Personal AI System</h1>
-  <div class="series" aria-label="Series"><span><b>Engineering a Personal AI Chief of Staff</b> &middot; <span class="part">Part 1 of 8</span></span><ol><li class="on" aria-current="page">1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li></ol></div>
+  <div class="series" aria-label="Series"><span><b>Engineering a Personal AI Chief of Staff</b> &middot; <span class="part">Part 1 of 9</span></span><ol><li class="on" aria-current="page">1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li></ol></div>
   <p class="hero-subtitle">An audit of a personal AI system found a third of its components live and never checked against a real case. The rules adopted in response, what broke, and the first three weeks of results.</p>
   <div class="hero-meta"><span>Tawhid Rahman</span><span>2026</span><span>~9 min read</span><span>Audit &middot; 19 Nov to 9 Dec 2026</span></div>
 </section>
 
-<p>On 19 November 2026 I audited the personal chief of staff I had been building for a founder who runs several businesses. I wanted to know why the system didn&rsquo;t feel finished, when each part of it had worked well enough on the day it shipped. About a third of its components had been tuned against real use. Another third were live, and had not once been checked against a real case. One in six was a known problem, and half of all open work was in progress at the same time.</p>
+<p>On 19 November 2026 I audited the personal AI chief of staff I had built for a founder who runs several businesses. I wanted to know why the system didn&rsquo;t feel finished, when each part of it had worked well enough on the day it shipped. About a third of its components had been tuned against real use. Another third were live, and had not once been checked against a real case. One in six was a known problem, and half of all open work was in progress at the same time.</p>
 <p>Most of the problems were dull. The system lacked data it needed, or it held the data and the person it served could not find it, and weak reasoning accounted for little of the trouble. A system built and used by the same person invites endless refinement, because every observation is cheap to act on. Refinement ends only when each component has a written exit test, and when the work happens in fixed windows, in a fixed order of priority, with a cap on how much is open at once. Three weeks in, the cap has held on the tracker while much of the work moved where the tracker could not see it. Finishing has not yet followed, and the week set aside to measure the method has not run.</p>
+<h2 id="system">What the system does</h2>
+<p>I built the system myself, hands on. The architecture, the code and the checks that judge it are my own work. It does what a chief of staff does for an executive. It reads the mail each morning and decides what deserves attention and what can wait. It guards the calendar, prepares the meetings and records what was agreed in them. It keeps a ledger of the promises made in sent mail, and it chases the follow-ups. It holds one shared record of people, decisions and work, and it learns from each correction it is given. In its later form it also hands work to other agents as written orders, and checks what they report back.</p>
+<p>Figure 1 groups those responsibilities into five areas around a coordinating core. Three of the four faults described below sat in attention, the part the user meets first each morning. All four were faults in data.</p>
+<div class="diagram-wrapper"><svg class="cos" viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Responsibilities of a personal AI chief of staff in five areas around a coordinating core: attention, time, commitments, memory, and delegation and oversight. Markers show where four audit faults were found: three in attention, one in the health of scheduled jobs.">
+<text x="20" y="22" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0">WHAT A PERSONAL AI CHIEF OF STAFF IS RESPONSIBLE FOR · FIVE AREAS · AUDIT FAULTS MARKED</text>
+<g class="area" tabindex="0"><title>Attention: Decides what reaches the user, and when. Audit faults found here: 3.</title>
+<line class="spoke" x1="321.8" y1="190.6" x2="125.0" y2="142.0" stroke="#B9C0CC" stroke-width="1.4"/>
+<rect class="box" x="20" y="46" width="210" height="96" rx="8" fill="#fff" stroke="#b85c38" stroke-width="1.5"/>
+<text x="34" y="68" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#0F1720">Attention</text>
+<text x="218" y="68" font-family="Geist Mono,monospace" font-size="9" fill="#b85c38" text-anchor="end">3 faults</text>
+<g><title>One unanswered message was counted again every day</title><circle cx="39" cy="86.5" r="4" fill="#b85c38"/></g>
+<text x="50" y="90" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Mail triage</text>
+<g><title>The detectors read the wrong evidence</title><circle cx="39" cy="104.5" r="4" fill="#b85c38"/></g>
+<text x="50" y="108" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Morning priority</text>
+<g><title>Two files disagreed about what may interrupt</title><circle cx="39" cy="122.5" r="4" fill="#b85c38"/></g>
+<text x="50" y="126" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Interrupt or hold</text>
+</g>
+<g class="area" tabindex="0"><title>Time: Guards the calendar and closes the loop on meetings.</title>
+<line class="spoke" x1="438.2" y1="190.6" x2="635.0" y2="142.0" stroke="#B9C0CC" stroke-width="1.4"/>
+<rect class="box" x="530" y="46" width="210" height="96" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="544" y="68" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#0F1720">Time</text>
+<circle cx="549" cy="86.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="90" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Calendar protection</text>
+<circle cx="549" cy="104.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="108" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Meeting preparation</text>
+<circle cx="549" cy="122.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="126" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Debriefs and actions</text>
+</g>
+<g class="area" tabindex="0"><title>Commitments: Keeps track of what was promised and decided.</title>
+<line class="spoke" x1="330.8" y1="239.4" x2="230.0" y2="310.0" stroke="#B9C0CC" stroke-width="1.4"/>
+<rect class="box" x="20" y="262" width="210" height="96" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="34" y="284" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#0F1720">Commitments</text>
+<circle cx="39" cy="302.5" r="2.2" fill="#B9C0CC"/>
+<text x="50" y="306" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Promises from sent mail</text>
+<circle cx="39" cy="320.5" r="2.2" fill="#B9C0CC"/>
+<text x="50" y="324" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Follow-ups</text>
+<circle cx="39" cy="338.5" r="2.2" fill="#B9C0CC"/>
+<text x="50" y="342" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Decisions on record</text>
+</g>
+<g class="area" tabindex="0"><title>Memory: Holds the record every part reads from.</title>
+<line class="spoke" x1="429.2" y1="239.4" x2="530.0" y2="310.0" stroke="#B9C0CC" stroke-width="1.4"/>
+<rect class="box" x="530" y="262" width="210" height="96" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="544" y="284" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#0F1720">Memory</text>
+<circle cx="549" cy="302.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="306" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">One shared record</text>
+<circle cx="549" cy="320.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="324" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">People and relationships</text>
+<circle cx="549" cy="338.5" r="2.2" fill="#B9C0CC"/>
+<text x="560" y="342" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Learning from corrections</text>
+</g>
+<g class="area" tabindex="0"><title>Delegation and oversight: Hands work to other agents and checks what comes back. Audit faults found here: 1.</title>
+<line class="spoke" x1="380.0" y1="265.0" x2="380.0" y2="350.0" stroke="#B9C0CC" stroke-width="1.4"/>
+<rect class="box" x="275" y="350" width="210" height="96" rx="8" fill="#fff" stroke="#b85c38" stroke-width="1.5"/>
+<text x="289" y="372" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#0F1720">Delegation and oversight</text>
+<text x="473" y="372" font-family="Geist Mono,monospace" font-size="9" fill="#b85c38" text-anchor="end">1 fault</text>
+<circle cx="294" cy="390.5" r="2.2" fill="#B9C0CC"/>
+<text x="305" y="394" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Orders to executors</text>
+<circle cx="294" cy="408.5" r="2.2" fill="#B9C0CC"/>
+<text x="305" y="412" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Checking reported work</text>
+<g><title>A health check passed a job whose model call had failed</title><circle cx="294" cy="426.5" r="4" fill="#b85c38"/></g>
+<text x="305" y="430" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C">Health of scheduled jobs</text>
+</g>
+<circle cx="380" cy="205" r="60" fill="#1F4FE0"/>
+<text x="380" y="201" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">Coordinating</text>
+<text x="380" y="217" font-family="Geist,sans-serif" font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">core</text>
+<circle cx="24" cy="452.5" r="4" fill="#b85c38"/><text x="34" y="456" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D">Where a fault described in the audit was found. All four were faults in data or in what the user could find.</text>
+</svg><p class="diagram-caption">Figure 1. The responsibilities of the system, grouped in five areas around the core that coordinates them. Rust markers show where the four faults described in the audit were found, three of them in attention. Hover or focus an area for its role.</p></div>
 <h2 id="audit">What the audit found</h2>
 <p>The audit counted every component the system ran: scheduled jobs, pages, checks, outgoing messages. Each one got a maturity state, and a note on whether anyone had tested it against a real day.</p>
-<p>In Figure 1 the striking band is the rust one. A component in it had shipped, ran every day, and produced output that nobody had compared with what should have happened. It was live in the sense that it executed - nobody could say whether it worked.</p>
+<p>In Figure 2 the striking band is the rust one. A component in it had shipped, ran every day, and produced output that nobody had compared with what should have happened. It was live in the sense that it executed - nobody could say whether it worked.</p>
 <div class="diagram-wrapper"><svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Share of system components by audit state on 19 November 2026">
 <text x="20.0" y="22.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">AUDIT OF A PERSONAL AI SYSTEM · SHARE OF COMPONENTS BY STATE · 19 NOV 2026</text>
 <rect x="20.0" y="44" width="233.9" height="46" fill="#1F4FE0"/>
@@ -69,7 +136,7 @@
 <rect x="390" y="140" width="12" height="12" fill="#C9CFD9"/>
 <text x="410.0" y="150.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start">On probation or planned · 8%</text>
 <text x="20.0" y="224.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">Percentages of all components counted, rounded. About a third tuned, a third live but unchecked, one in six a known problem.</text>
-</svg><p class="diagram-caption">Figure 1. Share of the system&rsquo;s components in each audit state on 19 November 2026, rounded. The rust band is work that shipped and ran daily without once being checked against a real case.</p></div>
+</svg><p class="diagram-caption">Figure 2. Share of the system&rsquo;s components in each audit state on 19 November 2026, rounded. The rust band is work that shipped and ran daily without once being checked against a real case.</p></div>
 <p>The problems clustered the same way. A health check reported a job as fine while the job&rsquo;s own log said its model call had failed, because the check read one status field and nothing else. The detectors that chose the day&rsquo;s top priority were reading the wrong evidence, so tuning their reasoning would have been unavailing. A queue counted the same inbox item again every day, until one unanswered message looked like a backlog of its own. Two files disagreed about which messages should interrupt the user, and the system obeyed whichever it read first. Each looked like a reasoning failure, and a better prompt would have fixed none of them. Sculley and colleagues at Google made the general case in 2015, under a section titled &ldquo;Data Dependencies Cost More than Code Dependencies&rdquo;, and a personal system repeats that finding at the scale of one desk.</p>
 <h2 id="why">Why refinement does not end</h2>
 <p>The builder of a personal system is also its only user, its tester and its product manager. Every friction he notices during the day is a change he can make that evening. Each change is small and answers something he saw that day, and their accretion is a system that is never done.</p>
@@ -115,7 +182,7 @@
 <h2 id="results">Results so far</h2>
 <p>The measure week was planned to start on 3 December. On 9 December it had still not started, so the figures below come from the issue tracker and the system&rsquo;s own logs, and the verdict on the exit tests stays open.</p>
 <p>The cap held on the tracker. On 19 November half of the open issues were in progress. By 4 December fewer than one in thirty were, and on 9 December the share was lower still. Part of the first fall came from relabelling on the first day, when shipped work moved to a column for things waiting on their check.</p>
-<p>Finishing has not followed. The share of open work that has shipped and is waiting on its check rose from under one in five to two in five by 4 December. By 9 December it had fallen back only a little, and total open work stayed about half as large again as on 19 November. The task that closes those items one real case at a time, prove each or switch it off, had not started. Figure 2 shows the three readings.</p>
+<p>Finishing has not followed. The share of open work that has shipped and is waiting on its check rose from under one in five to two in five by 4 December. By 9 December it had fallen back only a little, and total open work stayed about half as large again as on 19 November. The task that closes those items one real case at a time, prove each or switch it off, had not started. Figure 4 shows the three readings.</p>
 <div class="diagram-wrapper"><svg viewBox="0 0 760 334" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open work by state on 19 November, 4 December and 9 December 2026, as shares of all open issues">
 <text x="20.0" y="22.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">OPEN WORK BY STATE · SHARE OF OPEN ISSUES · BEFORE AND AFTER THE RULES</text>
 <text x="118.0" y="77.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="end" font-weight="500">19 Nov 2026</text>
@@ -150,7 +217,7 @@
 <rect x="450" y="260" width="12" height="12" fill="#C9CFD9"/>
 <text x="470.0" y="270.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start">Queued (to do or backlog)</text>
 <text x="20.0" y="308.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">Right-hand column: total open work relative to 19 November. Part of the first-day fall in progress was relabelling of shipped work.</text>
-</svg><p class="diagram-caption">Figure 2. Open issues by state, as shares of all open issues, on 19 November, 4 December and 9 December 2026. Work in progress fell from half to fewer than one in thirty and stayed there. Shipped work waiting on its check rose from under one in five to two in five, then fell back a little, while total open work stayed about half as large again as on 19 November.</p></div>
+</svg><p class="diagram-caption">Figure 4. Open issues by state, as shares of all open issues, on 19 November, 4 December and 9 December 2026. Work in progress fell from half to fewer than one in thirty and stayed there. Shipped work waiting on its check rose from under one in five to two in five, then fell back a little, while total open work stayed about half as large again as on 19 November.</p></div>
 <h3>Where the work went</h3>
 <p>The flat tracker hides the busiest week the system has had. Between 3 and 6 December most of the building stopped passing through the tracker at all. The system had become one coordinator directing several executors, coding agents in the cloud among them. It handed them work as written orders, each saying what to do, what done looks like and how the result would be checked. Orders like these were opened and closed within hours, often overnight, so the in-progress column never saw them. The cap held because it was counting the wrong place.</p>
 <p>That is the lesson of the first failure again, one level up. A rule that lives in a tracker governs the work in the tracker. When the work moves into orders, the rule has to move with it, as a limit on open orders the coordinator checks before it hands out the next one.</p>
