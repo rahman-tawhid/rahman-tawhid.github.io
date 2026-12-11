@@ -1,4 +1,5 @@
-<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of the refinement method: observations queue, windows open in a fixed order under a cap, a check is written before any change, and a component reopens only on a failing check, a spending anomaly or the user's word">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg style="background:#fff" viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of the refinement method: observations queue, windows open in a fixed order under a cap, a check is written before any change, and a component reopens only on a failing check, a spending anomaly or the user's word">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5E6A7D"/></marker></defs>
 <text x="20.0" y="22.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">THE METHOD · SCHEMATIC</text>
 <rect x="20" y="56" width="150" height="70" rx="7" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/><text x="95.0" y="80.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="middle" font-weight="600">Observation</text><text x="95.0" y="98.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="middle">noticed during use</text>
@@ -18,5 +19,5 @@
 <line x1="200" y1="235.0" x2="174" y2="235.0" stroke="#5E6A7D" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/>
 <path d="M95 200 L95 160 L275 160 L275 130" fill="none" stroke="#b85c38" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/>
 <text x="185.0" y="154.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#b85c38" text-anchor="middle">back to the queue</text>
-<text x="20.0" y="318.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">A broken component skips the queue. Everything else waits for a window, and nothing is tuned before its check exists.</text>
+<text x="20.0" y="318.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">A broken component skips the queue. Everything else waits for a window, and nothing changes before its check exists.</text>
 </svg>

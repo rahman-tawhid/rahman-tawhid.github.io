@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg style="background:#fff" viewBox="0 0 760 334" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open work by state at the audit and at two later readings, as shares of all open issues">
+<text x="20.0" y="22.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">OPEN WORK BY STATE · SHARE OF OPEN ISSUES · BEFORE AND AFTER THE RULES</text>
+<text x="118.0" y="77.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="end" font-weight="500">At the audit</text>
+<rect x="130.0" y="50" width="278.5" height="40" fill="#1F4FE0"/>
+<text x="138.0" y="75.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#fff" text-anchor="start">50%</text>
+<rect x="410.0" y="50" width="99.3" height="40" fill="#b85c38"/>
+<text x="418.0" y="75.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#fff" text-anchor="start">18%</text>
+<rect x="510.8" y="50" width="177.7" height="40" fill="#C9CFD9"/>
+<text x="518.8" y="75.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#0F1720" text-anchor="start">32%</text>
+<text x="696.0" y="75.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="start">1.0×</text>
+<text x="118.0" y="141.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="end" font-weight="500">Reading 2</text>
+<rect x="130.0" y="114" width="13.8" height="40" fill="#1F4FE0"/>
+<text x="149.3" y="110.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start"><4%</text>
+<rect x="145.3" y="114" width="221.0" height="40" fill="#b85c38"/>
+<text x="153.3" y="139.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#fff" text-anchor="start">40%</text>
+<rect x="367.8" y="114" width="320.7" height="40" fill="#C9CFD9"/>
+<text x="375.8" y="139.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#0F1720" text-anchor="start">58%</text>
+<text x="696.0" y="139.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="start">≈1.5×</text>
+<text x="118.0" y="205.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="end" font-weight="500">Reading 3</text>
+<rect x="130.0" y="178" width="14.5" height="40" fill="#1F4FE0"/>
+<text x="149.3" y="174.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">&lt;4%</text>
+<rect x="146.0" y="178" width="207.8" height="40" fill="#b85c38"/>
+<text x="154.0" y="203.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#fff" text-anchor="start">37%</text>
+<rect x="355.3" y="178" width="333.2" height="40" fill="#C9CFD9"/>
+<text x="363.3" y="203.0" font-family="Geist Mono,monospace" font-size="10.5" fill="#0F1720" text-anchor="start">60%</text>
+<text x="696.0" y="203.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="start">≈1.5×</text>
+<text x="696.0" y="42.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="start">open</text>
+<rect x="20" y="260" width="12" height="12" fill="#1F4FE0"/>
+<text x="40.0" y="270.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start">In progress</text>
+<rect x="200" y="260" width="12" height="12" fill="#b85c38"/>
+<text x="220.0" y="270.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start">Shipped, awaiting its check</text>
+<rect x="450" y="260" width="12" height="12" fill="#C9CFD9"/>
+<text x="470.0" y="270.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start">Queued (to do or backlog)</text>
+<text x="20.0" y="308.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">Right-hand column: total open work relative to the audit. Part of the first-day fall in progress was relabelling of shipped work.</text>
+</svg>
