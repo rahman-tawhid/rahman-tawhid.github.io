@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Requirements for a Personal AI Chief of Staff | Tawhid Rahman</title>
+<meta name="description" content="The nine-line brief written for a personal AI chief of staff before any code, what each requirement forced in the design, and what failed in the first version.">
+<meta name="author" content="Tawhid Rahman">
+<meta name="keywords" content="AI chief of staff, personal AI assistant, design requirements, attention, calm technology, levels of automation, system design">
+<meta property="og:title" content="Design Requirements for a Personal AI Chief of Staff">
+<meta property="og:description" content="Engineering a Personal AI Chief of Staff, Part 1 of 10. The brief, what each requirement forced in the design, and what failed in the first version.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rahman-tawhid.github.io/work/design-requirements-personal-ai-chief-of-staff.html">
+<meta property="og:image" content="https://rahman-tawhid.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>.series{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.2rem 0 1.4rem;padding:.7rem .95rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;font-size:.86rem;color:var(--text-secondary)}.series b{font-weight:600;color:var(--text-primary)}.series .part{font-family:var(--mono);font-size:.78rem;color:var(--accent)}.series ol{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}.series li{width:1.55rem;height:1.55rem;display:grid;place-items:center;border:1px solid var(--border);border-radius:5px;font-family:var(--mono);font-size:.72rem;color:var(--text-tertiary)}.series li.on{background:var(--accent);border-color:var(--accent);color:#fff}.series li a{color:inherit;text-decoration:none;display:block;width:100%;text-align:center}</style>
+<style>.zctl{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .9rem}.zctl button{font-family:var(--sans);font-size:.78rem;border:1px solid var(--border-strong);background:var(--bg-card);color:var(--text-secondary);border-radius:999px;padding:.28rem .75rem;cursor:pointer}.zctl button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}.zmap .zarea,.zmap .zcore{cursor:pointer}.zmap .zarea:focus,.zmap .zcore:focus{outline:none}.zmap .zarea:hover .zbox,.zmap .zarea:focus .zbox{stroke-width:2.6;fill:#F4F7FF}.zmap .cog{transform-box:fill-box;transform-origin:center}.zmap.moving .cog.cw{animation:zspin 14s linear infinite}.zmap.moving .cog.ccw{animation:zspin 14s linear infinite reverse}@keyframes zspin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.zmap.moving .cog{animation:none!important}}.fig-scroll .zwrap svg.zmap{min-width:0}.hlfig .hl-node{cursor:default}.hlfig .hl-node:focus{outline:none}.hlfig .hl-edge{transition:opacity .15s,stroke .15s}.hlfig.hl-on .hl-edge{opacity:.15}.hlfig.hl-on .hl-edge.hl{opacity:1;stroke:#1F4FE0;stroke-width:2.6}.meshctl{display:flex;align-items:center;gap:.7rem;margin:0 0 .6rem;font-size:.82rem;color:var(--text-secondary)}.meshctl input{flex:0 1 220px;accent-color:var(--accent)}.meshctl output{font-family:var(--mono);color:var(--accent);min-width:1.5rem}.req-table td:nth-child(2){font-weight:600;color:var(--text-primary)}.req-table td:first-child{font-weight:400;color:var(--text-tertiary);width:2.2rem}</style>
+</head>
+<body class="fig-scroll">
+<header class="site-header">
+  <a class="brand" href="/"><span class="brand-name">Tawhid Rahman</span></a>
+  <div class="header-controls">
+    <a class="header-link" href="/">All work</a>
+    <a class="header-link" href="https://www.linkedin.com/in/tawhidurr/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="header-link" href="https://substack.com/@tawhidr" target="_blank" rel="noopener">Substack</a>
+  </div>
+</header>
+<div class="page-wrapper">
+<nav class="toc-rail" aria-label="Table of contents"><h3>Contents</h3>
+<a href="#job">The job</a><a href="#integration">The integration tax</a><a href="#requirements">Nine requirements</a><a href="#soft">Why the soft requirements are hard</a><a href="#load">Never add to my load</a><a href="#authority">Authority and separation</a><a href="#build">Build or buy</a><a href="#first">The first version</a><a href="#failed">What failed first</a><a href="#sources">Sources</a>
+</nav>
+<main class="main-content">
+
+<section class="hero">
+  <p class="hero-eyebrow">Systems Architecture &middot; Series</p>
+  <h1>Design Requirements for a Personal AI Chief of Staff</h1>
+  <div class="series" aria-label="Series"><span><b>Engineering a Personal AI Chief of Staff</b> &middot; <span class="part">Part 1 of 10</span></span><ol><li class="on" aria-current="page">1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li></ol></div>
+  <p class="hero-subtitle">The brief written for a personal AI chief of staff before any code was written, what each of its nine requirements forced in the design, and what failed in the first version.</p>
+  <div class="hero-meta"><span>Tawhid Rahman</span><span>2026</span><span>~13 min read</span><span>Designed and built from scratch</span></div>
+</section>
+
+<p>Leading now asks for attention in several dimensions at once. Strategy, operations, clients, teams and technology choices compete for the same hours, and a personal life with fixed commitments runs alongside them. Each of those dimensions keeps its own facts and deadlines. My work arrives through mail, a calendar, meeting notes, chat, a task tracker, a code tracker, notebooks and several AI projects that each run part of it. Over months I designed and built a system to shoulder that load, hands-on, from an empty repository. It works as a chief of staff does: a deputy that holds responsibilities on my behalf.</p>
+<p>The series follows the build in the order its decisions came, and it starts with the brief. Before writing any code I wrote down what the system had to do and where its authority stopped. Those requirements settled most of the architecture. The ones that sounded softest, reach me only when it matters and never add to my load, became the hardest engineering in the system.</p>
+<p>Figure 1 is the system the brief produced. Five areas of responsibility surround a coordinating core, which holds the authority rules and the character. Attention takes in mail, messages, meeting notes, news and releases, passes them through intake and a filter, and turns what survives into a brief. Time guards the calendar, the protected hours, holds and bookings. Commitments keeps a ledger of promises, follow-ups, deadlines and reminders. Memory holds one record of people, decisions and facts, kept apart by domain. Delegation and oversight hands work to projects and other agents as written orders, and checks what comes back. Each later part opens one area further and ends back on this map.</p>
+<div class="diagram-wrapper zwrap"><div class="zctl" role="toolbar" aria-label="Zoom the responsibility map"><button type="button" data-zoom="whole" aria-pressed="true">Whole system</button><button type="button" data-zoom="attention">Attention</button><button type="button" data-zoom="time">Time</button><button type="button" data-zoom="commitments">Commitments</button><button type="button" data-zoom="delegation">Delegation and oversight</button><button type="button" data-zoom="memory">Memory</button></div><svg class="zmap" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Responsibility map of a personal AI chief of staff. A coordinating core holds the authority rules and the character. Around it, five areas: attention takes in mail, messages, meeting notes, news and releases through intake and a filter into a brief; time guards the calendar, protected hours, holds and bookings; commitments keeps a promise ledger, follow-ups, deadlines and reminders; memory holds people, decisions and facts in one record kept apart by domain; delegation and oversight hands work to projects and other agents as work orders and checks results.">
+<defs><marker id="zah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5E6A7D"/></marker></defs>
+<line class="spoke" data-for="attention" x1="403.8" y1="247.4" x2="295.0" y2="123.5" stroke="#B9C0CC" stroke-width="1.6"/>
+<line class="spoke" data-for="time" x1="496.2" y1="247.4" x2="605.0" y2="123.5" stroke="#B9C0CC" stroke-width="1.6"/>
+<line class="spoke" data-for="commitments" x1="384.4" y1="324.5" x2="155.0" y2="410.0" stroke="#B9C0CC" stroke-width="1.6"/>
+<line class="spoke" data-for="delegation" x1="450.0" y1="370.0" x2="450.0" y2="410.0" stroke="#B9C0CC" stroke-width="1.6"/>
+<line class="spoke" data-for="memory" x1="515.6" y1="324.5" x2="745.0" y2="410.0" stroke="#B9C0CC" stroke-width="1.6"/>
+<g class="zcore" data-zoom="whole" tabindex="0" role="button" aria-label="Show the whole system"><title>Coordinator: holds the authority rules and the character, and with the agents it directs is the only part that reads across every area.</title>
+<circle cx="450" cy="300" r="70" fill="#1F4FE0"/>
+<path class="cog cw core-cog" d="M510.0,300.0 L528.8,305.6 L528.2,311.2 L508.7,312.8 L507.6,316.9 L524.0,327.6 L521.9,332.8 L502.7,328.8 L500.5,332.5 L513.2,347.3 L509.7,351.7 L492.5,342.5 L489.3,345.4 L497.3,363.2 L492.7,366.5 L478.8,352.7 L474.9,354.6 L477.6,374.0 L472.3,375.8 L462.8,358.7 L458.5,359.4 L455.6,378.8 L450.0,379.0 L445.7,359.9 L441.5,359.4 L433.2,377.2 L427.7,375.8 L429.0,356.3 L425.1,354.6 L412.1,369.3 L407.3,366.5 L414.0,348.1 L410.7,345.4 L394.1,355.9 L390.3,351.7 L401.9,336.0 L399.5,332.5 L380.7,337.9 L378.1,332.8 L393.7,321.0 L392.4,316.9 L372.8,316.8 L371.8,311.2 L390.1,304.3 L390.0,300.0 L371.2,294.4 L371.8,288.8 L391.3,287.2 L392.4,283.1 L376.0,272.4 L378.1,267.2 L397.3,271.2 L399.5,267.5 L386.8,252.7 L390.3,248.3 L407.5,257.5 L410.7,254.6 L402.7,236.8 L407.3,233.5 L421.2,247.3 L425.1,245.4 L422.4,226.0 L427.7,224.2 L437.2,241.3 L441.5,240.6 L444.4,221.2 L450.0,221.0 L454.3,240.1 L458.5,240.6 L466.8,222.8 L472.3,224.2 L471.0,243.7 L474.9,245.4 L487.9,230.7 L492.7,233.5 L486.0,251.9 L489.3,254.6 L505.9,244.1 L509.7,248.3 L498.1,264.0 L500.5,267.5 L519.3,262.1 L521.9,267.2 L506.3,279.0 L507.6,283.1 L527.2,283.2 L528.2,288.8 L509.9,295.7Z" fill="none" stroke="#1F4FE0" stroke-width="1.2" opacity=".45"/>
+<text x="450" y="294" font-family="Geist,sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Coordinator</text>
+<text x="450" y="311" font-family="Geist,sans-serif" font-size="8.5" fill="#E7EEFF" text-anchor="middle">authority rules</text>
+<text x="450" y="323" font-family="Geist,sans-serif" font-size="8.5" fill="#E7EEFF" text-anchor="middle">character</text>
+</g>
+<g class="zarea" id="z-attention" data-zoom="attention" tabindex="0" role="button" aria-label="Zoom into Attention">
+<title>Attention: decides what reaches me, and when.</title>
+<rect class="zbox" x="15" y="15" width="280" height="175" rx="10" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+<text x="29" y="39" font-family="Geist,sans-serif" font-size="12.5" font-weight="600" fill="#0F1720">Attention</text>
+<text x="29" y="54" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D">Decides what reaches me, and when</text>
+<line x1="72.5" y1="93" x2="237.5" y2="93" stroke="#B9C0CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path class="cog cw" d="M83.1,93.0 L86.3,95.2 L85.8,97.3 L82.0,97.8 L81.1,99.3 L82.4,102.9 L80.7,104.3 L77.3,102.5 L75.8,103.1 L74.7,106.8 L72.5,107.0 L70.8,103.5 L69.2,103.1 L66.1,105.5 L64.3,104.3 L65.0,100.5 L63.9,99.3 L60.0,99.4 L59.2,97.3 L62.0,94.7 L61.9,93.0 L58.7,90.8 L59.2,88.7 L63.0,88.2 L63.9,86.7 L62.6,83.1 L64.3,81.7 L67.7,83.5 L69.2,82.9 L70.3,79.2 L72.5,79.0 L74.2,82.5 L75.8,82.9 L78.9,80.5 L80.7,81.7 L80.0,85.5 L81.1,86.7 L85.0,86.6 L85.8,88.7 L83.0,91.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="72.5" cy="93" r="4" fill="#1F4FE0"/>
+<text x="72.5" y="121" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="72.5" dy="0">mail</tspan></text>
+<path class="cog ccw" d="M138.1,93.0 L141.3,95.2 L140.8,97.3 L137.0,97.8 L136.1,99.3 L137.4,102.9 L135.7,104.3 L132.3,102.5 L130.8,103.1 L129.7,106.8 L127.5,107.0 L125.8,103.5 L124.2,103.1 L121.1,105.5 L119.3,104.3 L120.0,100.5 L118.9,99.3 L115.0,99.4 L114.2,97.3 L117.0,94.7 L116.9,93.0 L113.7,90.8 L114.2,88.7 L118.0,88.2 L118.9,86.7 L117.6,83.1 L119.3,81.7 L122.7,83.5 L124.2,82.9 L125.3,79.2 L127.5,79.0 L129.2,82.5 L130.8,82.9 L133.9,80.5 L135.7,81.7 L135.0,85.5 L136.1,86.7 L140.0,86.6 L140.8,88.7 L138.0,91.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="127.5" cy="93" r="4" fill="#1F4FE0"/>
+<text x="127.5" y="121" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="127.5" dy="0">messages</tspan></text>
+<path class="cog cw" d="M193.1,93.0 L196.3,95.2 L195.8,97.3 L192.0,97.8 L191.1,99.3 L192.4,102.9 L190.7,104.3 L187.3,102.5 L185.8,103.1 L184.7,106.8 L182.5,107.0 L180.8,103.5 L179.2,103.1 L176.1,105.5 L174.3,104.3 L175.0,100.5 L173.9,99.3 L170.0,99.4 L169.2,97.3 L172.0,94.7 L171.9,93.0 L168.7,90.8 L169.2,88.7 L173.0,88.2 L173.9,86.7 L172.6,83.1 L174.3,81.7 L177.7,83.5 L179.2,82.9 L180.3,79.2 L182.5,79.0 L184.2,82.5 L185.8,82.9 L188.9,80.5 L190.7,81.7 L190.0,85.5 L191.1,86.7 L195.0,86.6 L195.8,88.7 L193.0,91.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="182.5" cy="93" r="4" fill="#1F4FE0"/>
+<text x="182.5" y="121" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="182.5" dy="0">meeting</tspan><tspan x="182.5" dy="10">notes</tspan></text>
+<path class="cog ccw" d="M248.1,93.0 L251.3,95.2 L250.8,97.3 L247.0,97.8 L246.1,99.3 L247.4,102.9 L245.7,104.3 L242.3,102.5 L240.8,103.1 L239.7,106.8 L237.5,107.0 L235.8,103.5 L234.2,103.1 L231.1,105.5 L229.3,104.3 L230.0,100.5 L228.9,99.3 L225.0,99.4 L224.2,97.3 L227.0,94.7 L226.9,93.0 L223.7,90.8 L224.2,88.7 L228.0,88.2 L228.9,86.7 L227.6,83.1 L229.3,81.7 L232.7,83.5 L234.2,82.9 L235.3,79.2 L237.5,79.0 L239.2,82.5 L240.8,82.9 L243.9,80.5 L245.7,81.7 L245.0,85.5 L246.1,86.7 L250.0,86.6 L250.8,88.7 L248.0,91.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="237.5" cy="93" r="4" fill="#1F4FE0"/>
+<text x="237.5" y="121" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="237.5" dy="0">news and</tspan><tspan x="237.5" dy="10">releases</tspan></text>
+<rect x="29.0" y="144" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="64.0" y="157.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">intake</text>
+<line x1="102.0" y1="154" x2="116.0" y2="154" stroke="#5E6A7D" stroke-width="1.1" marker-end="url(#zah)"/>
+<rect x="120.0" y="144" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="155.0" y="157.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">filter</text>
+<line x1="193.0" y1="154" x2="207.0" y2="154" stroke="#5E6A7D" stroke-width="1.1" marker-end="url(#zah)"/>
+<rect x="211.0" y="144" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="246.0" y="157.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">brief</text>
+</g>
+<g class="zarea" id="z-time" data-zoom="time" tabindex="0" role="button" aria-label="Zoom into Time">
+<title>Time: guards the calendar.</title>
+<rect class="zbox" x="605" y="15" width="280" height="175" rx="10" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+<text x="619" y="39" font-family="Geist,sans-serif" font-size="12.5" font-weight="600" fill="#0F1720">Time</text>
+<text x="619" y="54" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D">Guards the calendar</text>
+<line x1="662.5" y1="107" x2="827.5" y2="107" stroke="#B9C0CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path class="cog cw" d="M673.1,107.0 L676.3,109.2 L675.8,111.3 L672.0,111.8 L671.1,113.3 L672.4,116.9 L670.7,118.3 L667.3,116.5 L665.8,117.1 L664.7,120.8 L662.5,121.0 L660.8,117.5 L659.2,117.1 L656.1,119.5 L654.3,118.3 L655.0,114.5 L653.9,113.3 L650.0,113.4 L649.2,111.3 L652.0,108.7 L651.9,107.0 L648.7,104.8 L649.2,102.7 L653.0,102.2 L653.9,100.7 L652.6,97.1 L654.3,95.7 L657.7,97.5 L659.2,96.9 L660.3,93.2 L662.5,93.0 L664.2,96.5 L665.8,96.9 L668.9,94.5 L670.7,95.7 L670.0,99.5 L671.1,100.7 L675.0,100.6 L675.8,102.7 L673.0,105.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="662.5" cy="107" r="4" fill="#1F4FE0"/>
+<text x="662.5" y="135" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="662.5" dy="0">calendar</tspan></text>
+<path class="cog ccw" d="M728.1,107.0 L731.3,109.2 L730.8,111.3 L727.0,111.8 L726.1,113.3 L727.4,116.9 L725.7,118.3 L722.3,116.5 L720.8,117.1 L719.7,120.8 L717.5,121.0 L715.8,117.5 L714.2,117.1 L711.1,119.5 L709.3,118.3 L710.0,114.5 L708.9,113.3 L705.0,113.4 L704.2,111.3 L707.0,108.7 L706.9,107.0 L703.7,104.8 L704.2,102.7 L708.0,102.2 L708.9,100.7 L707.6,97.1 L709.3,95.7 L712.7,97.5 L714.2,96.9 L715.3,93.2 L717.5,93.0 L719.2,96.5 L720.8,96.9 L723.9,94.5 L725.7,95.7 L725.0,99.5 L726.1,100.7 L730.0,100.6 L730.8,102.7 L728.0,105.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="717.5" cy="107" r="4" fill="#1F4FE0"/>
+<text x="717.5" y="135" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="717.5" dy="0">protected</tspan><tspan x="717.5" dy="10">hours</tspan></text>
+<path class="cog cw" d="M783.1,107.0 L786.3,109.2 L785.8,111.3 L782.0,111.8 L781.1,113.3 L782.4,116.9 L780.7,118.3 L777.3,116.5 L775.8,117.1 L774.7,120.8 L772.5,121.0 L770.8,117.5 L769.2,117.1 L766.1,119.5 L764.3,118.3 L765.0,114.5 L763.9,113.3 L760.0,113.4 L759.2,111.3 L762.0,108.7 L761.9,107.0 L758.7,104.8 L759.2,102.7 L763.0,102.2 L763.9,100.7 L762.6,97.1 L764.3,95.7 L767.7,97.5 L769.2,96.9 L770.3,93.2 L772.5,93.0 L774.2,96.5 L775.8,96.9 L778.9,94.5 L780.7,95.7 L780.0,99.5 L781.1,100.7 L785.0,100.6 L785.8,102.7 L783.0,105.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="772.5" cy="107" r="4" fill="#1F4FE0"/>
+<text x="772.5" y="135" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="772.5" dy="0">holds</tspan></text>
+<path class="cog ccw" d="M838.1,107.0 L841.3,109.2 L840.8,111.3 L837.0,111.8 L836.1,113.3 L837.4,116.9 L835.7,118.3 L832.3,116.5 L830.8,117.1 L829.7,120.8 L827.5,121.0 L825.8,117.5 L824.2,117.1 L821.1,119.5 L819.3,118.3 L820.0,114.5 L818.9,113.3 L815.0,113.4 L814.2,111.3 L817.0,108.7 L816.9,107.0 L813.7,104.8 L814.2,102.7 L818.0,102.2 L818.9,100.7 L817.6,97.1 L819.3,95.7 L822.7,97.5 L824.2,96.9 L825.3,93.2 L827.5,93.0 L829.2,96.5 L830.8,96.9 L833.9,94.5 L835.7,95.7 L835.0,99.5 L836.1,100.7 L840.0,100.6 L840.8,102.7 L838.0,105.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="827.5" cy="107" r="4" fill="#1F4FE0"/>
+<text x="827.5" y="135" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="827.5" dy="0">bookings</tspan></text>
+</g>
+<g class="zarea" id="z-commitments" data-zoom="commitments" tabindex="0" role="button" aria-label="Zoom into Commitments">
+<title>Commitments: keeps what was promised.</title>
+<rect class="zbox" x="15" y="410" width="280" height="175" rx="10" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+<text x="29" y="434" font-family="Geist,sans-serif" font-size="12.5" font-weight="600" fill="#0F1720">Commitments</text>
+<text x="29" y="449" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D">Keeps what was promised</text>
+<line x1="72.5" y1="502" x2="237.5" y2="502" stroke="#B9C0CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path class="cog cw" d="M83.1,502.0 L86.3,504.2 L85.8,506.3 L82.0,506.8 L81.1,508.3 L82.4,511.9 L80.7,513.3 L77.3,511.5 L75.8,512.1 L74.7,515.8 L72.5,516.0 L70.8,512.5 L69.2,512.1 L66.1,514.5 L64.3,513.3 L65.0,509.5 L63.9,508.3 L60.0,508.4 L59.2,506.3 L62.0,503.7 L61.9,502.0 L58.7,499.8 L59.2,497.7 L63.0,497.2 L63.9,495.7 L62.6,492.1 L64.3,490.7 L67.7,492.5 L69.2,491.9 L70.3,488.2 L72.5,488.0 L74.2,491.5 L75.8,491.9 L78.9,489.5 L80.7,490.7 L80.0,494.5 L81.1,495.7 L85.0,495.6 L85.8,497.7 L83.0,500.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="72.5" cy="502" r="4" fill="#1F4FE0"/>
+<text x="72.5" y="530" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="72.5" dy="0">promise</tspan><tspan x="72.5" dy="10">ledger</tspan></text>
+<path class="cog ccw" d="M138.1,502.0 L141.3,504.2 L140.8,506.3 L137.0,506.8 L136.1,508.3 L137.4,511.9 L135.7,513.3 L132.3,511.5 L130.8,512.1 L129.7,515.8 L127.5,516.0 L125.8,512.5 L124.2,512.1 L121.1,514.5 L119.3,513.3 L120.0,509.5 L118.9,508.3 L115.0,508.4 L114.2,506.3 L117.0,503.7 L116.9,502.0 L113.7,499.8 L114.2,497.7 L118.0,497.2 L118.9,495.7 L117.6,492.1 L119.3,490.7 L122.7,492.5 L124.2,491.9 L125.3,488.2 L127.5,488.0 L129.2,491.5 L130.8,491.9 L133.9,489.5 L135.7,490.7 L135.0,494.5 L136.1,495.7 L140.0,495.6 L140.8,497.7 L138.0,500.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="127.5" cy="502" r="4" fill="#1F4FE0"/>
+<text x="127.5" y="530" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="127.5" dy="0">follow-ups</tspan></text>
+<path class="cog cw" d="M193.1,502.0 L196.3,504.2 L195.8,506.3 L192.0,506.8 L191.1,508.3 L192.4,511.9 L190.7,513.3 L187.3,511.5 L185.8,512.1 L184.7,515.8 L182.5,516.0 L180.8,512.5 L179.2,512.1 L176.1,514.5 L174.3,513.3 L175.0,509.5 L173.9,508.3 L170.0,508.4 L169.2,506.3 L172.0,503.7 L171.9,502.0 L168.7,499.8 L169.2,497.7 L173.0,497.2 L173.9,495.7 L172.6,492.1 L174.3,490.7 L177.7,492.5 L179.2,491.9 L180.3,488.2 L182.5,488.0 L184.2,491.5 L185.8,491.9 L188.9,489.5 L190.7,490.7 L190.0,494.5 L191.1,495.7 L195.0,495.6 L195.8,497.7 L193.0,500.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="182.5" cy="502" r="4" fill="#1F4FE0"/>
+<text x="182.5" y="530" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="182.5" dy="0">deadlines</tspan></text>
+<path class="cog ccw" d="M248.1,502.0 L251.3,504.2 L250.8,506.3 L247.0,506.8 L246.1,508.3 L247.4,511.9 L245.7,513.3 L242.3,511.5 L240.8,512.1 L239.7,515.8 L237.5,516.0 L235.8,512.5 L234.2,512.1 L231.1,514.5 L229.3,513.3 L230.0,509.5 L228.9,508.3 L225.0,508.4 L224.2,506.3 L227.0,503.7 L226.9,502.0 L223.7,499.8 L224.2,497.7 L228.0,497.2 L228.9,495.7 L227.6,492.1 L229.3,490.7 L232.7,492.5 L234.2,491.9 L235.3,488.2 L237.5,488.0 L239.2,491.5 L240.8,491.9 L243.9,489.5 L245.7,490.7 L245.0,494.5 L246.1,495.7 L250.0,495.6 L250.8,497.7 L248.0,500.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="237.5" cy="502" r="4" fill="#1F4FE0"/>
+<text x="237.5" y="530" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="237.5" dy="0">reminders</tspan></text>
+</g>
+<g class="zarea" id="z-delegation" data-zoom="delegation" tabindex="0" role="button" aria-label="Zoom into Delegation and oversight">
+<title>Delegation and oversight: hands out work, checks what comes back.</title>
+<rect class="zbox" x="310" y="410" width="280" height="175" rx="10" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+<text x="324" y="434" font-family="Geist,sans-serif" font-size="12.5" font-weight="600" fill="#0F1720">Delegation and oversight</text>
+<text x="324" y="449" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D">Hands out work, checks what comes back</text>
+<line x1="367.5" y1="488" x2="532.5" y2="488" stroke="#B9C0CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path class="cog cw" d="M378.1,488.0 L381.3,490.2 L380.8,492.3 L377.0,492.8 L376.1,494.3 L377.4,497.9 L375.7,499.3 L372.3,497.5 L370.8,498.1 L369.7,501.8 L367.5,502.0 L365.8,498.5 L364.2,498.1 L361.1,500.5 L359.3,499.3 L360.0,495.5 L358.9,494.3 L355.0,494.4 L354.2,492.3 L357.0,489.7 L356.9,488.0 L353.7,485.8 L354.2,483.7 L358.0,483.2 L358.9,481.7 L357.6,478.1 L359.3,476.7 L362.7,478.5 L364.2,477.9 L365.3,474.2 L367.5,474.0 L369.2,477.5 L370.8,477.9 L373.9,475.5 L375.7,476.7 L375.0,480.5 L376.1,481.7 L380.0,481.6 L380.8,483.7 L378.0,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="367.5" cy="488" r="4" fill="#1F4FE0"/>
+<text x="367.5" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="367.5" dy="0">projects</tspan></text>
+<path class="cog ccw" d="M433.1,488.0 L436.3,490.2 L435.8,492.3 L432.0,492.8 L431.1,494.3 L432.4,497.9 L430.7,499.3 L427.3,497.5 L425.8,498.1 L424.7,501.8 L422.5,502.0 L420.8,498.5 L419.2,498.1 L416.1,500.5 L414.3,499.3 L415.0,495.5 L413.9,494.3 L410.0,494.4 L409.2,492.3 L412.0,489.7 L411.9,488.0 L408.7,485.8 L409.2,483.7 L413.0,483.2 L413.9,481.7 L412.6,478.1 L414.3,476.7 L417.7,478.5 L419.2,477.9 L420.3,474.2 L422.5,474.0 L424.2,477.5 L425.8,477.9 L428.9,475.5 L430.7,476.7 L430.0,480.5 L431.1,481.7 L435.0,481.6 L435.8,483.7 L433.0,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="422.5" cy="488" r="4" fill="#1F4FE0"/>
+<text x="422.5" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="422.5" dy="0">other</tspan><tspan x="422.5" dy="10">agents</tspan></text>
+<path class="cog cw" d="M488.1,488.0 L491.3,490.2 L490.8,492.3 L487.0,492.8 L486.1,494.3 L487.4,497.9 L485.7,499.3 L482.3,497.5 L480.8,498.1 L479.7,501.8 L477.5,502.0 L475.8,498.5 L474.2,498.1 L471.1,500.5 L469.3,499.3 L470.0,495.5 L468.9,494.3 L465.0,494.4 L464.2,492.3 L467.0,489.7 L466.9,488.0 L463.7,485.8 L464.2,483.7 L468.0,483.2 L468.9,481.7 L467.6,478.1 L469.3,476.7 L472.7,478.5 L474.2,477.9 L475.3,474.2 L477.5,474.0 L479.2,477.5 L480.8,477.9 L483.9,475.5 L485.7,476.7 L485.0,480.5 L486.1,481.7 L490.0,481.6 L490.8,483.7 L488.0,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="477.5" cy="488" r="4" fill="#1F4FE0"/>
+<text x="477.5" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="477.5" dy="0">work orders</tspan></text>
+<path class="cog ccw" d="M543.1,488.0 L546.3,490.2 L545.8,492.3 L542.0,492.8 L541.1,494.3 L542.4,497.9 L540.7,499.3 L537.3,497.5 L535.8,498.1 L534.7,501.8 L532.5,502.0 L530.8,498.5 L529.2,498.1 L526.1,500.5 L524.3,499.3 L525.0,495.5 L523.9,494.3 L520.0,494.4 L519.2,492.3 L522.0,489.7 L521.9,488.0 L518.7,485.8 L519.2,483.7 L523.0,483.2 L523.9,481.7 L522.6,478.1 L524.3,476.7 L527.7,478.5 L529.2,477.9 L530.3,474.2 L532.5,474.0 L534.2,477.5 L535.8,477.9 L538.9,475.5 L540.7,476.7 L540.0,480.5 L541.1,481.7 L545.0,481.6 L545.8,483.7 L543.0,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="532.5" cy="488" r="4" fill="#1F4FE0"/>
+<text x="532.5" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="532.5" dy="0">result</tspan><tspan x="532.5" dy="10">checks</tspan></text>
+<rect x="324.0" y="539" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="359.0" y="552.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">order out</text>
+<line x1="397.0" y1="549" x2="411.0" y2="549" stroke="#5E6A7D" stroke-width="1.1" marker-end="url(#zah)"/>
+<rect x="415.0" y="539" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="450.0" y="552.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">work done</text>
+<line x1="488.0" y1="549" x2="502.0" y2="549" stroke="#5E6A7D" stroke-width="1.1" marker-end="url(#zah)"/>
+<rect x="506.0" y="539" width="70" height="20" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<text x="541.0" y="552.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">result checked</text>
+</g>
+<g class="zarea" id="z-memory" data-zoom="memory" tabindex="0" role="button" aria-label="Zoom into Memory">
+<title>Memory: one record, kept apart by domain.</title>
+<rect class="zbox" x="605" y="410" width="280" height="175" rx="10" fill="#fff" stroke="#1F4FE0" stroke-width="1.4"/>
+<text x="619" y="434" font-family="Geist,sans-serif" font-size="12.5" font-weight="600" fill="#0F1720">Memory</text>
+<text x="619" y="449" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D">One record, kept apart by domain</text>
+<line x1="671.7" y1="488" x2="818.3" y2="488" stroke="#B9C0CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path class="cog cw" d="M682.3,488.0 L685.5,490.2 L685.0,492.3 L681.1,492.8 L680.3,494.3 L681.6,497.9 L679.9,499.3 L676.5,497.5 L675.0,498.1 L673.9,501.8 L671.7,502.0 L670.0,498.5 L668.4,498.1 L665.3,500.5 L663.4,499.3 L664.1,495.5 L663.1,494.3 L659.2,494.4 L658.4,492.3 L661.2,489.7 L661.0,488.0 L657.8,485.8 L658.4,483.7 L662.2,483.2 L663.1,481.7 L661.8,478.1 L663.4,476.7 L666.8,478.5 L668.4,477.9 L669.5,474.2 L671.7,474.0 L673.3,477.5 L675.0,477.9 L678.0,475.5 L679.9,476.7 L679.2,480.5 L680.3,481.7 L684.1,481.6 L685.0,483.7 L682.2,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="671.7" cy="488" r="4" fill="#1F4FE0"/>
+<text x="671.7" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="671.7" dy="0">people</tspan></text>
+<path class="cog ccw" d="M755.6,488.0 L758.8,490.2 L758.3,492.3 L754.5,492.8 L753.6,494.3 L754.9,497.9 L753.2,499.3 L749.8,497.5 L748.3,498.1 L747.2,501.8 L745.0,502.0 L743.3,498.5 L741.7,498.1 L738.6,500.5 L736.8,499.3 L737.5,495.5 L736.4,494.3 L732.5,494.4 L731.7,492.3 L734.5,489.7 L734.4,488.0 L731.2,485.8 L731.7,483.7 L735.5,483.2 L736.4,481.7 L735.1,478.1 L736.8,476.7 L740.2,478.5 L741.7,477.9 L742.8,474.2 L745.0,474.0 L746.7,477.5 L748.3,477.9 L751.4,475.5 L753.2,476.7 L752.5,480.5 L753.6,481.7 L757.5,481.6 L758.3,483.7 L755.5,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="745.0" cy="488" r="4" fill="#1F4FE0"/>
+<text x="745.0" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="745.0" dy="0">decisions</tspan></text>
+<path class="cog cw" d="M829.0,488.0 L832.2,490.2 L831.6,492.3 L827.8,492.8 L826.9,494.3 L828.2,497.9 L826.6,499.3 L823.2,497.5 L821.6,498.1 L820.5,501.8 L818.3,502.0 L816.7,498.5 L815.0,498.1 L812.0,500.5 L810.1,499.3 L810.8,495.5 L809.7,494.3 L805.9,494.4 L805.0,492.3 L807.8,489.7 L807.7,488.0 L804.5,485.8 L805.0,483.7 L808.9,483.2 L809.7,481.7 L808.4,478.1 L810.1,476.7 L813.5,478.5 L815.0,477.9 L816.1,474.2 L818.3,474.0 L820.0,477.5 L821.6,477.9 L824.7,475.5 L826.6,476.7 L825.9,480.5 L826.9,481.7 L830.8,481.6 L831.6,483.7 L828.8,486.3Z" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/>
+<circle cx="818.3" cy="488" r="4" fill="#1F4FE0"/>
+<text x="818.3" y="516" font-family="Geist,sans-serif" font-size="8.5" fill="#3F4A5C" text-anchor="middle"><tspan x="818.3" dy="0">facts</tspan></text>
+<rect x="619" y="542" width="252" height="24" rx="6" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1"/>
+<line x1="703.0" y1="545" x2="703.0" y2="563" stroke="#1F4FE0" stroke-width="1.6"/>
+<line x1="787.0" y1="545" x2="787.0" y2="563" stroke="#1F4FE0" stroke-width="1.6"/>
+<text x="661.0" y="557.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">domain</text>
+<text x="745.0" y="557.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">domain</text>
+<text x="829.0" y="557.5" font-family="Geist Mono,monospace" font-size="8" fill="#1F4FE0" text-anchor="middle">domain</text>
+</g>
+</svg><p class="diagram-caption">Figure 1. The system the brief describes: five areas of responsibility around a coordinating core, each opened one level to its moving parts. Select an area, or use the buttons, to zoom in. Part names are generic, and the number of parts drawn is illustrative.</p></div>
+<h2 id="job">The job</h2>
+<p>Dan Ciampa&rsquo;s 2020 article in the Harvard Business Review, &ldquo;The Case for a Chief of Staff&rdquo;, describes the job in terms of a system. A leader&rsquo;s office needs an administrative system that makes the most of limited time, brings information to the right point in a decision, and makes sure follow-up happens without the leader having to check. Ciampa quotes Patrick Aylward, a chief of staff in health insurance, who splits the job into five roles. The first is an air traffic controller for the leader, and the second an integrator of work streams that would otherwise stay siloed. The others are a communicator, an honest broker who tells the truth, and a confidant with no organisational agenda.</p>
+<p>Ciampa also quotes Liza Wright, who recruits for the role, on the three signs that a leader needs one: concern about productivity, poor information flow that slows decisions, and too much time lost to back-and-forth and follow-up. I had all three. Deadlines slipped because nothing reminded me at the moment it mattered. I retyped the same context into every tool that needed it. A share of each day went to keeping those tools in step with one another.</p>
+<p>I took the role as the specification, and Figure 2 shows how its five parts settled into the system. The air traffic controller became attention and time. The integrator became delegation and the shared record. The honest broker became a written character with permission to disagree. The confidant became the rule that each domain keeps its own facts. The communicator role was the one I held back hardest, because a deputy that speaks in my name needs the clearest line on authority in the whole design.</p>
+<div class="diagram-wrapper "><svg class="hlfig" viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five roles of a human chief of staff, plus follow-up, mapped to the areas of the system: air traffic controller to attention and time; integrator to delegation and memory; communicator to the authority rules, held back; honest broker to the character; confidant to memory kept apart by domain; follow-up to commitments.">
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">ROLES OF A HUMAN CHIEF OF STAFF · WHERE EACH LANDED IN THE SYSTEM</text>
+<text x="20.0" y="40.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">The role</text><text x="740.0" y="40.0" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="end">The system</text>
+<path class="hl-edge" data-of="atc attention" d="M250 62 C360 62 360 66 470 66" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="atc time" d="M250 62 C360 62 360 116 470 116" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="int delegation" d="M250 120 C360 120 360 266 470 266" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="int memory" d="M250 120 C360 120 360 216 470 216" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="com authority" d="M250 178 C360 178 360 316 470 316" fill="none" stroke="#b85c38" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path class="hl-edge" data-of="hon character" d="M250 236 C360 236 360 366 470 366" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="con memory" d="M250 294 C360 294 360 216 470 216" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<path class="hl-edge" data-of="fol commitments" d="M250 352 C360 352 360 166 470 166" fill="none" stroke="#B9C0CC" stroke-width="1.8"/>
+<g class="hl-node" data-hl="atc" tabindex="0"><rect x="20" y="43" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="66.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Air traffic controller</text><text x="238.0" y="66.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Aylward</text></g>
+<g class="hl-node" data-hl="int" tabindex="0"><rect x="20" y="101" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="124.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Integrator</text><text x="238.0" y="124.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Aylward</text></g>
+<g class="hl-node" data-hl="com" tabindex="0"><rect x="20" y="159" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="182.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Communicator</text><text x="238.0" y="182.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Aylward</text></g>
+<g class="hl-node" data-hl="hon" tabindex="0"><rect x="20" y="217" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="240.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Honest broker</text><text x="238.0" y="240.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Aylward</text></g>
+<g class="hl-node" data-hl="con" tabindex="0"><rect x="20" y="275" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="298.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Confidant</text><text x="238.0" y="298.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Aylward</text></g>
+<g class="hl-node" data-hl="fol" tabindex="0"><rect x="20" y="333" width="230" height="38" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.3"/><text x="34.0" y="356.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="start" font-weight="600">Follow-up without checking</text><text x="238.0" y="356.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="end">Ciampa</text></g>
+<g class="hl-node" data-hl="attention" tabindex="0"><rect x="470" y="49" width="270" height="34" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="70.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start" font-weight="600">Attention</text></g>
+<g class="hl-node" data-hl="time" tabindex="0"><rect x="470" y="99" width="270" height="34" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="120.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start" font-weight="600">Time</text></g>
+<g class="hl-node" data-hl="commitments" tabindex="0"><rect x="470" y="149" width="270" height="34" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="170.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start" font-weight="600">Commitments</text></g>
+<g class="hl-node" data-hl="memory" tabindex="0"><rect x="470" y="199" width="270" height="34" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="220.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start" font-weight="600">Memory, kept apart by domain</text></g>
+<g class="hl-node" data-hl="delegation" tabindex="0"><rect x="470" y="249" width="270" height="34" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="270.0" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="start" font-weight="600">Delegation and oversight</text></g>
+<g class="hl-node" data-hl="authority" tabindex="0"><rect x="470" y="299" width="270" height="34" rx="8" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="320.0" font-family="Geist,sans-serif" font-size="10.5" fill="#fff" text-anchor="start" font-weight="600">Core: authority rules</text></g>
+<g class="hl-node" data-hl="character" tabindex="0"><rect x="470" y="349" width="270" height="34" rx="8" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.2"/><text x="484.0" y="370.0" font-family="Geist,sans-serif" font-size="10.5" fill="#fff" text-anchor="start" font-weight="600">Core: character</text></g>
+<text x="20.0" y="426.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">Dashed: the communicator role, held back behind the clearest line on authority. Hover or focus a box to trace it.</text>
+</svg><p class="diagram-caption">Figure 2. The five roles Patrick Aylward gives a chief of staff, as quoted by Dan Ciampa, plus Ciampa&rsquo;s follow-up duty, and the part of the system each became. The communicator role is the one held back hardest, because it speaks in the principal&rsquo;s name.</p></div>
+<h2 id="integration">The integration tax</h2>
+<p>The first requirement, one point of contact, is an argument about wiring. When every tool keeps its own context, the person in the middle becomes the integration layer. Each pair of tools that should share a fact needs someone to carry it across, and with n tools there are up to n(n-1)/2 such pairs. Gregor Hohpe and Bobby Woolf catalogued the standard answer in &ldquo;Enterprise Integration Patterns&rdquo; in 2003: a message broker in the middle, so that each system connects once, to the hub, and the pairs collapse into n spokes.</p>
+<p>Figure 3 shows the difference. At six sources the mesh has fifteen possible paths and the hub has six. At twelve, roughly the number of surfaces my work runs through, the mesh has sixty-six. I was the broker for all of them - and the cost was more than time. Sophie Leroy showed in 2009 that attention left behind on an unfinished task, which she called attention residue, lowers performance on the next one. Every hand-carried fact is a small task switch.</p>
+<div class="diagram-wrapper meshwrap"><div class="meshctl"><label for="meshn">Tools and sources</label><input id="meshn" type="range" min="3" max="14" value="6" step="1"><output for="meshn" id="meshout">6</output></div><svg class="meshfig" viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Point-to-point paths between tools grow as n times n minus one over two, while a hub needs n connections. At six tools, fifteen paths against six connections."><text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">THE INTEGRATION TAX · PATHS BETWEEN TOOLS, MESH AGAINST HUB</text><g class="meshbody"><line x1="190.0" y1="70.0" x2="280.9" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="70.0" x2="280.9" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="70.0" x2="190.0" y2="280.0" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="70.0" x2="99.1" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="70.0" x2="99.1" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="122.5" x2="280.9" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="122.5" x2="190.0" y2="280.0" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="122.5" x2="99.1" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="122.5" x2="99.1" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="227.5" x2="190.0" y2="280.0" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="227.5" x2="99.1" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="280.9" y1="227.5" x2="99.1" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="280.0" x2="99.1" y2="227.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="190.0" y1="280.0" x2="99.1" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><line x1="99.1" y1="227.5" x2="99.1" y2="122.5" stroke="#b85c38" stroke-width="1" opacity=".55"/><circle cx="190.0" cy="70.0" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="280.9" cy="122.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="280.9" cy="227.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="190.0" cy="280.0" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="99.1" cy="227.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="99.1" cy="122.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="570.0" y2="70.0" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="570.0" cy="70.0" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="660.9" y2="122.5" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="660.9" cy="122.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="660.9" y2="227.5" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="660.9" cy="227.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="570.0" y2="280.0" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="570.0" cy="280.0" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="479.1" y2="227.5" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="479.1" cy="227.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><line x1="570" y1="175" x2="479.1" y2="122.5" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="479.1" cy="122.5" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/><circle cx="570" cy="175" r="20" fill="#1F4FE0"/><text x="570.0" y="178.5" font-family="Geist Mono,monospace" font-size="9" fill="#fff" text-anchor="middle">hub</text><text x="190.0" y="310.0" font-family="Geist,sans-serif" font-size="11" fill="#b85c38" text-anchor="middle" font-weight="600">Person as broker: 15 paths to carry</text><text x="570.0" y="310.0" font-family="Geist,sans-serif" font-size="11" fill="#1F4FE0" text-anchor="middle" font-weight="600">Coordinator as hub: 6 connections</text></g></svg><p class="diagram-caption">Figure 3. With every tool keeping its own context, the person in the middle carries facts along up to n(n&minus;1)/2 paths. A coordinator as hub needs n connections. Move the slider to change the number of tools.</p></div>
+<p>A coordinator in front of every tool removes the carrying. The same deputy answers on the desk screen, on a phone widget and inside the chat assistants I already use, through one connector. Voice took a design choice of its own. Rather than build a voice layer, I wired an existing voice agent onto the same record, so the desk, the phone, every chat assistant and a spoken question all reach one deputy. Part 7 opens up that wiring.</p>
+<h2 id="requirements">Nine requirements</h2>
+<p>I wrote the brief the way a founder briefs a new hire, in plain terms, before deciding anything about how it would work. Table 1 sets each requirement beside what it forced in the design.</p>
+<div class="table-wrap"><table class="ref-table req-table"><thead><tr><th class="num">#</th><th>Requirement, as written in the brief</th><th>What it forced in the design</th></tr></thead><tbody><tr><td class="num">1</td><td>One point of contact for work and personal life, from the desk or the phone</td><td>One coordinator in front of every tool and channel</td></tr><tr><td class="num">2</td><td>Prepare ahead, ask once</td><td>Work arrives finished, and approval is a single yes</td></tr><tr><td class="num">3</td><td>Reach me only when it matters, and never with nothing</td><td>A judgement on every message raised or held, with silence counted as a failure</td></tr><tr><td class="num">4</td><td>Never add to my load</td><td>Every item names its source and expires with its fact</td></tr><tr><td class="num">5</td><td>Push back, and bring ideas I haven&rsquo;t had</td><td>A written character that demurs once, then carries out the call</td></tr><tr><td class="num">6</td><td>A clear line on authority</td><td>Three classes of action: act and report, propose first, never</td></tr><tr><td class="num">7</td><td>Respect protected hours</td><td>Family time and fixed routines as hard limits on the calendar</td></tr><tr><td class="num">8</td><td>Keep each domain&rsquo;s facts apart, with one deputy seeing all of them</td><td>One record split by domain, read across only by the coordinator and the agents it directs</td></tr><tr><td class="num">9</td><td>Owned and frugal</td><td>Built in-house, free tiers first, a hard ceiling on running cost</td></tr></tbody></table></div><p class="diagram-caption">Table 1. The nine requirements of the brief, and the design decision each one forced.</p>
+<p>Most of the architecture follows from those decisions. One coordinator stands in front of every tool because of the first requirement. A single record, split by domain, exists because of the eighth. The character exists because of the fifth. The cost ceiling shaped every model call that came after, including a cheaper fallback model and a rule that any switch to it is announced with its reason.</p>
+<h2 id="soft">Why the soft requirements are hard</h2>
+<p>Fred Brooks wrote in &ldquo;No Silver Bullet&rdquo; in 1986 that &ldquo;the hardest single part of building a software system is deciding precisely what to build.&rdquo; In this brief the difficult requirements were the gentle-sounding ones. One point of contact is wiring. Protected hours are a constraint any calendar already understands. Reach me only when it matters has no wiring at all.</p>
+<p>Herbert Simon set out the economics in 1971, in &ldquo;Designing Organizations for an Information-Rich World&rdquo;. A wealth of information creates a poverty of attention, he argued, and a new information-processing unit lowers the demand on everyone else&rsquo;s attention only if it absorbs more than it produces. He called that listening and thinking more than it speaks. My third and fourth requirements restate his test for a deputy of one. Every message the system sends unbidden spends the one resource it was built to save.</p>
+<p>Gloria Mark, Daniela Gudith and Ulrich Klocke found in 2008 that people who were interrupted finished their tasks faster, and paid for it with higher workload, stress, frustration and time pressure. Their participants compensated by working faster. A deputy that interrupts freely leaves its principal more tired, which is harder to notice than lost time.</p>
+<p>The brief says never with nothing for the same reason. A system that keeps quiet to avoid noise fails as well, because the deadline it should have raised still slips. Mark Weiser and John Seely Brown named the target in &ldquo;Designing Calm Technology&rdquo; in 1995: something that moves easily from the periphery of attention to the centre, and back.</p>
+<p>I built that movement as a pricing decision, the same structure I used for churn models in <a href="/work/putting-a-price-on-ai-mistakes.html">Putting a Price on AI Mistakes</a>. Every candidate message has a cost if it is raised and a cost if it is held, and the two costs are rarely equal. Figure 4 lays out the four outcomes. Only a decision needed today breaks in. Anything that matters but can wait goes to the screen or to the next morning message, nothing breaks in at night, and anything private is kept off the lock screen altogether.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A two by two of the cost of holding a message against the cost of raising it now. High cost of holding and low cost of raising: break in now. High and high: wait for a breakpoint or the morning. Low and low: show on the screen. Low holding and high raising: fold into the brief or let it expire. Too much raising fails as noise; too much holding fails as silence.">
+<defs><marker id="rh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5E6A7D"/></marker></defs>
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">RAISE OR HOLD · EVERY CANDIDATE MESSAGE IS PRICED BOTH WAYS</text>
+<rect x="123.0" y="53.0" width="254.0" height="144.0" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="250.0" y="121.0" font-family="Geist,sans-serif" font-size="12" fill="#0F1720" text-anchor="middle" font-weight="600">Fold into the brief, or let it expire</text>
+<text x="250.0" y="140.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="middle">nothing lost by waiting</text>
+<rect x="383.0" y="53.0" width="254.0" height="144.0" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="510.0" y="121.0" font-family="Geist,sans-serif" font-size="12" fill="#0F1720" text-anchor="middle" font-weight="600">Wait for a breakpoint or the morning</text>
+<text x="510.0" y="140.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="middle">never at night; private items stay off the lock screen</text>
+<rect x="123.0" y="203.0" width="254.0" height="144.0" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="250.0" y="271.0" font-family="Geist,sans-serif" font-size="12" fill="#0F1720" text-anchor="middle" font-weight="600">Show on the screen</text>
+<text x="250.0" y="290.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="middle">cheap to raise, cheap to hold</text>
+<rect x="383.0" y="203.0" width="254.0" height="144.0" rx="8" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="510.0" y="271.0" font-family="Geist,sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Break in now</text>
+<text x="510.0" y="290.0" font-family="Geist,sans-serif" font-size="9" fill="#E7EEFF" text-anchor="middle">a decision needed today</text>
+<line x1="120" y1="364" x2="640" y2="364" stroke="#5E6A7D" stroke-width="1.2" marker-end="url(#rh)"/>
+<text x="380.0" y="382.0" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="middle">Cost of holding it (what slips if it waits)</text>
+<line x1="104" y1="350" x2="104" y2="50" stroke="#5E6A7D" stroke-width="1.2" marker-end="url(#rh)"/>
+<text x="92" y="200.0" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="middle" transform="rotate(-90 92 200.0)">Cost of raising it now (attention spent)</text>
+<text x="654.0" y="80.0" font-family="Geist,sans-serif" font-size="10.5" fill="#b85c38" text-anchor="start" font-weight="600">Fails as noise</text><text x="654.0" y="96.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">raising what</text><text x="654.0" y="108.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">should wait</text>
+<text x="654.0" y="310.0" font-family="Geist,sans-serif" font-size="10.5" fill="#b85c38" text-anchor="start" font-weight="600">Fails as silence</text><text x="654.0" y="326.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">holding what</text><text x="654.0" y="338.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">should break in</text>
+</svg><p class="diagram-caption">Figure 4. The interruption decision as a price, in which only a decision needed today breaks in. Both failure directions have been observed in the system: noise when too much is raised, and silence when the filter holds back what should have reached the principal.</p></div>
+<p>Both directions are in the record. In one recent 24-hour sample of the policy log, most candidate messages were held, nothing broke in at night, and nothing private reached the lock screen. Earlier in the build, a check I ran by hand recorded the silent fault in my own words: the system had never broken in, though there were many moments it should have.</p>
+<h2 id="load">Never add to my load</h2>
+<p>The fourth requirement was harder still, because the load accumulates slowly. A card that was right on Monday is noise by Thursday if its fact has changed and the card has not. The requirement entails that every item knows its source and expires with its fact. That ruled out the simplest architecture, copying everything into one store and reading from the copy.</p>
+<p>Figure 5 shows why. A copy is exact at the moment it is made and drifts from then on, until the next sync, and the reader cannot see the drift. A live read follows the fact. The first version therefore read from the tools I already used and copied nothing, and every card named where it came from and linked back to it. A live read is only as fresh as its source, and the first version&rsquo;s failures showed that a source can go stale too. The rule added after them was to verify before showing: nothing reaches the screen until the system has checked that its fact is still true.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A fact changes on Tuesday. A live read follows it at once. A copy keeps the old value until the next sync on Thursday, and the reader cannot see the stale window.">
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">WHY NOTHING IS COPIED · A FACT CHANGES, A COPY DOES NOT</text>
+<line x1="90.0" y1="60" x2="90.0" y2="225" stroke="#B9C0CC" stroke-dasharray="2 4"/><text x="90.0" y="244.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Mon</text>
+<line x1="247.5" y1="60" x2="247.5" y2="225" stroke="#B9C0CC" stroke-dasharray="2 4"/><text x="247.5" y="244.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Tue</text>
+<line x1="405.0" y1="60" x2="405.0" y2="225" stroke="#B9C0CC" stroke-dasharray="2 4"/><text x="405.0" y="244.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Wed</text>
+<line x1="562.5" y1="60" x2="562.5" y2="225" stroke="#B9C0CC" stroke-dasharray="2 4"/><text x="562.5" y="244.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Thu</text>
+<line x1="720.0" y1="60" x2="720.0" y2="225" stroke="#B9C0CC" stroke-dasharray="2 4"/><text x="720.0" y="244.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Fri</text>
+<text x="78.0" y="94.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#3F4A5C" text-anchor="end">fact A</text><text x="78.0" y="194.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#3F4A5C" text-anchor="end">fact B</text>
+<rect x="277.5" y="70" width="285.0" height="140" fill="#b85c38" opacity=".08"/>
+<text x="420.0" y="222.0" font-family="Geist,sans-serif" font-size="9.5" fill="#b85c38" text-anchor="middle">stale window, invisible to the reader</text>
+<path d="M90 90 L277.5 90 L277.5 190 L720 190" fill="none" stroke="#1F4FE0" stroke-width="2.6"/>
+<path d="M90 98 L562.5 98 L562.5 198 L720 198" fill="none" stroke="#b85c38" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="277.5" cy="90" r="4" fill="#1F4FE0"/><text x="283.5" y="80.0" font-family="Geist,sans-serif" font-size="9.5" fill="#1F4FE0" text-anchor="start">the fact changes</text>
+<circle cx="562.5" cy="198" r="4" fill="#b85c38"/><text x="568.5" y="216.0" font-family="Geist,sans-serif" font-size="9.5" fill="#b85c38" text-anchor="start">next sync</text>
+<line x1="90" y1="272" x2="120" y2="272" stroke="#1F4FE0" stroke-width="2.6"/><text x="128.0" y="276.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Live read from the source</text>
+<line x1="330" y1="272" x2="360" y2="272" stroke="#b85c38" stroke-width="2" stroke-dasharray="6 4"/><text x="368.0" y="276.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Copy in a separate store</text>
+</svg><p class="diagram-caption">Figure 5. A copy is exact when it is made and wrong from the moment its fact changes until the next sync. The first version read live from each source and copied nothing, so every card could name where its fact came from. Days are illustrative.</p></div>
+<p>The same requirement shaped the commitment ledger, which keeps track of promises I make in sent mail. A ledger that lists every sentence containing &ldquo;I will&rdquo; adds to the load it was meant to carry. I ran an experiment before trusting it: a replay over thirty days of my own sent mail. Figure 6 shows the result. About one message in ten passed the first screen as a possible promise, and about six in ten of those held up as real commitments once a model read them in context. The rest were rejected as conversation, or held back for low confidence. Without the second stage, four in ten ledger entries would have been noise.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Thirty days of sent mail, scaled to 100 messages: about 10 passed the first screen as possible promises, and about 6 of those held up as real commitments; about 4 were rejected.">
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">COMMITMENT LEDGER · REPLAY OVER 30 DAYS OF SENT MAIL, SCALED TO 100 MESSAGES</text>
+<rect x="30" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="48" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="73" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="98" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="123" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="148" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="173" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="198" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="223" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="55" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="80" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="105" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="130" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="155" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="180" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="205" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="230" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="255" y="248" width="20" height="20" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<rect x="30" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="55" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="80" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="105" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="130" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="155" y="273" width="20" height="20" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="180" y="273" width="20" height="20" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="205" y="273" width="20" height="20" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="230" y="273" width="20" height="20" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="255" y="273" width="20" height="20" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="300" y="56" width="18" height="18" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<text x="330.0" y="70.0" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Sent messages with no promise in them</text><text x="330.0" y="87.0" font-family="Geist,sans-serif" font-size="10" fill="#5E6A7D" text-anchor="start">about 9 in 10</text>
+<rect x="300" y="118" width="18" height="18" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<text x="330.0" y="132.0" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Passed the first screen and held up as commitments</text><text x="330.0" y="149.0" font-family="Geist,sans-serif" font-size="10" fill="#5E6A7D" text-anchor="start">about 6 in 10 of those screened in</text>
+<rect x="300" y="180" width="18" height="18" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<text x="330.0" y="194.0" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Passed the first screen, then rejected</text><text x="330.0" y="211.0" font-family="Geist,sans-serif" font-size="10" fill="#5E6A7D" text-anchor="start">read as conversation, or too uncertain</text>
+<text x="300.0" y="270.0" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="start">Without the second, in-context stage, four in ten ledger entries would have been noise.</text>
+</svg><p class="diagram-caption">Figure 6. An experiment run before the commitment ledger was trusted: a replay over thirty days of the author&rsquo;s sent mail, scaled here to 100 messages. A cheap first screen found possible promises, and a second stage read each one in context and kept about six in ten.</p></div>
+<h2 id="authority">Authority and separation</h2>
+<p>The sixth requirement drew a line through everything the system can do. Some decisions devolve to it outright, and it reports afterwards. Some it proposes and waits for a yes. Some it won&rsquo;t take, whoever asks: moving money, sending anything in my name without my approval, and anything touching private health. Ciampa notes that a chief of staff acts with the implicit imprimatur of the leader, and that this calls for humility. A software deputy needs the same humility written down.</p>
+<p>Thomas Sheridan and William Verplank laid out ten levels between full human control and full automation in a 1978 MIT report on undersea teleoperators. Raja Parasuraman, Sheridan and Christopher Wickens refined the idea in 2000, and their refinement shaped this design. Automation is set separately for four stages of work: acquiring information, analysing it, selecting a decision and acting on it. Figure 7 places the system on that grid. It reads and analyses almost everything without asking. It proposes decisions. It acts on its own only in the narrow band where a mistake is cheap to undo.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Levels of automation from 1 to 10 across four stages of work. The system acquires and analyses information at level 7, suggests decisions at level 4, and acts at three levels: 1 for money, messages in the principal&rsquo;s name and private health; 5 for actions it proposes first; 7 for cheap, reversible actions it takes and reports.">
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">AUTHORITY · LEVELS OF AUTOMATION BY STAGE OF WORK</text>
+<text x="226.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">1</text>
+<text x="226.0" y="66.0" font-family="Geist,sans-serif" font-size="8" fill="#5E6A7D" text-anchor="middle">human does all</text>
+<text x="278.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">2</text>
+<text x="330.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">3</text>
+<text x="382.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">4</text>
+<text x="382.0" y="66.0" font-family="Geist,sans-serif" font-size="8" fill="#5E6A7D" text-anchor="middle">suggests one</text>
+<text x="434.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">5</text>
+<text x="486.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">6</text>
+<text x="538.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">7</text>
+<text x="538.0" y="66.0" font-family="Geist,sans-serif" font-size="8" fill="#5E6A7D" text-anchor="middle">acts, then informs</text>
+<text x="590.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">8</text>
+<text x="642.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">9</text>
+<text x="694.0" y="52.0" font-family="Geist Mono,monospace" font-size="10" fill="#5E6A7D" text-anchor="middle">10</text>
+<text x="694.0" y="66.0" font-family="Geist,sans-serif" font-size="8" fill="#5E6A7D" text-anchor="middle">ignores the human</text>
+<text x="186.0" y="108.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="end" font-weight="600">Acquire information</text>
+<rect x="202" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="254" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="306" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="358" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="410" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="462" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="514" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="566" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="618" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="670" y="86" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<g><title>Acquire information, level 7: reads its sources, shows where each fact came from</title><rect x="514" y="86" width="48" height="34" rx="4" fill="#1F4FE0"/></g>
+<text x="202.0" y="136.0" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="start">Reads its sources, shows where each fact came from.</text>
+<text x="186.0" y="184.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="end" font-weight="600">Analyse</text>
+<rect x="202" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="254" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="306" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="358" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="410" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="462" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="514" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="566" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="618" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="670" y="162" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<g><title>Analyse, level 7: summarises and ranks, and shows its working</title><rect x="514" y="162" width="48" height="34" rx="4" fill="#1F4FE0"/></g>
+<text x="202.0" y="212.0" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="start">Summarises and ranks, and shows its working.</text>
+<text x="186.0" y="260.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="end" font-weight="600">Select a decision</text>
+<rect x="202" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="254" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="306" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="358" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="410" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="462" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="514" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="566" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="618" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="670" y="238" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<g><title>Select a decision, level 4: suggests one course</title><rect x="358" y="238" width="48" height="34" rx="4" fill="#1F4FE0"/></g>
+<text x="202.0" y="288.0" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="start">Suggests one course.</text>
+<text x="186.0" y="336.0" font-family="Geist,sans-serif" font-size="11" fill="#0F1720" text-anchor="end" font-weight="600">Act</text>
+<rect x="202" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="254" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="306" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="358" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="410" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="462" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="514" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="566" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="618" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<rect x="670" y="314" width="48" height="34" rx="4" fill="#F5F6F8" stroke="#B9C0CC" stroke-width=".8"/>
+<g><title>Act, level 1: never: money, sending in my name, private health</title><rect x="202" y="314" width="48" height="34" rx="4" fill="#b85c38"/></g>
+<g><title>Act, level 5: propose first, act on a yes</title><rect x="410" y="314" width="48" height="34" rx="4" fill="#1F4FE0"/></g>
+<g><title>Act, level 7: act and report, where a mistake is cheap to undo</title><rect x="514" y="314" width="48" height="34" rx="4" fill="#1F4FE0"/></g>
+<text x="202.0" y="364.0" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="start">Level 1 for money, sending in my name and private health. Level 5 for actions proposed first.</text>
+<text x="202.0" y="377.0" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="start">Level 7 only where a mistake is cheap to undo.</text>
+<text x="20.0" y="408.0" font-family="Geist,sans-serif" font-size="8.5" fill="#5E6A7D" text-anchor="start">Scale after Sheridan and Verplank (1978), as tabulated by Parasuraman, Sheridan and Wickens (2000).</text>
+</svg><p class="diagram-caption">Figure 7. Where the system sits on the ten-level scale of automation, set separately for each stage of work. It reads and analyses with little asking, suggests decisions, and acts at three different levels depending on what is at stake.</p></div>
+<p>The fifth requirement sits beside the sixth. A chief of staff is useful partly because they disagree, and Aylward lists the honest broker as one of the five roles. The system&rsquo;s character says it demurs once and then carries out my call, which is close to the &ldquo;disagree and commit&rdquo; rule Jeff Bezos described in his 2016 letter to shareholders. Mrinank Sharma and colleagues showed in 2023 that assistants trained on human feedback drift towards agreeing with their user, so the character had to be written down for the honest broker&rsquo;s role to survive.</p>
+<p>The eighth requirement was a trust problem. Each domain of work must keep its own facts, and nothing may leak from one to another. Yet the reason to have one deputy is that it sees all of them, so it can tell me that two of them want the same afternoon. David Brewer and Michael Nash formalised a related policy in 1989, the Chinese Wall. A consultant who reads one client&rsquo;s data is walled off from that client&rsquo;s competitors. My case inverts theirs: the coordinator, with the agents it directs, is allowed across every wall, and nothing else is. Separate systems per domain would keep the facts apart and lose the deputy. One shared pool would keep the deputy and lose the separation. The design that followed splits one record into compartments, one per domain, and only the coordinator, and the agents it directs, read across them. Part 4 is about that record, and an earlier write-up, <a href="/work/governed-agent-memory.html">Governed Memory for Multi-Agent Systems</a>, covers how several agents keep one shared state consistent.</p>
+<h2 id="build">Build or buy</h2>
+<p>Before committing to an architecture I studied ready-made assistant products, and an open-source agent framework I rated highly. I took the framework&rsquo;s best ideas into my own design and kept my own architecture. The one thing it would have added over my build was voice, and I could get voice by wiring an existing voice agent onto the same record. Later I looked at buying mature platforms for mail and the calendar, and kept both inside my own build as well.</p>
+<p>Engineering every layer myself is also how I came to understand the trade-off inside each one, and the rest of this series is a record of those trade-offs. The runtime underneath has its own write-up, <a href="/work/loop-graph-runtime.html">Building a Loop and Graph Runtime for Agents</a>, and the staged path from a first skill to autonomous operation is set out in <a href="/work/ai-agent-build-gradient.html">The AI Agent Build Gradient</a>.</p>
+<h2 id="first">The first version</h2>
+<p>The first version was one screen built on those live reads, with a morning brief and a weekly review alongside it. The deputy has a written character: a steward of my time, an operator when told to act, calm under load. It was planned as one staged launch, and Part 3 picks up the story from there.</p>
+<h2 id="failed">What failed first</h2>
+<p>The screen did not survive daily use. Cards were nested inside cards, the important ones were hidden, and the page read as more intimidating than useful. I opened it each morning, read the top few cards and moved on, so most of what it showed went unread by its only reader.</p>
+<p>A weekly knowledge brief went unread altogether and was retired. Cards outlived their facts even with live reads: a launch task stayed open in its tracker, so its card kept asking for action after the launch had happened. Notifications got lost among every other alert on the phone, until none of them meant anything. Knowledge was scattered across many stores, so every session had to walk through all of them before it could answer anything.</p>
+<p>The most useful measurement came from setting two kinds of check side by side. Every capability had an automated probe that confirmed its job ran and its sources answered. I also checked capabilities by hand, in rounds. The first round asked whether I could reach the system from each door, by voice, from a phone widget and from two chat assistants, and every check passed. The next round asked whether each responsibility produced an outcome I could use: did the morning screen name what needed me, did the research cards deserve reading, did the system break in when it should. Every one of those failed, mostly because the output never appeared where I would look for it, or because it never reached me at a moment I could act on it. Figure 8 sets both rounds beside the automated probes, which are green almost throughout. A job that runs is not yet a responsibility met.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 484" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Automated probes against weekly hand checks. The first round of hand checks asked whether each door to the system worked, and all six passed. The next round asked whether each responsibility produced an outcome the principal could use, and all nine failed, while most of the same capabilities had passing automated probes.">
+<text x="20.0" y="20.0" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">AUTOMATED PROBES AGAINST HAND CHECKS OF THE OUTCOME</text>
+<text x="470.0" y="50.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="middle" font-weight="600">Automated probe</text>
+<text x="590.0" y="50.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="middle" font-weight="600">Hand check, round 1</text>
+<text x="700.0" y="50.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="middle" font-weight="600">Hand check, round 2</text>
+<text x="20.0" y="85.0" font-family="Geist,sans-serif" font-size="10.5" fill="#1F4FE0" text-anchor="start" font-weight="600">Can I reach it from every door?</text>
+<line x1="20" y1="90" x2="740" y2="90" stroke="#B9C0CC" stroke-width=".8"/>
+<text x="32.0" y="107.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Capture by voice</text>
+<g><title>Capture by voice: passing</title><circle cx="470" cy="103" r="6.5" fill="#2F7D4F"/></g>
+<g><title>Capture by voice: passed</title><circle cx="590" cy="103" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="107.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="32.0" y="129.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Morning summary in one chat assistant</text>
+<g><title>Morning summary in one chat assistant: passing</title><circle cx="470" cy="125" r="6.5" fill="#2F7D4F"/></g>
+<g><title>Morning summary in one chat assistant: passed</title><circle cx="590" cy="125" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="129.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="32.0" y="151.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Morning summary in a second assistant</text>
+<g><title>Morning summary in a second assistant: passing</title><circle cx="470" cy="147" r="6.5" fill="#2F7D4F"/></g>
+<g><title>Morning summary in a second assistant: passed</title><circle cx="590" cy="147" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="151.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="32.0" y="173.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Ask by voice assistant</text>
+<text x="470.0" y="173.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="middle">no probe</text>
+<g><title>Ask by voice assistant: passed</title><circle cx="590" cy="169" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="173.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="32.0" y="195.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Phone widget</text>
+<text x="470.0" y="195.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="middle">no probe</text>
+<g><title>Phone widget: passed</title><circle cx="590" cy="191" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="195.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="32.0" y="217.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">One connector answers from any chat</text>
+<g><title>One connector answers from any chat: passing</title><circle cx="470" cy="213" r="6.5" fill="#2F7D4F"/></g>
+<g><title>One connector answers from any chat: passed</title><circle cx="590" cy="213" r="6.5" fill="#2F7D4F"/></g>
+<text x="700.0" y="217.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<text x="20.0" y="239.0" font-family="Geist,sans-serif" font-size="10.5" fill="#1F4FE0" text-anchor="start" font-weight="600">Did the outcome reach me?</text>
+<line x1="20" y1="244" x2="740" y2="244" stroke="#B9C0CC" stroke-width=".8"/>
+<text x="32.0" y="261.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Morning screen names what needs me</text>
+<g><title>Morning screen names what needs me: passing</title><circle cx="470" cy="257" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="261.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Morning screen names what needs me: failed</title><circle cx="700" cy="257" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="283.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Breaks in when it should</text>
+<g><title>Breaks in when it should: passing</title><circle cx="470" cy="279" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="283.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Breaks in when it should: failed</title><circle cx="700" cy="279" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="305.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Confirmations reach me in time</text>
+<g><title>Confirmations reach me in time: stale</title><circle cx="470" cy="301" r="6.5" fill="#B7791F"/></g>
+<text x="590.0" y="305.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Confirmations reach me in time: failed</title><circle cx="700" cy="301" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="327.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Overnight research worth reading</text>
+<g><title>Overnight research worth reading: passing</title><circle cx="470" cy="323" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="327.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Overnight research worth reading: failed</title><circle cx="700" cy="323" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="349.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Contacts going cold match my mail</text>
+<g><title>Contacts going cold match my mail: passing</title><circle cx="470" cy="345" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="349.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Contacts going cold match my mail: failed</title><circle cx="700" cy="345" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="371.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Security findings are real</text>
+<g><title>Security findings are real: passing</title><circle cx="470" cy="367" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="371.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Security findings are real: failed</title><circle cx="700" cy="367" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="393.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Fallback model switch announced</text>
+<g><title>Fallback model switch announced: passing</title><circle cx="470" cy="389" r="6.5" fill="#2F7D4F"/></g>
+<text x="590.0" y="393.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Fallback model switch announced: failed</title><circle cx="700" cy="389" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="415.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Advisory picks I would act on</text>
+<g><title>Advisory picks I would act on: untested</title><circle cx="470" cy="411" r="6.5" fill="#B9C0CC"/></g>
+<text x="590.0" y="415.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Advisory picks I would act on: failed</title><circle cx="700" cy="411" r="6.5" fill="#b85c38"/></g>
+<text x="32.0" y="437.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">Weekly brief usable as analysis</text>
+<text x="470.0" y="437.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#5E6A7D" text-anchor="middle">no probe</text>
+<text x="590.0" y="437.0" font-family="Geist Mono,monospace" font-size="8.5" fill="#B9C0CC" text-anchor="middle">not run</text>
+<g><title>Weekly brief usable as analysis: failed</title><circle cx="700" cy="433" r="6.5" fill="#b85c38"/></g>
+<circle cx="26" cy="462" r="5.5" fill="#2F7D4F"/><text x="36.0" y="466.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="start">passing</text>
+<circle cx="116" cy="462" r="5.5" fill="#b85c38"/><text x="126.0" y="466.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="start">failed</text>
+<circle cx="206" cy="462" r="5.5" fill="#B7791F"/><text x="216.0" y="466.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="start">stale</text>
+<circle cx="296" cy="462" r="5.5" fill="#B9C0CC"/><text x="306.0" y="466.0" font-family="Geist,sans-serif" font-size="9.5" fill="#3F4A5C" text-anchor="start">untested</text>
+<text x="740.0" y="466.0" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="end">Probe status at the time of writing</text>
+</svg><p class="diagram-caption">Figure 8. Two kinds of check on the same system. The first round of hand checks asked whether each door worked, and passed. The next round asked whether each responsibility produced an outcome the principal could use, and every one failed, while most of the jobs behind them were passing their automated probes.</p></div>
+<p>Each failure became a requirement in its own right. The stale card became expiry and the check before showing. The lost notifications became the case for an interruption budget. The scattered stores became the single record of Part 4. The gap between probes and outcome checks became continuous verification against outcomes, which Part 9 covers. The core was rebuilt twice in the months that followed, first around that record and then to bring in a second agent from another vendor.</p>
+<p>The brief came first, and every later decision in this series answers to one of its nine lines. Part 2 takes the third line, how a system reaches its user at the right moment without becoming one more source of noise. Part 3 is where the build began to loop, and what it took to stop it.</p>
+
+<div class="sources"><h2 id="sources">Sources</h2><h3>Primary: the author&rsquo;s builds, deployments, tests and experiments</h3><p>Requirements brief and written character specification for the system, drafted before the first build. Author&rsquo;s build records</p><p>Push-policy log: every candidate notification with its outcome and the reason, read as a 24-hour sample. System records</p><p>Commitment-ledger replay over thirty days of the author&rsquo;s sent mail, run before the ledger was trusted. Author&rsquo;s experiment</p><p>Capability verification board: automated probes per capability, and weekly hand checks of outcomes. System records</p><p>Usage observations of the first version: the screen, the weekly brief, notifications and stale cards. Author&rsquo;s notes</p><p><a href="/work/putting-a-price-on-ai-mistakes.html">Rahman, T. (2026). Putting a Price on AI Mistakes. Cost-sensitive decision thresholds, the method behind the raise-or-hold decision</a></p><p><a href="/work/governed-agent-memory.html">Rahman, T. (2026). Governed Memory for Multi-Agent Systems</a></p><p><a href="/work/loop-graph-runtime.html">Rahman, T. (2026). Building a Loop and Graph Runtime for Agents</a></p><p><a href="/work/ai-agent-build-gradient.html">Rahman, T. (2026). The AI Agent Build Gradient</a></p><h3>Secondary: published research and practice</h3><p><a href="https://hbr.org/2020/05/the-case-for-a-chief-of-staff" target="_blank" rel="noopener">Ciampa, D. (2020). The Case for a Chief of Staff. Harvard Business Review, May&ndash;June 2020</a></p><p><a href="https://www.cgl.ucsf.edu/Outreach/pc204/NoSilverBullet.html" target="_blank" rel="noopener">Brooks, F. P. (1987). No Silver Bullet: Essence and Accidents of Software Engineering. IEEE Computer 20(4), 10-19. First presented at IFIP, 1986</a></p><p><a href="https://atelierdesfuturs.org/wp-content/uploads/2025/07/1971-simon.pdf" target="_blank" rel="noopener">Simon, H. A. (1971). Designing Organizations for an Information-Rich World. In M. Greenberger (ed.), Computers, Communications, and the Public Interest. Johns Hopkins Press</a></p><p><a href="https://dl.acm.org/doi/10.1145/1357054.1357072" target="_blank" rel="noopener">Mark, G., Gudith, D. and Klocke, U. (2008). The Cost of Interrupted Work: More Speed and Stress. Proceedings of CHI 2008</a></p><p><a href="https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html" target="_blank" rel="noopener">Leroy, S. (2009). Why Is It So Hard to Do My Work? The Challenge of Attention Residue When Switching Between Work Tasks. Organizational Behavior and Human Decision Processes 109(2), 168-181</a></p><p><a href="https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf" target="_blank" rel="noopener">Weiser, M. and Brown, J. S. (1995). Designing Calm Technology. Xerox PARC</a></p><p><a href="https://www.enterpriseintegrationpatterns.com/" target="_blank" rel="noopener">Hohpe, G. and Woolf, B. (2003). Enterprise Integration Patterns. Addison-Wesley</a></p><p><a href="https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA057655.xhtml" target="_blank" rel="noopener">Sheridan, T. B. and Verplank, W. L. (1978). Human and Computer Control of Undersea Teleoperators. MIT Man-Machine Systems Laboratory</a></p><p><a href="https://www.researchgate.net/publication/11596569_A_model_for_types_and_levels_of_human_interaction_with_automation" target="_blank" rel="noopener">Parasuraman, R., Sheridan, T. B. and Wickens, C. D. (2000). A Model for Types and Levels of Human Interaction with Automation. IEEE Transactions on Systems, Man, and Cybernetics, Part A 30(3), 286-297</a></p><p><a href="https://www.cs.purdue.edu/homes/ninghui/readings/AccessControl/brewer_nash_89.pdf" target="_blank" rel="noopener">Brewer, D. F. C. and Nash, M. J. (1989). The Chinese Wall Security Policy. Proceedings of the IEEE Symposium on Security and Privacy, 206-214</a></p><p><a href="https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders" target="_blank" rel="noopener">Bezos, J. (2017). 2016 Letter to Shareholders. Amazon</a></p><p><a href="https://arxiv.org/abs/2310.13548" target="_blank" rel="noopener">Sharma, M. et al. (2023). Towards Understanding Sycophancy in Language Models. arXiv:2310.13548</a></p></div>
+
+</main>
+</div>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Tawhid Rahman. All rights reserved.</p>
+  <p>Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" style="color:var(--teal);text-decoration:none">CC BY-NC-ND 4.0</a>. Share with attribution. Do not modify or use commercially without permission.</p>
+  <div class="disclaimer">
+    <p>Describes one system designed, built and used by one person. Part names in the figures are generic and the number of parts drawn is illustrative.</p>
+  </div>
+</footer>
+
+<script>
+(function(){var secs=document.querySelectorAll('h2[id]'),links=document.querySelectorAll('.toc-rail a');var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.remove('active')});var t=document.querySelector('.toc-rail a[href="#'+e.target.id+'"]');if(t)t.classList.add('active')}})},{rootMargin:'-15% 0px -75% 0px'});secs.forEach(function(s){obs.observe(s)})})();
+
+(function(){var svg=document.querySelector('.zmap');if(!svg)return;var full=[0,0,900,600],cur=full.slice(),anim=null;
+var boxes={};svg.querySelectorAll('.zarea').forEach(function(g){var r=g.querySelector('.zbox');var x=+r.getAttribute('x'),y=+r.getAttribute('y'),w=+r.getAttribute('width'),h=+r.getAttribute('height');var pw=w+30,ph=pw/1.5;if(ph<h+30){ph=h+30;pw=ph*1.5}boxes[g.dataset.zoom]=[x+w/2-pw/2,y+h/2-ph/2,pw,ph]});
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function set(v){svg.setAttribute('viewBox',v.map(function(n){return n.toFixed(1)}).join(' '));cur=v}
+function go(key){var to=key==='whole'?full:boxes[key];if(!to)return;
+document.querySelectorAll('.zctl button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.zoom===key?'true':'false')});
+svg.classList.toggle('moving',key!=='whole');if(anim)cancelAnimationFrame(anim);
+if(reduce){set(to);return}var from=cur.slice(),t0=null;
+function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/650);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;set(from.map(function(f,i){return f+(to[i]-f)*k}));if(k<1)anim=requestAnimationFrame(step)}
+anim=requestAnimationFrame(step)}
+document.querySelectorAll('[data-zoom]').forEach(function(el){el.addEventListener('click',function(e){e.stopPropagation();var k=el.dataset.zoom;var pressed=document.querySelector('.zctl button[aria-pressed="true"]');go(k!=='whole'&&pressed&&pressed.dataset.zoom===k&&el.tagName!=='BUTTON'?'whole':k)});
+if(el.tagName!=='BUTTON')el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}})});
+svg.addEventListener('keydown',function(e){if(e.key==='Escape')go('whole')});})();
+
+(function(){document.querySelectorAll('.hlfig').forEach(function(svg){var nodes=svg.querySelectorAll('.hl-node');
+function on(k){svg.classList.add('hl-on');svg.querySelectorAll('.hl-edge').forEach(function(e){e.classList.toggle('hl',(' '+e.getAttribute('data-of')+' ').indexOf(' '+k+' ')>-1)})}
+function off(){svg.classList.remove('hl-on');svg.querySelectorAll('.hl-edge.hl').forEach(function(e){e.classList.remove('hl')})}
+nodes.forEach(function(n){var k=n.getAttribute('data-hl');n.addEventListener('mouseenter',function(){on(k)});n.addEventListener('focus',function(){on(k)});n.addEventListener('mouseleave',off);n.addEventListener('blur',off)})})})();
+
+(function(){var r=document.getElementById('meshn');if(!r)return;var g=document.querySelector('.meshfig .meshbody'),out=document.getElementById('meshout');
+function T(x,y,s,sz,f,a,w){return '<text x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" font-family="Geist,sans-serif" font-size="'+sz+'" fill="'+f+'" text-anchor="'+a+'"'+(w?' font-weight="'+w+'"':'')+'>'+s+'</text>'}
+function draw(n){var o='',R=105,P=[],Q=[],i,j;for(i=0;i<n;i++){var a=2*Math.PI*i/n-Math.PI/2;P.push([190+R*Math.cos(a),175+R*Math.sin(a)]);Q.push([570+R*Math.cos(a),175+R*Math.sin(a)])}
+for(i=0;i<n;i++)for(j=i+1;j<n;j++)o+='<line x1="'+P[i][0].toFixed(1)+'" y1="'+P[i][1].toFixed(1)+'" x2="'+P[j][0].toFixed(1)+'" y2="'+P[j][1].toFixed(1)+'" stroke="#b85c38" stroke-width="1" opacity=".55"/>';
+P.forEach(function(p){o+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/>'});
+Q.forEach(function(p){o+='<line x1="570" y1="175" x2="'+p[0].toFixed(1)+'" y2="'+p[1].toFixed(1)+'" stroke="#1F4FE0" stroke-width="1.4"/><circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="#fff" stroke="#0F1720" stroke-width="1.3"/>'});
+o+='<circle cx="570" cy="175" r="20" fill="#1F4FE0"/><text x="570" y="178.5" font-family="Geist Mono,monospace" font-size="9" fill="#fff" text-anchor="middle">hub</text>';
+o+=T(190,310,'Person as broker: '+(n*(n-1)/2)+' paths to carry',11,'#b85c38','middle',600)+T(570,310,'Coordinator as hub: '+n+' connections',11,'#1F4FE0','middle',600);
+g.innerHTML=o;out.textContent=n}
+r.addEventListener('input',function(){draw(+r.value)})})();
+
+</script>
+</body>
+</html>
