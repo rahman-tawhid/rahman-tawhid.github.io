@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t2 d2">
+<title id="t2">Three tiers of shared memory, with write rules tightening as blast radius grows</title>
+<desc id="d2">Top tier: durable shared facts, no direct writes, changed only through an approved proposal that passes a two-part test. Middle tier: one capped section per project, overwritten only by its owner and only when something changed, read whole at every session start. Bottom tier: append-only decision log with supersession links and stored refusals, searched for the current entry. Conflicts resolve by most recent date.</desc>
+<defs><marker id="ah5E6A7D" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5E6A7D"/></marker><marker id="ah1F4FE0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F4FE0"/></marker><marker id="ahB5462F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B5462F"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">GOVERNING DELETION IN SHARED AI MEMORY</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Three tiers of shared memory, with write rules that tighten as the blast radius grows</text>
+<rect x="48" y="130" width="760" height="126" rx="10" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="2"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#1F4FE0" text-anchor="start">TIER 1 · SPINE</text>
+<text x="72" y="196" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Durable facts every project trusts</text>
+<text x="72" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">the eliminated list among them</text>
+<text x="440" y="196" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="start">No direct writes by anyone</text>
+<text x="440" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#3F4A5C" text-anchor="start">Changed only by an approved proposal</text>
+<text x="790" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="end">read by every project</text>
+<rect x="48" y="280" width="760" height="126" rx="10" fill="#FFF2D4" stroke="#B7791F" stroke-width="2"/>
+<text x="72" y="314" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#B7791F" text-anchor="start">TIER 2 · ACTIVE STATE</text>
+<text x="72" y="346" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">One short section per project</text>
+<text x="72" y="372" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">overwritten in full by its owner</text>
+<text x="440" y="346" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="start">Write only when something in the section changed</text>
+<text x="440" y="372" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#3F4A5C" text-anchor="start">An old date is information: never refresh it</text>
+<text x="790" y="314" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="end">read whole, every session</text>
+<rect x="48" y="430" width="760" height="126" rx="10" fill="#FFFFFF" stroke="#5E6A7D" stroke-width="2"/>
+<text x="72" y="464" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#5E6A7D" text-anchor="start">TIER 3 · DECISION LOG</text>
+<text x="72" y="496" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Append-only decisions and refusals</text>
+<text x="72" y="522" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">each linked to the entry it supersedes</text>
+<text x="440" y="496" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="start">Searched for the entry nothing has superseded</text>
+<text x="440" y="522" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#3F4A5C" text-anchor="start">Never loaded whole · refusals checked before proposing</text>
+<text x="790" y="464" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="end">searched, never loaded</text>
+<rect x="840" y="130" width="312" height="426" rx="10" fill="#FFFFFF" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="864" y="166" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#1F4FE0" text-anchor="start">PROMOTION TEST</text>
+<text x="864" y="196" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">A proposal for Tier 1 must pass both:</text>
+<rect x="864" y="212" width="264" height="58" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="882" y="238" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="start">1  Still true in 90 days</text>
+<text x="882" y="258" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#3F4A5C" text-anchor="start">keeps out the transient</text>
+<rect x="864" y="282" width="264" height="58" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="882" y="308" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="start">2  Changes another project</text>
+<text x="882" y="328" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#3F4A5C" text-anchor="start">keeps out the private</text>
+<text x="864" y="372" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Fails? To the log, or nowhere.</text>
+<text x="864" y="404" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#1F4FE0" text-anchor="start">CONFLICTS</text>
+<text x="864" y="430" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="start">Most recent date wins.</text>
+<text x="864" y="452" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">No model-written reconciliation.</text>
+<text x="864" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Same date: the human decides.</text>
+<text x="864" y="512" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:14px;font-weight:700;fill:#1F4FE0" text-anchor="start">APPROVAL</text>
+<text x="864" y="536" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="start">Live chat only.</text>
+<text x="48" y="610" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Write discipline tightens upward: Tier 3 accepts anything that qualifies, Tier 2 accepts what its owner writes,</text>
+<text x="48" y="632" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Tier 1 accepts nothing without a person saying yes.</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Schematic. Simplified from the full architecture at rahman-tawhid.github.io/work/governed-agent-memory.html. Figure: Tawhid Rahman.</text>
+</svg>
