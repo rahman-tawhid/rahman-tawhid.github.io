@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>An Interruption Budget for Proactive Assistants | Tawhid Rahman</title>
+<meta name="description" content="A week in which an AI chief of staff told its user everything, what a weekly message budget did to that week in a replay, and why the kind of message has to be settled before the count.">
+<meta name="author" content="Tawhid Rahman">
+<meta name="keywords" content="AI chief of staff, proactive assistant, notifications, interruption, alert fatigue, attention, system design">
+<meta property="og:title" content="An Interruption Budget for Proactive Assistants">
+<meta property="og:description" content="Engineering a Personal AI Chief of Staff, Part 2 of 11. The noisy week, the replay, and why kind comes before count.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rahman-tawhid.github.io/work/interruption-budget-proactive-assistants.html">
+<meta property="og:image" content="https://rahman-tawhid.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>.series{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.2rem 0 1.4rem;padding:.7rem .95rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;font-size:.86rem;color:var(--text-secondary)}.series b{font-weight:600;color:var(--text-primary)}.series .part{font-family:var(--mono);font-size:.78rem;color:var(--accent)}.series ol{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}.series li{width:1.55rem;height:1.55rem;display:grid;place-items:center;border:1px solid var(--border);border-radius:5px;font-family:var(--mono);font-size:.72rem;color:var(--text-tertiary)}.series li.on{background:var(--accent);border-color:var(--accent);color:#fff}.series li a{color:inherit;text-decoration:none;display:block;width:100%;text-align:center}</style>
+<style>.figctl{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.2rem;margin:0 0 .8rem;font-size:.82rem;color:var(--text-secondary)}.figctl label{display:flex;align-items:center;gap:.5rem}.figctl input[type=range]{width:170px;accent-color:var(--accent)}.figctl select{font:inherit;color:var(--text-primary);background:var(--bg-card);border:1px solid var(--border-strong);border-radius:6px;padding:.3rem .5rem;min-height:32px}.figctl output{font-family:var(--mono);color:var(--accent);min-width:2rem}.verdict{margin:.6rem 0 0;padding:.7rem .9rem;border-left:3px solid var(--accent);background:var(--bg-card);font-size:.9rem;color:var(--text-primary)}</style>
+</head>
+<body class="fig-scroll">
+<header class="site-header">
+  <a class="brand" href="/"><span class="brand-name">Tawhid Rahman</span></a>
+  <div class="header-controls">
+    <a class="header-link" href="/">All work</a>
+    <a class="header-link" href="https://www.linkedin.com/in/tawhidurr/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="header-link" href="https://substack.com/@tawhidr" target="_blank" rel="noopener">Substack</a>
+  </div>
+</header>
+<div class="page-wrapper">
+<nav class="toc-rail" aria-label="Table of contents"><h3>Contents</h3>
+<a href="#path">The path of a message</a><a href="#price">The price of an interruption</a><a href="#week">The noisy week</a><a href="#count">A budget by count</a><a href="#kind">Kind before count</a><a href="#hours">The hours</a><a href="#silence">The other failure</a><a href="#reading">The current reading</a><a href="#sources">Sources</a>
+</nav>
+<main class="main-content">
+
+<section class="hero">
+  <p class="hero-eyebrow">Systems Architecture &middot; Series</p>
+  <h1>An Interruption Budget for Proactive Assistants</h1>
+  <div class="series" aria-label="Series"><span><b>Engineering a Personal AI Chief of Staff</b> &middot; <span class="part">Part 2 of 11</span></span><ol><li><a href="/work/design-requirements-personal-ai-chief-of-staff.html" aria-label="Part 1">1</a></li><li class="on" aria-current="page">2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li><li>11</li></ol></div>
+  <p class="hero-subtitle">What happened when an AI chief of staff told me everything it thought I should know, what a budget did to that week in a replay, and the order of tests that decides what may interrupt.</p>
+  <div class="hero-meta"><span>Tawhid Rahman</span><span>2027</span><span>~11 min read</span><span>One logged week and a replay</span></div>
+</section>
+
+<p>For one week I let my AI chief of staff tell me everything it thought I should know. It sent about five messages a day to my phone, outside the fixed morning and evening ones. The log records no tap on any of them. Roughly three in four were about the system itself: a job that had run degraded, a feed that had failed, a scheduled check that had missed its report. The questions I had to answer were in the same stream, unbidden reports on either side of them, and they went past with the rest.</p>
+<p><a href="/work/design-requirements-personal-ai-chief-of-staff.html">Part 1</a> of this series set out the brief, and its third line is the subject here: reach me only when it matters, and never with nothing. The line describes two opposite failures. A system that raises too much teaches its reader to ignore it. One that raises too little lets a deadline slip and leaves no trace of having known.</p>
+<p>I first treated the problem as one of quantity and gave the system a weekly budget. Then I replayed the noisy week through that budget before switching anything on, and most of the allowance went to the wrong messages. The count has to come late, after a rule about which kinds of message may compete for it.</p>
+<h2 id="path">The path of a message</h2>
+<p>Figure 1 opens the attention area of the responsibility map in Part 1, at the point where a message is about to leave the system. The reading is finished by then. Mail, notes, feeds and job reports have been collected, duplicates have been removed, and what remains is a candidate: one sentence, a reason, and the single item it refers to.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A candidate message passes five gates in order: kind, today, hours, budget and a final check. A message stopped at any gate is logged with its reason; one that passes all five reaches the phone.">
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5E6A7D"/></marker></defs>
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b85c38"/></marker></defs>
+<text x="20" y="20" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">ATTENTION · THE PATH OF ONE CANDIDATE MESSAGE</text>
+<rect x="20" y="92" width="88" height="74" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="64" y="124" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="middle" font-weight="600">Candidate</text>
+<text x="64" y="141" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="middle">sentence, reason,</text>
+<text x="64" y="153" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="middle">one item</text>
+<line x1="108" y1="129" x2="127" y2="129" stroke="#5E6A7D" stroke-width="1.3" marker-end="url(#a1)"/>
+<rect x="130" y="82" width="98" height="94" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="140" y="98" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">1</text>
+<text x="179" y="120" font-family="Geist,sans-serif" font-size="12.5" fill="#0F1720" text-anchor="middle" font-weight="600">Kind</text>
+<text x="179" y="140" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">a decision, or a</text>
+<text x="179" y="152" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">report on the system?</text>
+<line x1="179" y1="178" x2="179" y2="216" stroke="#b85c38" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+<text x="179" y="232" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">worked through by</text>
+<text x="179" y="244" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">the system</text>
+<line x1="228" y1="129" x2="247" y2="129" stroke="#5E6A7D" stroke-width="1.3" marker-end="url(#a1)"/>
+<rect x="250" y="82" width="98" height="94" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="260" y="98" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">2</text>
+<text x="299" y="120" font-family="Geist,sans-serif" font-size="12.5" fill="#0F1720" text-anchor="middle" font-weight="600">Today</text>
+<text x="299" y="140" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">must I decide it</text>
+<text x="299" y="152" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">within a day?</text>
+<line x1="299" y1="178" x2="299" y2="216" stroke="#b85c38" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+<text x="299" y="232" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">kept for the</text>
+<text x="299" y="244" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">next check-in</text>
+<line x1="348" y1="129" x2="367" y2="129" stroke="#5E6A7D" stroke-width="1.3" marker-end="url(#a1)"/>
+<rect x="370" y="82" width="98" height="94" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="380" y="98" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">3</text>
+<text x="419" y="120" font-family="Geist,sans-serif" font-size="12.5" fill="#0F1720" text-anchor="middle" font-weight="600">Hours</text>
+<text x="419" y="140" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">outside protected</text>
+<text x="419" y="152" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">hours?</text>
+<line x1="419" y1="178" x2="419" y2="216" stroke="#b85c38" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+<text x="419" y="232" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">waits until</text>
+<text x="419" y="244" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">they end</text>
+<line x1="468" y1="129" x2="487" y2="129" stroke="#5E6A7D" stroke-width="1.3" marker-end="url(#a1)"/>
+<rect x="490" y="82" width="98" height="94" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="500" y="98" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">4</text>
+<text x="539" y="120" font-family="Geist,sans-serif" font-size="12.5" fill="#0F1720" text-anchor="middle" font-weight="600">Budget</text>
+<text x="539" y="140" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">room left in the</text>
+<text x="539" y="152" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">last seven days?</text>
+<line x1="539" y1="178" x2="539" y2="216" stroke="#b85c38" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+<text x="539" y="232" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">kept, with</text>
+<text x="539" y="244" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">its estimate</text>
+<line x1="588" y1="129" x2="607" y2="129" stroke="#5E6A7D" stroke-width="1.3" marker-end="url(#a1)"/>
+<rect x="610" y="82" width="98" height="94" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="620" y="98" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">5</text>
+<text x="659" y="120" font-family="Geist,sans-serif" font-size="12.5" fill="#0F1720" text-anchor="middle" font-weight="600">Final check</text>
+<text x="659" y="140" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">still true, new, and</text>
+<text x="659" y="152" font-family="Geist,sans-serif" font-size="8.8" fill="#5E6A7D" text-anchor="middle">naming one item?</text>
+<line x1="659" y1="178" x2="659" y2="216" stroke="#b85c38" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a2)"/>
+<text x="659" y="232" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">dropped or</text>
+<text x="659" y="244" font-family="Geist,sans-serif" font-size="9" fill="#3F4A5C" text-anchor="middle">corrected</text>
+<line x1="708" y1="129" x2="724" y2="129" stroke="#1F4FE0" stroke-width="2" marker-end="url(#a3)"/>
+<defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker></defs>
+<rect x="726" y="96" width="20" height="66" rx="5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.2"/>
+<text x="736" y="78" font-family="Geist,sans-serif" font-size="10.5" fill="#1F4FE0" text-anchor="middle" font-weight="600">Phone</text>
+<rect x="120" y="262" width="620" height="34" rx="6" fill="#FBF4F0" stroke="#b85c38" stroke-width="1"/>
+<text x="430" y="283" font-family="Geist,sans-serif" font-size="10.5" fill="#0F1720" text-anchor="middle">Every message stopped at a gate is kept in the log with its reason</text>
+</svg><p class="diagram-caption">Figure 1. The path of one candidate message through the attention area. Five gates run in order, and a message stopped at any of them is kept with its reason. Stage names are generic.</p></div>
+<p>The first gate asks what kind of message it is. The second asks whether it needs a decision from me within a day. Next come the hours, since a message that passes at midnight, however urgent it looks, still waits for the morning. The budget is fourth. The last gate checks the message again at the moment of sending, because its fact may have changed while it waited.</p>
+<p>A message stopped at any gate is kept, with the reason written beside it. I can open the log and see each one that was held and why. A filter that discards its rejects cannot be audited, and what was held is the part I most need to check.</p>
+<h2 id="price">The price of an interruption</h2>
+<p>Eric Horvitz, Andy Jacobs and David Hovel gave the problem its economic form at Microsoft Research in 1999. Their paper, &ldquo;Attention-Sensitive Alerting&rdquo;, weighs the cost of deferring an alert against the cost of interrupting. An alert goes out when its net value is positive. They called human attention &ldquo;the most valuable and scarcest commodity in human-computer interaction&rdquo;, and they built an email system on that premise.</p>
+<p>Timing changes the price. Shamsi Iqbal and Brian Bailey showed in 2008 that notifications scheduled at breakpoints in a task caused less frustration than notifications delivered at once, and people reacted to them faster. Nicholas Fitz and colleagues ran a field experiment in 2019 with 237 people. Those whose phone notifications arrived in three batches a day felt more attentive and more in control. Those who received none reported more anxiety and more fear of missing out, with few of the benefits.</p>
+<p>That last result argues against the obvious remedy. Switching the messages off would have ended the noise and started a different worry. My brief had already ruled it out, in the words never with nothing.</p>
+<p>Volume raises the price as well. Jessica Ancker and colleagues studied 112 primary care clinicians over three and a half years and found that the likelihood of accepting a reminder dropped by 30% with each additional reminder in the same encounter.</p>
+<h2 id="week">The noisy week</h2>
+<p>The noise in my own week had a cause, and I had written it. Some days earlier a failure had gone unreported, so I had added a rule that nothing fails without telling me. The rule worked as written. Each degraded job and late report became a message, with a proposed fix and a button to approve it.</p>
+<p>Figure 2 sorts the week by kind. About three in four messages described the machinery. A little under a quarter asked for something only I could give, an answer or an approval. The few that remained repeated what my calendar already showed.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Share of phone messages by kind in one week: 73 percent about the system itself, 18 percent questions for me, 6 percent approvals, 3 percent calendar repeats. None was tapped.">
+<text x="20" y="20" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">THE NOISY WEEK · SHARE OF PHONE MESSAGES BY KIND</text>
+<text x="20" y="60" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">About the system itself</text>
+<text x="20" y="75" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">degraded jobs, late reports, setup notices</text>
+<rect x="250" y="48" width="410" height="24" rx="4" fill="#F3F5F9" stroke="none" stroke-width="0"/>
+<rect x="250" y="48" width="298.2" height="24" rx="4" fill="#b85c38" stroke="none" stroke-width="0"/>
+<text x="672" y="64" font-family="Geist Mono,monospace" font-size="11" fill="#0F1720" text-anchor="start">73%</text>
+<text x="20" y="110" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Questions for me</text>
+<text x="20" y="125" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">an answer only I could give</text>
+<rect x="250" y="98" width="410" height="24" rx="4" fill="#F3F5F9" stroke="none" stroke-width="0"/>
+<rect x="250" y="98" width="74.5" height="24" rx="4" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="672" y="114" font-family="Geist Mono,monospace" font-size="11" fill="#0F1720" text-anchor="start">18%</text>
+<text x="20" y="160" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Approvals with a deadline</text>
+<text x="20" y="175" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">sent unless I stopped them</text>
+<rect x="250" y="148" width="410" height="24" rx="4" fill="#F3F5F9" stroke="none" stroke-width="0"/>
+<rect x="250" y="148" width="24.8" height="24" rx="4" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="672" y="164" font-family="Geist Mono,monospace" font-size="11" fill="#0F1720" text-anchor="start">6%</text>
+<text x="20" y="210" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Repeats of the calendar</text>
+<text x="20" y="225" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">already visible elsewhere</text>
+<rect x="250" y="198" width="410" height="24" rx="4" fill="#F3F5F9" stroke="none" stroke-width="0"/>
+<rect x="250" y="198" width="12.4" height="24" rx="4" fill="#B9C0CC" stroke="none" stroke-width="0"/>
+<text x="672" y="214" font-family="Geist Mono,monospace" font-size="11" fill="#0F1720" text-anchor="start">3%</text>
+<line x1="20" y1="250" x2="740" y2="250" stroke="#B9C0CC" stroke-width="1"/>
+<text x="20" y="270" font-family="Geist,sans-serif" font-size="11.5" fill="#0F1720" text-anchor="start" font-weight="600">Taps recorded on any of them</text>
+<text x="672" y="270" font-family="Geist Mono,monospace" font-size="11" fill="#b85c38" text-anchor="start">0%</text>
+</svg><p class="diagram-caption">Figure 2. One week of messages to the phone, by kind, outside the fixed morning and evening ones. Shares are of all messages sent that week, rounded. The log recorded no tap on any of them.</p></div>
+<p>No tap was logged on any of them, including the ones that needed me, though the log cannot show an answer I gave somewhere else. Raja Parasuraman and Victor Riley described the mechanism in 1997, in &ldquo;Humans and Automation: Use, Misuse, Disuse, Abuse&rdquo;. They traced much of the disuse of automation to alarms that go off falsely, and to designers who set an alarm&rsquo;s threshold without asking how rare the real event is. A message about a job I cannot repair from my phone is a false alarm to me, even when each word of it is true, and enough of them will detract from the one that is urgent.</p>
+<p>Google&rsquo;s site reliability engineers give the working rule for people on call. &ldquo;Every page should be actionable&rdquo;, says the monitoring chapter of their 2016 book, and it adds that a person can react with urgency only &ldquo;a few times a day&rdquo; before fatigue sets in. The same book caps an on-call shift at two incidents per twelve hours. My system has one person on call, and there is no next shift to hand over to.</p>
+<h2 id="count">A budget by count</h2>
+<p>The budget came next. It allows about one message a day, measured over any seven days so that a busy Tuesday can borrow from an empty Wednesday. Calendar repeats are not sent at all. A decision with a deadline inside a day, which only I can meet, goes out and is counted apart.</p>
+<p>Each remaining candidate carries an estimate of how likely I am to act on it. The estimate comes from the record of its kind, and a kind with no record starts at one half. Pierre-Simon Laplace proposed the same arithmetic in the eighteenth century, and Sandy Zabell traces its history in &ldquo;The Rule of Succession&rdquo;. Add one to the successes, add two to the attempts, and divide.</p>
+<p>Figure 3 shows how it behaves. One ignored message takes a new kind from a half to a third. By the eighth it has fallen to a tenth. The kind has priced its own messages out, and I did not have to write a rule against it.</p>
+<div class="diagram-wrapper estfig"><div class="figctl"><label for="es">Sent <input id="es" type="range" min="0" max="20" value="8"><output id="eso" for="es">8</output></label><label for="ea">Acted on <input id="ea" type="range" min="0" max="20" value="0"><output id="eao" for="ea">0</output></label><span>Estimate <output id="est" for="es ea">10%</output></span></div><svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The estimate that a message will be acted on, by number already sent and ignored. It starts at 50 percent, falls to 33 percent after one and to 10 percent after eight.">
+<text x="20" y="20" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">THE ESTIMATE FOR ONE KIND OF MESSAGE · (ACTED ON + 1) / (SENT + 2)</text>
+<line x1="70" y1="250" x2="690" y2="250" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="253.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">0%</text>
+<line x1="70" y1="212.0" x2="690" y2="212.0" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="215.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">10%</text>
+<line x1="70" y1="174.0" x2="690" y2="174.0" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="177.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">20%</text>
+<line x1="70" y1="136.0" x2="690" y2="136.0" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="139.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">30%</text>
+<line x1="70" y1="98.0" x2="690" y2="98.0" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="101.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">40%</text>
+<line x1="70" y1="60.0" x2="690" y2="60.0" stroke="#E3E7EE" stroke-width="1"/>
+<text x="60" y="63.5" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="end">50%</text>
+<text x="70" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">0</text>
+<text x="194" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">4</text>
+<text x="318" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">8</text>
+<text x="442" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">12</text>
+<text x="566" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">16</text>
+<text x="690" y="268" font-family="Geist Mono,monospace" font-size="9.5" fill="#5E6A7D" text-anchor="middle">20</text>
+<text x="380" y="288" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="middle">Messages of this kind already sent, none acted on</text>
+<polyline points="70,60.0 101,123.3 132,155.0 163,174.0 194,186.7 225,195.7 256,202.5 287,207.8 318,212.0 349,215.5 380,218.3 411,220.8 442,222.9 473,224.7 504,226.2 535,227.6 566,228.9 597,230.0 628,231.0 659,231.9 690,232.7" fill="none" stroke="#1F4FE0" stroke-width="2.2"/>
+<circle cx="70" cy="60.0" r="3" fill="#1F4FE0"/>
+<circle cx="101" cy="123.3" r="3" fill="#1F4FE0"/>
+<circle cx="132" cy="155.0" r="3" fill="#1F4FE0"/>
+<circle cx="163" cy="174.0" r="3" fill="#1F4FE0"/>
+<circle cx="194" cy="186.7" r="3" fill="#1F4FE0"/>
+<circle cx="225" cy="195.7" r="3" fill="#1F4FE0"/>
+<circle cx="256" cy="202.5" r="3" fill="#1F4FE0"/>
+<circle cx="287" cy="207.8" r="3" fill="#1F4FE0"/>
+<circle cx="318" cy="212.0" r="3" fill="#1F4FE0"/>
+<circle cx="349" cy="215.5" r="3" fill="#1F4FE0"/>
+<circle cx="380" cy="218.3" r="3" fill="#1F4FE0"/>
+<circle cx="411" cy="220.8" r="3" fill="#1F4FE0"/>
+<circle cx="442" cy="222.9" r="3" fill="#1F4FE0"/>
+<circle cx="473" cy="224.7" r="3" fill="#1F4FE0"/>
+<circle cx="504" cy="226.2" r="3" fill="#1F4FE0"/>
+<circle cx="535" cy="227.6" r="3" fill="#1F4FE0"/>
+<circle cx="566" cy="228.9" r="3" fill="#1F4FE0"/>
+<circle cx="597" cy="230.0" r="3" fill="#1F4FE0"/>
+<circle cx="628" cy="231.0" r="3" fill="#1F4FE0"/>
+<circle cx="659" cy="231.9" r="3" fill="#1F4FE0"/>
+<circle cx="690" cy="232.7" r="3" fill="#1F4FE0"/>
+<text x="111" y="119.33333333333334" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">one ignored: a third</text>
+<text x="324" y="200.0" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="start">eight ignored: a tenth</text>
+<circle id="estdot" cx="318" cy="212.0" r="7" fill="none" stroke="#b85c38" stroke-width="2.4"/>
+</svg><p class="diagram-caption">Figure 3. How the estimate for one kind of message falls when every message is ignored. Move the sliders to add messages that were acted on. The rust circle marks the setting.</p></div>
+<p>I replayed the noisy week through this budget, in time order, using only what had been known at each moment. It cut the stream hard, as Figure 4 shows. About seven in ten messages were held, and the total came down to the allowance plus the two approvals that could not wait.</p>
+<p>Then I read what it had kept. Of every seven messages inside the budget, five were still about the system itself. They had arrived early in the window, while their kinds still had a neutral record, and by the time the real questions came, the allowance was depleted. Four of the six questions meant for me were held. The budget had enforced the right number, and it had sent the wrong messages.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The noisy week replayed. With a count alone, nine messages were sent, five of them about the system, and four questions were held. With kind first, all 24 messages about the system are refused and eight questions and approvals remain.">
+<text x="20" y="20" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">THE SAME WEEK, REPLAYED TWO WAYS · ONE SQUARE IS ONE MESSAGE</text>
+<rect x="20" y="38" width="352" height="196" rx="8" fill="#fff" stroke="#B9C0CC" stroke-width="1.2"/>
+<rect x="388" y="38" width="352" height="196" rx="8" fill="#fff" stroke="#1F4FE0" stroke-width="1.6"/>
+<text x="36" y="62" font-family="Geist,sans-serif" font-size="13" fill="#0F1720" text-anchor="start" font-weight="600">Count alone</text>
+<text x="36" y="78" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">about one a day, best estimates first</text>
+<text x="404" y="62" font-family="Geist,sans-serif" font-size="13" fill="#0F1720" text-anchor="start" font-weight="600">Kind, then count</text>
+<text x="404" y="78" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">only a decision that needs me may compete</text>
+<text x="36" y="106" font-family="Geist,sans-serif" font-size="10.5" fill="#3F4A5C" text-anchor="start" font-weight="600">Sent</text>
+<rect x="100" y="94" width="15" height="15" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="119" y="94" width="15" height="15" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="138" y="94" width="15" height="15" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="157" y="94" width="15" height="15" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="176" y="94" width="15" height="15" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="195" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="214" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="233" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="252" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<text x="36" y="146" font-family="Geist,sans-serif" font-size="10.5" fill="#3F4A5C" text-anchor="start" font-weight="600">Held</text>
+<rect x="100" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="119" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="138" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="157" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="176" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="195" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="214" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="233" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="252" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="271" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="290" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="100" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="119" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="138" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="157" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="176" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="195" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="214" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="233" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="252" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="271" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="290" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="100" y="172" width="15" height="15" rx="3" fill="#fff" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="119" y="172" width="15" height="15" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<text x="36" y="216" font-family="Geist,sans-serif" font-size="9.5" fill="#0F1720" text-anchor="start">5 of the 9 sent were about the system, and 4 questions were held</text>
+<text x="404" y="100" font-family="Geist,sans-serif" font-size="10.5" fill="#3F4A5C" text-anchor="start" font-weight="600">May</text>
+<text x="404" y="113" font-family="Geist,sans-serif" font-size="10.5" fill="#3F4A5C" text-anchor="start" font-weight="600">compete</text>
+<rect x="468" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="487" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="506" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="525" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="544" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="563" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="582" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<rect x="601" y="94" width="15" height="15" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.1"/>
+<text x="404" y="146" font-family="Geist,sans-serif" font-size="10.5" fill="#3F4A5C" text-anchor="start" font-weight="600">Refused</text>
+<rect x="468" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="487" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="506" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="525" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="544" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="563" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="582" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="601" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="620" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="639" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="658" y="134" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="468" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="487" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="506" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="525" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="544" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="563" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="582" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="601" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="620" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="639" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="658" y="153" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="468" y="172" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="487" y="172" width="15" height="15" rx="3" fill="#fff" stroke="#b85c38" stroke-width="1.1"/>
+<rect x="506" y="172" width="15" height="15" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1.1"/>
+<text x="404" y="216" font-family="Geist,sans-serif" font-size="9.5" fill="#0F1720" text-anchor="start">All 8 left are questions or approvals</text>
+<rect x="20" y="252" width="14" height="14" rx="3" fill="#b85c38" stroke="#b85c38" stroke-width="1"/>
+<text x="42" y="263" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="start">about the system</text>
+<rect x="170" y="252" width="14" height="14" rx="3" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1"/>
+<text x="192" y="263" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="start">question or approval</text>
+<rect x="340" y="252" width="14" height="14" rx="3" fill="#fff" stroke="#B9C0CC" stroke-width="1"/>
+<text x="362" y="263" font-family="Geist,sans-serif" font-size="10" fill="#3F4A5C" text-anchor="start">calendar repeat</text>
+<text x="480" y="263" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="start">Filled: sent or in contention. Hollow: held or refused.</text>
+</svg><p class="diagram-caption">Figure 4. The noisy week replayed in time order. Left, a budget by count, with two approvals exempt because their deadline was inside a day. Right, the same week with the kind of message settled first.</p></div>
+<p>The arithmetic was sound, and it answered a question that should have come second. An estimate per kind can only learn after spending, so each new kind of noise gets a few free messages before the record turns against it. A system under construction produces new kinds of noise every week.</p>
+<h2 id="kind">Kind before count</h2>
+<p>The rule that fixed it takes one sentence. A message reaches my phone only when it asks for a decision I must make within a day. A report about the machinery is refused at the first gate, whatever its estimate, and goes to a list the system works through itself. The question of how many is asked only of what remains.</p>
+<p>Table 1 shows where each kind now goes. The rule applied to the same week leaves about a quarter of the messages in contention, and every one of them is a question or an approval. Those without a date are held in abeyance until the next time I sit down with the system.</p>
+<div class="table-wrap"><table class="ref-table"><thead><tr><th>Kind of message</th><th>Where it goes</th></tr></thead><tbody><tr><td>A decision I must make within a day</td><td>To the phone, at once or when protected hours end</td></tr><tr><td>A decision with no date, or a later one</td><td>Kept for the next time I check in</td></tr><tr><td>A report about the system</td><td>To the list the system works through itself</td></tr><tr><td>A failure past its time limit</td><td>To the phone, once per cause</td></tr><tr><td>A failure that blocks something due today</td><td>To the phone, as a decision</td></tr><tr><td>Something the calendar already shows</td><td>Not sent</td></tr><tr><td>The end-of-day report</td><td>Always sent, good day or bad</td></tr></tbody></table></div><p class="diagram-caption">Table 1. Where each kind of message goes, before any count is applied.</p>
+<p>The rule has two exceptions, and both concern failures. The first is a matter of consequence. If a failure in the machinery blocks something of mine that is due today, it stops being a report about the machinery. It becomes a decision, and it is sent as one.</p>
+<p>A smaller rule matters as much in daily use. Every message names one item, and the tap opens that item. The tap used to open a general page, and I was left to search it for the thing the message had promised. That gap alone would dissuade anyone from tapping twice. A message that cannot name its item is now refused as a fault in the code that produced it.</p>
+<h2 id="hours">The hours</h2>
+<p>The hours are the plainest gate and the least negotiable. They delimit the parts of the week the system may not enter: late at night, set hours in the evening, and the start of the weekend. A message that passes the first two gates in those hours waits, and it is judged again when they end. If its day has passed, it goes to the list.</p>
+<p>I began with a finer design, built on the breakpoint research. The system looked for the first free gap after midday and interleaved its messages between my meetings. It worked, and I took most of it out. Once the kind of message was right, there were so few left that their exact minute hardly mattered. The coarse rule about hours stayed.</p>
+<h2 id="silence">The other failure</h2>
+<p>The new rule had a flaw of its own, and it was the opposite one. Reports about the machinery now went to a list on a screen, and I had stopped opening that screen. The system had failures on record that I did not know about. It had found a way to circumvent my complaint about noise, which was to say nothing where I would hear it.</p>
+<p>Figure 5 plots the versions between the two failures. Each correction was reasonable, and each went too far.</p>
+<div class="diagram-wrapper "><svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four versions of the filter between two failures. The first erred towards silence, the second towards noise, the third towards silence again, and the fourth, where failures age before they are told, is near the middle.">
+<defs><marker id="p1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5E6A7D"/></marker></defs>
+<text x="20" y="20" font-family="Geist Mono,monospace" font-size="9.5" fill="#1F4FE0" text-anchor="start">FOUR VERSIONS OF THE FILTER · SCHEMATIC</text>
+<rect x="60" y="40" width="640" height="34" rx="4" fill="#FBF4F0" stroke="none" stroke-width="0"/>
+<text x="72" y="61" font-family="Geist,sans-serif" font-size="10.5" fill="#b85c38" text-anchor="start" font-weight="600">Fails as noise</text>
+<rect x="60" y="232" width="640" height="34" rx="4" fill="#FBF4F0" stroke="none" stroke-width="0"/>
+<text x="72" y="253" font-family="Geist,sans-serif" font-size="10.5" fill="#b85c38" text-anchor="start" font-weight="600">Fails as silence</text>
+<line x1="60" y1="153" x2="700" y2="153" stroke="#B9C0CC" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="72" y="147" font-family="Geist,sans-serif" font-size="9" fill="#5E6A7D" text-anchor="start">reach me only when it matters</text>
+<line x1="146" y1="202" x2="284" y2="104" stroke="#5E6A7D" stroke-width="1.4" marker-end="url(#p1)"/>
+<line x1="316" y1="104" x2="454" y2="202" stroke="#5E6A7D" stroke-width="1.4" marker-end="url(#p1)"/>
+<line x1="486" y1="202" x2="614" y2="165" stroke="#5E6A7D" stroke-width="1.4" marker-end="url(#p1)"/>
+<circle cx="130" cy="214" r="13" fill="#fff" stroke="#1F4FE0" stroke-width="1.8"/>
+<text x="130" y="218" font-family="Geist,sans-serif" font-size="11" fill="#1F4FE0" text-anchor="middle" font-weight="600">1</text>
+<circle cx="300" cy="92" r="13" fill="#fff" stroke="#1F4FE0" stroke-width="1.8"/>
+<text x="300" y="96" font-family="Geist,sans-serif" font-size="11" fill="#1F4FE0" text-anchor="middle" font-weight="600">2</text>
+<circle cx="470" cy="214" r="13" fill="#fff" stroke="#1F4FE0" stroke-width="1.8"/>
+<text x="470" y="218" font-family="Geist,sans-serif" font-size="11" fill="#1F4FE0" text-anchor="middle" font-weight="600">3</text>
+<circle cx="630" cy="153" r="13" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.8"/>
+<text x="630" y="157" font-family="Geist,sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="600">4</text>
+<line x1="130" y1="229" x2="130" y2="276" stroke="#B9C0CC" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="130" y="292" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="middle" font-weight="600">Fixed times and breakpoints</text>
+<text x="130" y="306" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="middle">it hardly ever broke in</text>
+<line x1="300" y1="107" x2="300" y2="276" stroke="#B9C0CC" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="300" y="292" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="middle" font-weight="600">Tell me every failure</text>
+<text x="300" y="306" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="middle">the noisy week</text>
+<line x1="470" y1="229" x2="470" y2="276" stroke="#B9C0CC" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="470" y="292" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="middle" font-weight="600">Kind before count</text>
+<text x="470" y="306" font-family="Geist,sans-serif" font-size="9.5" fill="#5E6A7D" text-anchor="middle">failures went unseen</text>
+<line x1="630" y1="168" x2="630" y2="276" stroke="#B9C0CC" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="630" y="292" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="middle" font-weight="600">Failures age, then</text>
+<text x="630" y="306" font-family="Geist,sans-serif" font-size="10" fill="#0F1720" text-anchor="middle" font-weight="600">one report a day</text>
+</svg><p class="diagram-caption">Figure 5. Four versions of the filter, placed by judgement between the two ways it can fail. Each correction overshot until failures were given time to age and a daily report was guaranteed.</p></div>
+<p>The answer was to let a failure age. A failed job is given time to recover. If it needs something only I can supply, it is told to me after two hours. If the system can repair it alone, it has a day, and a job that is merely running below par has three. Past those limits it is sent to my phone, once per cause however often the cause repeats, and no more than a few causes are sent in a day. This is the second exception to the first gate, and it is counted apart from the budget.</p>
+<p>The brief&rsquo;s other half, never with nothing, needed a message of its own. One short report now goes out at a fixed time each evening, good day or bad. It says how many jobs ran, how many failed and what waits for me. Because it always comes, I would notice at once if it did not, and that is the one signal a broken system can still give.</p>
+<p>The path is tested the same way each day. A failure is planted on purpose, and the evening report says whether it arrived. If the planted failure is missing, the first line reads that the alarm is broken.</p>
+<h2 id="reading">The current reading</h2>
+<p>In a recent 24-hour reading of the log, about thirty candidates were raised and one reached my phone. It was a request to approve a publication that was due within a day. The rest were held, each with its reason: a failure still inside its waiting time, a question with no date, a brief for a meeting already on the calendar.</p>
+<p>The measurement has a hole in it, and that single message shows where. The log marks it as not acted on, because it recorded no tap. The approval had come some hours later, in a chat. An estimate that learns from taps alone would have counted a useful message as a wasted one, and lowered the chance of the next. A tap is evidence that a message was useful. Its absence proves very little, and to treat it as proof would mean lowering the estimate of every message I answer somewhere else. The estimate has to learn from the decision itself.</p>
+<p>The numbers here come from one person&rsquo;s phone, a week of heavy building, and a log written by the system under test. The noisy week was noisier than normal, because so much was being changed. In another setting I would expect different ratios and the same order of gates.</p>
+<p>The brief asked for a system that reaches me only when it matters, and for a while I read that as a request for fewer messages. The count was the easy part. Deciding what a message is, before asking how many there have been, took four versions, and a week in which I tapped nothing. Part 3 stays inside the build at the point where every part of it was asking for one more improvement, and sets out what it took to stop.</p>
+
+<div class="sources"><h2 id="sources">Sources</h2><h3>Primary: the author&rsquo;s builds, logs and experiments</h3><p>Notification log of the system: every message sent to the phone in one week outside the fixed morning and evening ones, with its kind and any recorded tap. System records</p><p>Replay of that week through the budget by count, in time order, using only what was known at each moment, and a recount of the same week with the kind of message settled first. Author&rsquo;s experiment</p><p>Policy log of candidate messages with their outcome and reason, read as a 24-hour sample. System records</p><p><a href="/work/design-requirements-personal-ai-chief-of-staff.html">Rahman, T. (2026). Design Requirements for a Personal AI Chief of Staff. Part 1 of this series</a></p><h3>Published</h3><p><a href="https://arxiv.org/abs/1301.6707" target="_blank" rel="noopener">Horvitz, E., Jacobs, A. and Hovel, D. (1999). Attention-Sensitive Alerting. Proceedings of the Fifteenth Conference on Uncertainty in Artificial Intelligence, 305-313</a></p><p><a href="https://experts.illinois.edu/en/publications/effects-of-intelligent-notification-management-on-users-and-their/" target="_blank" rel="noopener">Iqbal, S. T. and Bailey, B. P. (2008). Effects of Intelligent Notification Management on Users and Their Tasks. CHI 2008, 93-102</a></p><p><a href="https://scholars.duke.edu/publication/1402953" target="_blank" rel="noopener">Fitz, N. et al. (2019). Batching smartphone notifications can improve well-being. Computers in Human Behavior 101, 84-94</a></p><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5387195/" target="_blank" rel="noopener">Ancker, J. S. et al. (2017). Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system. BMC Medical Informatics and Decision Making 17:36</a></p><p><a href="https://journals.sagepub.com/doi/10.1518/001872097778543886" target="_blank" rel="noopener">Parasuraman, R. and Riley, V. (1997). Humans and Automation: Use, Misuse, Disuse, Abuse. Human Factors 39(2), 230-253</a></p><p><a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener">Beyer, B., Jones, C., Petoff, J. and Murphy, N. R., eds. (2016). Site Reliability Engineering, chapter 6, Monitoring Distributed Systems</a></p><p><a href="https://sre.google/sre-book/being-on-call/" target="_blank" rel="noopener">Site Reliability Engineering, chapter 11, Being On-Call</a></p><p><a href="https://doi.org/10.1007/BF01236567" target="_blank" rel="noopener">Zabell, S. L. (1989). The Rule of Succession. Erkenntnis 31, 283-321</a></p></div>
+
+</main>
+</div>
+
+<footer class="site-footer">
+  <p>&copy; 2027 Tawhid Rahman. All rights reserved.</p>
+  <p>Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" style="color:var(--teal);text-decoration:none">CC BY-NC-ND 4.0</a>. Share with attribution. Do not modify or use commercially without permission.</p>
+  <div class="disclaimer">
+    <p>Describes one system built and used by one person. Message shares come from that system&rsquo;s own log for one week and one later day.</p>
+  </div>
+</footer>
+
+<script>
+(function(){var secs=document.querySelectorAll('h2[id]'),links=document.querySelectorAll('.toc-rail a');var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.remove('active')});var t=document.querySelector('.toc-rail a[href="#'+e.target.id+'"]');if(t)t.classList.add('active')}})},{rootMargin:'-15% 0px -75% 0px'});secs.forEach(function(s){obs.observe(s)})})();
+</script>
+<script>
+(function(){var s=document.getElementById("es"),a=document.getElementById("ea"),d=document.getElementById("estdot");if(!s||!a||!d)return;function u(){var n=+s.value;if(+a.value>n)a.value=n;var k=+a.value,p=(k+1)/(n+2);document.getElementById("eso").textContent=n;document.getElementById("eao").textContent=k;document.getElementById("est").textContent=Math.round(p*100)+"%";d.setAttribute("cx",70+n*31);d.setAttribute("cy",Math.max(34,250-p*380).toFixed(1));}s.addEventListener("input",u);a.addEventListener("input",u);u();})();
+</script>
+</body>
+</html>
