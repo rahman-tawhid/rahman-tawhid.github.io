@@ -52,7 +52,9 @@
 <text x="92" y="608" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B5462F" text-anchor="start">The rules said dead. The records said alive. The records won.</text>
 <rect x="612" y="128" width="540" height="520" rx="10" fill="#FFFFFF" stroke="#DCE0E7" stroke-width="1.5"/>
 <text x="636" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">AFTER · THE TOMBSTONE WRITE-SET</text>
-<text x="636" y="192" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Three writes, all in the session that makes the decision. Write 2 is the one people skip.</text>
+<text x="636" y="192" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Three writes, all in the session that makes the decision.</text>
+<text x="636" y="214" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Write 2 is the one people skip.</text>
+<g transform="translate(0,22)">
 <rect x="636" y="214" width="492" height="108" rx="8" fill="#E7EEFF" stroke="#1F4FE0" stroke-width="1.5"/>
 <circle cx="676" cy="268" r="22" fill="#1F4FE0"/>
 <text x="676" y="275" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:700;fill:#FFFFFF" text-anchor="middle">1</text>
@@ -73,5 +75,6 @@
 <text x="716" y="510" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Log the decision</text>
 <text x="716" y="536" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Append-only entry, linked to</text>
 <text x="716" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">the decision it supersedes</text>
+</g>
 <text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative layout. Row counts are from the incident described in the article. Figure: Tawhid Rahman.</text>
 </svg>
