@@ -1,7 +1,7 @@
 # LLM judge audit
 
 Data and code behind "Reliability and Validity in LLM-as-Judge Evaluation" (Tawhid Rahman).
-Run on 26 December 2026 with Claude Haiku 4.5, Claude Haiku 5.5 and Claude Sonnet 5.6.
+Run by Claude in Claude Code on 26 December 2026. The judges were Claude Haiku 4.5, Claude Haiku 5.5 and Claude Sonnet 5.6.
 
 | File | What it holds |
 |---|---|
