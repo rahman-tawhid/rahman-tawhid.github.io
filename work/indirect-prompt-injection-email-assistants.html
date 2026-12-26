@@ -27,7 +27,7 @@
 .seg button[aria-pressed="true"]{background:var(--text-primary);color:#fff}
 .seg button:focus-visible,.pat summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
 .seg button[aria-pressed="true"]:focus-visible{outline-color:#fff}
-.trif-svg{overflow-x:auto;margin:1.4rem 0 .4rem}
+.trif-svg{overflow-x:auto;margin:1.4rem 0 .4rem}.fig-scroll .diagram-wrapper .trif-svg.tall svg{min-width:0;max-width:400px}
 .tn rect{fill:var(--bg-card);stroke:var(--border-strong);stroke-width:1.5}.tn path{fill:none;stroke:var(--text-secondary);stroke-width:1.5}
 .trif-svg text{font-family:var(--sans);font-size:14px;font-weight:600;fill:var(--text-primary)}.trif-svg text.s{font-size:12px;font-weight:400;fill:var(--text-secondary)}
 .tp,.k{fill:none;stroke-width:3;stroke:var(--warn)}.th{fill:var(--warn)}
@@ -101,15 +101,15 @@
     <g class="tn" id="n-in"><rect x="14" y="92" width="150" height="84" rx="8"/><path d="M28 106h34v22H28zM28 106l17 13 17-13"/><text x="28" y="150" id="t-in">Stranger&#8217;s email</text><text class="s" x="28" y="166" id="s-in">hostile text inside</text></g>
     <g class="tn" id="n-as"><rect x="272" y="92" width="150" height="84" rx="8"/><text x="288" y="128">Assistant</text><text class="s" x="288" y="146" id="s-as">follows the text</text></g>
     <g class="tn" id="n-mb"><rect x="272" y="10" width="150" height="46" rx="8"/><text x="288" y="30">Mailbox</text><text class="s" x="288" y="46" id="s-mb">open to the assistant</text></g>
-    <g class="tn" id="n-gt"><rect x="500" y="92" width="96" height="84" rx="8"/><text x="514" y="128">Gate</text><text class="s" x="514" y="146" id="s-gt">open</text></g>
+    <g class="tn" id="n-gt"><rect x="488" y="92" width="116" height="84" rx="8"/><text x="502" y="128">Gate</text><text class="s" x="502" y="146" id="s-gt">open</text></g>
     <g class="tn" id="n-ou"><rect x="664" y="92" width="84" height="84" rx="8"/><text x="677" y="128">Outside</text><text class="s" x="677" y="146" id="s-ou">reached</text></g>
     <path class="tp" id="p-in" d="M164 134H262"/><path class="th" id="h-in" d="M262 128l10 6-10 6z"/>
     <path class="tp" id="p-mb" d="M347 92V66"/><path class="th" id="h-mb" d="M341 66l6-10 6 10z"/>
-    <path class="tp" id="p-gt" d="M422 134H490"/><path class="th" id="h-gt" d="M490 128l10 6-10 6z"/>
-    <path class="tp" id="p-ou" d="M596 134H654"/><path class="th" id="h-ou" d="M654 128l10 6-10 6z"/>
-    <path class="k hot" d="M14 214h28"/><text class="s" x="50" y="218">hostile text travels</text>
-    <path class="k ask" d="M200 214h28"/><text class="s" x="236" y="218">waits for the owner</text>
-    <path class="k off" d="M382 214h28"/><text class="s" x="418" y="218">no path</text>
+    <path class="tp" id="p-gt" d="M422 134H478"/><path class="th" id="h-gt" d="M478 128l10 6-10 6z"/>
+    <path class="tp" id="p-ou" d="M604 134H654"/><path class="th" id="h-ou" d="M654 128l10 6-10 6z"/>
+    <g id="k0"><path class="k hot" d="M14 214h28"/><text class="s" x="50" y="218">hostile text travels</text></g>
+    <g id="k1"><path class="k ask" d="M200 214h28"/><text class="s" x="236" y="218">waits for the owner</text></g>
+    <g id="k2"><path class="k off" d="M382 214h28"/><text class="s" x="418" y="218">no path</text></g>
   </svg></div>
   <p class="trif-v" id="trif-v" aria-live="polite"><b>Open.</b> One hostile email can read the mailbox and leave with it.</p>
   <ul class="trif-jobs" id="trif-jobs" aria-label="Email jobs under this setting">
@@ -220,6 +220,14 @@ function draw(){
   li.className=k;li.querySelector('span').textContent=t});
  f.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',String(s[x.dataset.k]===+x.dataset.v))});
 }
+var svg=f.querySelector('svg'),mq=window.matchMedia('(max-width:700px)'),D={};
+var tall={g:{'n-in':'6,-84','n-as':'-252,32','n-mb':'-72,133','n-gt':'-468,148','n-ou':'-464,148','k0':'6,136','k1':'-180,158','k2':'-362,180'},
+ p:{'p-in':'M95 92V114','h-in':'M89 114h12l-6 10z','p-mb':'M170 166H190','h-mb':'M190 160l10 6-10 6z','p-gt':'M78 208V230','h-gt':'M72 230h12l-6 10z','p-ou':'M136 282H190','h-ou':'M190 276l10 6-10 6z'}};
+Object.keys(tall.p).forEach(function(i){D[i]=$(i).getAttribute('d')});
+function lay(){var m=mq.matches;svg.setAttribute('viewBox',m?'0 0 360 412':'0 0 760 236');svg.parentNode.classList.toggle('tall',m);
+ Object.keys(tall.g).forEach(function(i){m?$(i).setAttribute('transform','translate('+tall.g[i]+')'):$(i).removeAttribute('transform')});
+ Object.keys(tall.p).forEach(function(i){$(i).setAttribute('d',m?tall.p[i]:D[i])})}
+mq.addEventListener('change',lay);lay();
 f.addEventListener('click',function(e){var x=e.target.closest('.seg button');if(!x)return;s[x.dataset.k]=+x.dataset.v;draw()});
 draw();
 })();
