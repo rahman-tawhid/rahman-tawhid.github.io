@@ -1,68 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1428" width="1080" height="1428" role="img" aria-labelledby="t d">
 <title id="t">Three checks in order of cost</title><desc id="d">Of twenty criteria, the mechanical check settles twelve, the model six and a person two.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Three checks in order of cost</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job with twenty criteria. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">CHECK</text>
-<text x="420" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">CRITERIA STILL OPEN WHEN IT STARTS</text>
-<text x="890" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHAT IT CAN SETTLE</text>
-<circle cx="92" cy="230" r="18" fill="#1B7A4B" stroke="none" stroke-width="0"/>
-<text x="92" y="236" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#fff" text-anchor="middle">1</text>
-<text x="126" y="226" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">Mechanical</text>
-<text x="126" y="252" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">No model call</text>
-<text x="126" y="273" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">lowest cost</text>
-<rect class="cell" x="420" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="462" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="504" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="546" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="588" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="630" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="672" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="714" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="756" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="798" y="206" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="420" y="248" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="462" y="248" width="34" height="34" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2"/>
-<rect class="cell" x="504" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="546" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="588" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="630" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="672" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="714" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="756" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="798" y="248" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<text x="420" y="308" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1B7A4B" text-anchor="start">12 of 20 settled here</text>
-<text x="890" y="230.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">The file exists.</text>
-<text x="890" y="257.2" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">It has every section.</text>
-<path d="M72 326H1128" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="92" cy="372" r="18" fill="#1F4FE0" stroke="none" stroke-width="0"/>
-<text x="92" y="378" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#fff" text-anchor="middle">2</text>
-<text x="126" y="368" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">A second model</text>
-<text x="126" y="394" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Reads the files against</text>
-<text x="126" y="415" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">written criteria</text>
-<rect class="cell" x="420" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="462" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="504" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="546" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="588" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="630" y="348" width="34" height="34" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="672" y="348" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<rect class="cell" x="714" y="348" width="34" height="34" rx="6" fill="#fff" stroke="#8A94A6" stroke-width="2"/>
-<text x="420" y="450" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1F4FE0" text-anchor="start">6 of 8 settled here</text>
-<text x="890" y="372.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">The argument follows.</text>
-<text x="890" y="399.2" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">The claims match the data.</text>
-<path d="M72 468H1128" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="92" cy="514" r="18" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="92" y="520" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#fff" text-anchor="middle">3</text>
-<text x="126" y="510" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">A person</text>
-<text x="126" y="536" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Approval is recorded</text>
-<text x="126" y="557" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">as a verdict</text>
-<rect class="cell" x="420" y="490" width="34" height="34" rx="6" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<rect class="cell" x="462" y="490" width="34" height="34" rx="6" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<text x="420" y="592" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="start">2 of 2 settled here</text>
-<text x="890" y="514.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">The price is right.</text>
-<text x="890" y="541.2" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">It may be sent.</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1428" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">Three checks in order of cost</text>
+<rect class="panel" x="40" y="174" width="1000" height="1178" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="230" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">CRITERIA STILL OPEN WHEN IT STARTS</text>
+<path d="M76 258H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<circle cx="104" cy="320" r="28" fill="#1B7A4B" stroke="none" stroke-width="0"/>
+<text x="104" y="333" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#fff" text-anchor="middle">1</text>
+<text x="156" y="314" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:600;fill:#0F1720" text-anchor="start">Mechanical</text>
+<text x="156" y="360" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">No model call, lowest cost</text>
+<rect class="cell" x="76.0" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="122.6" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="169.2" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="215.8" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="262.4" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="309.0" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="355.6" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="402.2" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="448.8" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="495.40000000000003" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="542.0" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="588.6" y="390" width="38" height="50" rx="7" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="3.5"/>
+<rect class="cell" x="635.2" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="681.8000000000001" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="728.4" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="775.0" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="821.6" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="868.2" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="914.8000000000001" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="961.4" y="390" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<text x="76" y="490" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1B7A4B" text-anchor="start">12 of 20 settled here</text>
+<text x="76" y="544" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="start">Can settle:</text>
+<text x="76" y="584" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">The file exists. It has every section.</text>
+<path d="M76 622H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<circle cx="104" cy="684" r="28" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="104" y="697" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#fff" text-anchor="middle">2</text>
+<text x="156" y="678" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:600;fill:#0F1720" text-anchor="start">A second model</text>
+<text x="156" y="724" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">Reads the files against written criteria</text>
+<rect class="cell" x="76.0" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="122.6" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="169.2" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="215.8" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="262.4" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="309.0" y="754" width="38" height="50" rx="7" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="3.5"/>
+<rect class="cell" x="355.6" y="754" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<rect class="cell" x="402.2" y="754" width="38" height="50" rx="7" fill="#fff" stroke="#8A94A6" stroke-width="3.5"/>
+<text x="76" y="854" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">6 of 8 settled here</text>
+<text x="76" y="908" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="start">Can settle:</text>
+<text x="76" y="948" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">The argument follows. The claims match the data.</text>
+<path d="M76 986H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<circle cx="104" cy="1048" r="28" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="104" y="1061" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#fff" text-anchor="middle">3</text>
+<text x="156" y="1042" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:600;fill:#0F1720" text-anchor="start">A person</text>
+<text x="156" y="1088" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">Approval is recorded as a verdict</text>
+<rect class="cell" x="76.0" y="1118" width="38" height="50" rx="7" fill="#B4540A" stroke="#B4540A" stroke-width="3.5"/>
+<rect class="cell" x="122.6" y="1118" width="38" height="50" rx="7" fill="#B4540A" stroke="#B4540A" stroke-width="3.5"/>
+<text x="76" y="1218" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#B4540A" text-anchor="start">2 of 2 settled here</text>
+<text x="76" y="1272" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="start">Can settle:</text>
+<text x="76" y="1312" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">The price is right. It may be sent.</text>
+<text x="40" y="1394.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job with twenty criteria. Figure: Tawhid Rahman.</text>
 </svg>

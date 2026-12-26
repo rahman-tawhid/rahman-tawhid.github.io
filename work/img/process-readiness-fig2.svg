@@ -1,75 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1422" width="1080" height="1422" role="img" aria-labelledby="t d">
 <title id="t">One high axis is enough to stop for a person</title><desc id="d">Seven example actions rated low or high on reversibility, audience and financial exposure. Any high rating sends the action to a person.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">ASSESSING PROCESS READINESS</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">One high axis is enough to stop for a person</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Example ratings. Each company sets its own. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="430" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="middle">REVERSIBILITY</text>
-<text x="430" y="186" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">Can it be undone?</text>
-<text x="590" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="middle">AUDIENCE</text>
-<text x="590" y="186" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">Who will see it?</text>
-<text x="750" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="middle">EXPOSURE</text>
-<text x="750" y="186" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">What would it cost?</text>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE ACTION</text>
-<text x="960" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHAT HAPPENS</text>
-<text x="72" y="238" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Research a company</text>
-<path d="M320 232H944" fill="none" stroke="#1B7A4B" stroke-width="2.5" marker-end="url(#an)"/>
-<circle cx="430" cy="232" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="590" cy="232" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="750" cy="232" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<text x="960" y="238" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1B7A4B" text-anchor="start">Runs on its own</text>
-<text x="72" y="294" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Enrich an internal record</text>
-<path d="M320 288H944" fill="none" stroke="#1B7A4B" stroke-width="2.5" marker-end="url(#an)"/>
-<circle cx="430" cy="288" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="590" cy="288" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="750" cy="288" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<text x="960" y="294" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1B7A4B" text-anchor="start">Runs on its own</text>
-<text x="72" y="350" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Write a first draft</text>
-<path d="M320 344H944" fill="none" stroke="#1B7A4B" stroke-width="2.5" marker-end="url(#an)"/>
-<circle cx="430" cy="344" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="590" cy="344" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<circle cx="750" cy="344" r="8" fill="#fff" stroke="#1B7A4B" stroke-width="2.5"/>
-<text x="960" y="350" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1B7A4B" text-anchor="start">Runs on its own</text>
-<text x="72" y="406" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Change production data</text>
-<path d="M320 400H886" fill="none" stroke="#B4540A" stroke-width="2.5" marker-end="url(#ao)"/>
-<circle cx="430" cy="400" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="430" y="405" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="590" cy="400" r="8" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
-<circle cx="750" cy="400" r="8" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
-<text x="960" y="406" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="start">Waits for approval</text>
-<text x="72" y="462" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Email a client</text>
-<path d="M320 456H886" fill="none" stroke="#B4540A" stroke-width="2.5" marker-end="url(#ao)"/>
-<circle cx="430" cy="456" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="430" y="461" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="590" cy="456" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="590" y="461" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="750" cy="456" r="8" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
-<text x="960" y="462" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="start">Waits for approval</text>
-<text x="72" y="518" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Publish a page</text>
-<path d="M320 512H886" fill="none" stroke="#B4540A" stroke-width="2.5" marker-end="url(#ao)"/>
-<circle cx="430" cy="512" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="430" y="517" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="590" cy="512" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="590" y="517" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="750" cy="512" r="8" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
-<text x="960" y="518" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="start">Waits for approval</text>
-<text x="72" y="574" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Pay a supplier</text>
-<path d="M320 568H886" fill="none" stroke="#B4540A" stroke-width="2.5" marker-end="url(#ao)"/>
-<circle cx="430" cy="568" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="430" y="573" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="590" cy="568" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="590" y="573" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<circle cx="750" cy="568" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="750" y="573" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<text x="960" y="574" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="start">Waits for approval</text>
-<rect class="cell" x="892" y="374" width="16" height="220" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<circle cx="80" cy="618" r="7" fill="#fff" stroke="#5E6A7D" stroke-width="2.5"/>
-<text x="96" y="623" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">low</text>
-<circle cx="150" cy="618" r="10" fill="#5E6A7D" stroke="none" stroke-width="0"/>
-<text x="150" y="622" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
-<text x="168" y="623" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">high</text>
-<rect class="cell" x="222" y="608" width="8" height="20" rx="2" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<text x="240" y="623" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">approval gate</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1422" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">ASSESSING PROCESS READINESS</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">One high axis is enough</text>
+<text x="40" y="193.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">to stop for a person</text>
+<rect class="panel" x="40" y="232" width="1000" height="262" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="288" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">THREE AXES</text>
+<text x="76" y="340" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="start">1</text>
+<text x="120" y="340" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">Reversibility</text>
+<text x="400" y="340" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">Can it be undone?</text>
+<text x="76" y="396" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="start">2</text>
+<text x="120" y="396" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">Audience</text>
+<text x="400" y="396" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">Who will see it?</text>
+<text x="76" y="452" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="start">3</text>
+<text x="120" y="452" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">Exposure</text>
+<text x="400" y="452" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#3F4A5C" text-anchor="start">What would it cost?</text>
+<rect class="panel" x="40" y="518" width="1000" height="328" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="574" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1B7A4B" text-anchor="start">RUNS ON ITS OWN</text>
+<text x="680" y="574" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">1</text>
+<text x="810" y="574" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">2</text>
+<text x="940" y="574" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">3</text>
+<path d="M76 598H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="648" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Research a company</text>
+<circle cx="680" cy="636" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="810" cy="636" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="940" cy="636" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<path d="M76 676H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="726" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Enrich an internal record</text>
+<circle cx="680" cy="714" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="810" cy="714" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="940" cy="714" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<path d="M76 754H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="804" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Write a first draft</text>
+<circle cx="680" cy="792" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="810" cy="792" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<circle cx="940" cy="792" r="14" fill="#fff" stroke="#1B7A4B" stroke-width="4"/>
+<rect class="panel" x="40" y="870" width="1000" height="406" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="926" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">WAITS FOR APPROVAL</text>
+<text x="680" y="926" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">1</text>
+<text x="810" y="926" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">2</text>
+<text x="940" y="926" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">3</text>
+<path d="M76 950H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="1000" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Change production data</text>
+<circle cx="680" cy="988" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="680" y="1000" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="810" cy="988" r="14" fill="#fff" stroke="#B4540A" stroke-width="4"/>
+<circle cx="940" cy="988" r="14" fill="#fff" stroke="#B4540A" stroke-width="4"/>
+<path d="M76 1028H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="1078" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Email a client</text>
+<circle cx="680" cy="1066" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="680" y="1078" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="810" cy="1066" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="810" y="1078" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="940" cy="1066" r="14" fill="#fff" stroke="#B4540A" stroke-width="4"/>
+<path d="M76 1106H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="1156" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Publish a page</text>
+<circle cx="680" cy="1144" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="680" y="1156" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="810" cy="1144" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="810" y="1156" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="940" cy="1144" r="14" fill="#fff" stroke="#B4540A" stroke-width="4"/>
+<path d="M76 1184H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="1234" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Pay a supplier</text>
+<circle cx="680" cy="1222" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="680" y="1234" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="810" cy="1222" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="810" y="1234" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="940" cy="1222" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="940" y="1234" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<circle cx="60" cy="1322" r="14" fill="#fff" stroke="#5E6A7D" stroke-width="4"/>
+<text x="88" y="1334" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">low</text>
+<circle cx="200" cy="1322" r="27" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="200" y="1334" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">H</text>
+<text x="240" y="1334" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">high: one is enough to stop for a person</text>
+<text x="40" y="1388.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Example ratings. Each company sets its own. Figure: Tawhid Rahman.</text>
 </svg>

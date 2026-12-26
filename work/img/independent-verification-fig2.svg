@@ -1,62 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1444" width="1080" height="1444" role="img" aria-labelledby="t d">
 <title id="t">Trust climbs one level at a time and falls at once</title><desc id="d">Autonomy level of one job across a sequence of runs. It rises a level after a streak of clean runs, holds when a retry was needed, and drops a level at once after an escalation. Irreversible steps always need a person.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Trust climbs one level at a time and falls at once</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job. The clean streak is set at three runs for the drawing. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<path d="M304 532H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="537" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">0</text>
-<text x="92" y="537" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Every step approved</text>
-<path d="M304 466H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="471" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">1</text>
-<text x="92" y="471" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Approved, with verdict shown</text>
-<path d="M304 400H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="405" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">2</text>
-<text x="92" y="405" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Only irreversible steps gated</text>
-<path d="M304 334H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="339" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">3</text>
-<text x="92" y="339" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Gated after a failure in the run</text>
-<path d="M304 268H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="273" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">4</text>
-<text x="92" y="273" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Gated on escalations only</text>
-<path d="M304 202H1128" fill="none" stroke="#DCE0E7" stroke-width="1"/>
-<text x="72" y="207" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">5</text>
-<text x="92" y="207" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#3F4A5C" text-anchor="start">Runs alone, except the floor</text>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">AUTONOMY LEVEL OF ONE JOB, RUN BY RUN</text>
-<path d="M318 532L338 532L372 532L406 532L423.0 532L423.0 466L440 466L474 466L508 466L525.0 466L525.0 400L542 400L576 400L610 400L644 400L678 400L712 400L729.0 400L729.0 334L746 334L763.0 334L763.0 400L780 400L814 400L848 400L865.0 400L865.0 334L882 334L916 334L950 334L967.0 334L967.0 268L984 268L1018 268L1052 268L1069.0 268L1069.0 202L1086 202L1120 202" fill="none" stroke="#1F4FE0" stroke-width="3"/>
-<circle cx="338" cy="532" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="372" cy="532" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="406" cy="532" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="440" cy="466" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="474" cy="466" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="508" cy="466" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="542" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="576" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="610" cy="400" r="8" fill="#fff" stroke="#5E6A7D" stroke-width="3"/>
-<circle cx="644" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="678" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="712" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="746" cy="334" r="12" fill="#B4540A" stroke="#fff" stroke-width="2"/>
-<path d="M743.0 331.0l6.0 6.0M749.0 331.0l-6.0 6.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<circle cx="780" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="814" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="848" cy="400" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="882" cy="334" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="916" cy="334" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="950" cy="334" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="984" cy="268" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="1018" cy="268" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="1052" cy="268" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="1086" cy="202" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<circle cx="1120" cy="202" r="8" fill="#1B7A4B" stroke="#fff" stroke-width="2"/>
-<rect class="cell" x="72" y="566" width="1056" height="30" rx="5" fill="#0F1720" stroke="#0F1720" stroke-width="1.5"/>
-<text x="600" y="586" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#fff" text-anchor="middle">THE FLOOR: publish, deploy, migrate data. A person approves at every level.</text>
-<circle cx="82" cy="622" r="8" fill="#1B7A4B" stroke="none" stroke-width="0"/>
-<text x="98" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">clean run</text>
-<circle cx="192" cy="622" r="7" fill="#fff" stroke="#5E6A7D" stroke-width="3"/>
-<text x="208" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">held: needed a retry, or went unchecked</text>
-<circle cx="496" cy="622" r="9" fill="#B4540A" stroke="none" stroke-width="0"/>
-<text x="512" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">escalation: one level lost at once</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1444" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">Trust climbs one level at</text>
+<text x="40" y="193.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">a time and falls at once</text>
+<rect class="panel" x="40" y="232" width="1000" height="1104" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="288" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">AUTONOMY LEVEL OF ONE JOB, RUN BY RUN</text>
+<path d="M120 1016H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="1028" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">0</text>
+<text x="1004" y="996.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="end">Every step approved</text>
+<path d="M120 894H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="906" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">1</text>
+<text x="1004" y="874.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="end">Approved, with verdict shown</text>
+<path d="M120 772H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="784" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">2</text>
+<text x="1004" y="714.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="end">Only irreversible</text>
+<text x="1004" y="751.8" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="end">steps gated</text>
+<path d="M120 650H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="662" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">3</text>
+<text x="124" y="592.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Gated after a failure</text>
+<text x="124" y="629.8" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">in the run</text>
+<path d="M120 528H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="540" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">4</text>
+<text x="124" y="508.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Gated on escalations only</text>
+<path d="M120 406H1004" fill="none" stroke="#DCE0E7" stroke-width="2.5"/>
+<text x="76" y="418" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#1F4FE0" text-anchor="start">5</text>
+<text x="124" y="386.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Runs alone, except the floor</text>
+<path d="M126 1016L150 1016L186 1016L222 1016L240.0 1016L240.0 894L258 894L294 894L330 894L348.0 894L348.0 772L366 772L402 772L438 772L474 772L510 772L546 772L564.0 772L564.0 650L582 650L600.0 650L600.0 772L618 772L654 772L690 772L708.0 772L708.0 650L726 650L762 650L798 650L816.0 650L816.0 528L834 528L870 528L906 528L924.0 528L924.0 406L942 406L978 406" fill="none" stroke="#1F4FE0" stroke-width="6"/>
+<circle cx="150" cy="1016" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="186" cy="1016" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="222" cy="1016" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="258" cy="894" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="294" cy="894" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="330" cy="894" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="366" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="402" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="438" cy="772" r="13" fill="#fff" stroke="#5E6A7D" stroke-width="5"/>
+<circle cx="474" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="510" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="546" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="582" cy="650" r="21" fill="#B4540A" stroke="#fff" stroke-width="3"/>
+<path d="M576.5 644.5l11.0 11.0M587.5 644.5l-11.0 11.0" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="618" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="654" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="690" cy="772" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="726" cy="650" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="762" cy="650" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="798" cy="650" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="834" cy="528" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="870" cy="528" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="906" cy="528" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="942" cy="406" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<circle cx="978" cy="406" r="13" fill="#1B7A4B" stroke="#fff" stroke-width="3"/>
+<rect class="cell" x="60" y="1052" width="960" height="102" rx="10" fill="#0F1720" stroke="#0F1720" stroke-width="1.5"/>
+<text x="540" y="1094" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">THE FLOOR: publish, deploy, migrate data.</text>
+<text x="540" y="1134" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="middle">A person approves at every level.</text>
+<circle cx="92" cy="1192" r="13" fill="#1B7A4B" stroke="none" stroke-width="0"/>
+<text x="128" y="1203" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">clean run</text>
+<circle cx="92" cy="1240" r="13" fill="#fff" stroke="#5E6A7D" stroke-width="5"/>
+<text x="128" y="1251" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">held: needed a retry, or went unchecked</text>
+<circle cx="92" cy="1288" r="19" fill="#B4540A" stroke="none" stroke-width="0"/>
+<path d="M87 1283l10 10M97 1283l-10 10" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="128" y="1299" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">escalation: one level lost at once</text>
+<text x="40" y="1378.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job. The clean streak is set at three runs for the drawing.</text>
+<text x="40" y="1410.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Figure: Tawhid Rahman.</text>
 </svg>

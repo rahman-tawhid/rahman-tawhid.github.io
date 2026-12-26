@@ -1,58 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1412" width="1080" height="1412" role="img" aria-labelledby="t d">
 <title id="t">One platform, and the part that is replaced for each industry</title><desc id="d">A platform with a fixed interface. Industry packs plug in below it. A cost scale shows 30 to 40 percent of a full build when the line holds, and above 60 percent when it has leaked.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">PLATFORM-DOMAIN SEPARATION</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">One platform, and the part that is replaced for each industry</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Cost ranges are the ones I hold a separation to. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<rect class="cell" x="72" y="152" width="1056" height="96" rx="10" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
-<text x="96" y="186" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#C9D6FA" text-anchor="start">THE PLATFORM</text>
-<text x="96" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#fff" text-anchor="start">Orchestration</text>
-<text x="372" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#fff" text-anchor="start">Governance</text>
-<text x="640" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#fff" text-anchor="start">Observation</text>
-<text x="908" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#fff" text-anchor="start">Interface</text>
-<rect class="cell" x="176" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="180" y="253" width="16" height="47" rx="2" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<rect class="cell" x="300" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="304" y="253" width="16" height="47" rx="2" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<rect class="panel" x="84" y="300" width="328" height="120" rx="10" fill="#FCEFE3" stroke="#B4540A" stroke-width="2"/>
-<text x="104" y="336" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Software vendor</text>
-<text x="104" y="366.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">Technology, digital maturity,</text>
-<text x="104" y="388.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">signs of budget</text>
-<rect class="cell" x="528" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="532" y="253" width="16" height="47" rx="2" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<rect class="cell" x="652" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="656" y="253" width="16" height="47" rx="2" fill="#B4540A" stroke="#B4540A" stroke-width="2"/>
-<rect class="panel" x="436" y="300" width="328" height="120" rx="10" fill="#FCEFE3" stroke="#B4540A" stroke-width="2"/>
-<text x="456" y="336" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Hospital supplier</text>
-<text x="456" y="366.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">Regulatory standing, patient</text>
-<text x="456" y="388.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">volume, procurement cycle</text>
-<rect class="cell" x="880" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="884" y="292" width="16" height="16" rx="2" fill="#fff" stroke="#B4540A" stroke-width="2"/>
-<rect class="cell" x="1004" y="248" width="24" height="20" rx="2" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="2"/>
-<rect class="cell" x="1008" y="292" width="16" height="16" rx="2" fill="#fff" stroke="#B4540A" stroke-width="2"/>
-<rect class="panel" x="788" y="308" width="328" height="120" rx="10" fill="#fff" stroke="#B4540A" stroke-width="2" stroke-dasharray="7 6"/>
-<text x="808" y="344" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">The next industry</text>
-<text x="808" y="374.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">An expert fills this in.</text>
-<text x="808" y="396.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">The platform is not opened.</text>
-<path d="M72 462H1128" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="492" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">COST OF THE NEXT INDUSTRY, AS A SHARE OF A FULL BUILD</text>
-<rect class="cell" x="96" y="524" width="1008" height="26" rx="4" fill="#EDF0F5" stroke="#EDF0F5" stroke-width="1.5"/>
-<rect class="cell" x="398.4" y="524" width="100.80000000000001" height="26" rx="3" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<rect class="cell" x="700.8" y="524" width="403.20000000000005" height="26" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M96.0 552v8" fill="none" stroke="#8A94A6" stroke-width="1.5"/>
-<text x="96.0" y="578" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">0%</text>
-<path d="M398.4 552v8" fill="none" stroke="#8A94A6" stroke-width="1.5"/>
-<text x="398.4" y="578" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">30%</text>
-<path d="M499.2 552v8" fill="none" stroke="#8A94A6" stroke-width="1.5"/>
-<text x="499.2" y="578" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">40%</text>
-<path d="M700.8 552v8" fill="none" stroke="#8A94A6" stroke-width="1.5"/>
-<text x="700.8" y="578" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">60%</text>
-<path d="M1104.0 552v8" fill="none" stroke="#8A94A6" stroke-width="1.5"/>
-<text x="1104.0" y="578" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">100%</text>
-<text x="448.8" y="612" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1B7A4B" text-anchor="middle">The line held</text>
-<text x="448.8" y="632" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">skills and settings change</text>
-<text x="902.4" y="612" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="middle">The line leaked</text>
-<text x="902.4" y="632" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">the platform is being rebuilt</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1412" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">PLATFORM-DOMAIN SEPARATION</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">One platform, and the part that</text>
+<text x="40" y="193.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">is replaced for each industry</text>
+<rect class="panel" x="40" y="232" width="1000" height="664" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<rect class="cell" x="60" y="252" width="960" height="150" rx="14" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="88" y="306" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#D5E0FF" text-anchor="start">THE PLATFORM</text>
+<text x="88" y="366" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="start">Orchestration</text>
+<text x="349" y="366" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="start">Governance</text>
+<text x="580" y="366" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="start">Observation</text>
+<text x="816" y="366" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#fff" text-anchor="start">Interface</text>
+<rect class="cell" x="140" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="147" y="408" width="24" height="50" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="3"/>
+<rect class="cell" x="250" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="257" y="408" width="24" height="50" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="3"/>
+<rect class="panel" x="60" y="456" width="308" height="394" rx="14" fill="#FCEFE3" stroke="#B4540A" stroke-width="3"/>
+<text x="82" y="508.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">Software</text>
+<text x="82" y="553.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">vendor</text>
+<text x="82" y="610.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">Technology,</text>
+<text x="82" y="652.9" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">digital maturity,</text>
+<text x="82" y="695.8" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">signs of budget</text>
+<rect class="cell" x="466" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="473" y="408" width="24" height="50" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="3"/>
+<rect class="cell" x="576" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="583" y="408" width="24" height="50" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="3"/>
+<rect class="panel" x="386" y="456" width="308" height="394" rx="14" fill="#FCEFE3" stroke="#B4540A" stroke-width="3"/>
+<text x="408" y="508.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">Hospital</text>
+<text x="408" y="553.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">supplier</text>
+<text x="408" y="610.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">Regulatory</text>
+<text x="408" y="652.9" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">standing, patient</text>
+<text x="408" y="695.8" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">volume,</text>
+<text x="408" y="738.7" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">procurement</text>
+<text x="408" y="781.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">cycle</text>
+<rect class="cell" x="792" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="799" y="452" width="24" height="32" rx="3" fill="#fff" stroke="#B4540A" stroke-width="3"/>
+<rect class="cell" x="902" y="400" width="38" height="30" rx="3" fill="#F5F6F8" stroke="#1F4FE0" stroke-width="3"/>
+<rect class="cell" x="909" y="452" width="24" height="32" rx="3" fill="#fff" stroke="#B4540A" stroke-width="3"/>
+<rect class="panel" x="712" y="482" width="308" height="394" rx="14" fill="#fff" stroke="#B4540A" stroke-width="3" stroke-dasharray="12 9"/>
+<text x="734" y="534.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">The next</text>
+<text x="734" y="579.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">industry</text>
+<text x="734" y="636.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">An expert fills</text>
+<text x="734" y="678.9" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">this in. The</text>
+<text x="734" y="721.8" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">platform is not</text>
+<text x="734" y="764.7" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:33px;font-weight:400;fill:#3F4A5C" text-anchor="start">opened.</text>
+<rect class="panel" x="40" y="920" width="1000" height="416" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="976" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">COST OF THE NEXT INDUSTRY,</text>
+<text x="76" y="1018" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">AS A SHARE OF A FULL BUILD</text>
+<rect class="cell" x="90" y="1050" width="880" height="56" rx="6" fill="#E6EAF1" stroke="#E6EAF1" stroke-width="1.5"/>
+<rect class="cell" x="354.0" y="1050" width="88.0" height="56" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
+<rect class="cell" x="618.0" y="1050" width="352.0" height="56" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
+<path d="M90.0 1110v12" fill="none" stroke="#8A94A6" stroke-width="3"/>
+<text x="90.0" y="1158" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="middle">0%</text>
+<path d="M354.0 1110v12" fill="none" stroke="#8A94A6" stroke-width="3"/>
+<text x="354.0" y="1158" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="middle">30%</text>
+<path d="M442.0 1110v12" fill="none" stroke="#8A94A6" stroke-width="3"/>
+<text x="442.0" y="1158" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="middle">40%</text>
+<path d="M618.0 1110v12" fill="none" stroke="#8A94A6" stroke-width="3"/>
+<text x="618.0" y="1158" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="middle">60%</text>
+<path d="M970.0 1110v12" fill="none" stroke="#8A94A6" stroke-width="3"/>
+<text x="970.0" y="1158" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#5E6A7D" text-anchor="middle">100%</text>
+<text x="398.0" y="1218" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#1B7A4B" text-anchor="middle">The line held</text>
+<text x="398.0" y="1260.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="middle">skills and</text>
+<text x="398.0" y="1301.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="middle">settings change</text>
+<text x="794.0" y="1218" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#B4540A" text-anchor="middle">The line leaked</text>
+<text x="794.0" y="1260.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="middle">the platform is</text>
+<text x="794.0" y="1301.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="middle">being rebuilt</text>
+<text x="40" y="1378.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Cost ranges are the ones I hold a separation to. Figure: Tawhid Rahman.</text>
 </svg>

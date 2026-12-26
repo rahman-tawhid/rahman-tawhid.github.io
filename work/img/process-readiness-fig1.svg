@@ -1,87 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1578" width="1080" height="1578" role="img" aria-labelledby="t d">
 <title id="t">Five conditions, and what the count of noes decides</title><desc id="d">Five yes-or-no conditions with the evidence to ask for. No noes: design the system. One or two: repair list. Three or more: process work first.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">ASSESSING PROCESS READINESS</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Five conditions, and what the count of noes decides</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">One process at a time. Each condition is answered yes or no, with no partial credit. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="620" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<rect class="panel" x="692" y="128" width="460" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE CONDITION</text>
-<text x="340" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE EVIDENCE TO ASK FOR</text>
-<circle cx="90" cy="233" r="17" fill="#E8EEFD" stroke="none" stroke-width="0"/>
-<text x="90" y="239" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="middle">1</text>
-<text x="122" y="239" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Documented</text>
-<text x="340" y="228" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">Steps written down by</text>
-<text x="340" y="250" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">someone who does the work</text>
-<path d="M72 278H644" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="90" cy="323" r="17" fill="#E8EEFD" stroke="none" stroke-width="0"/>
-<text x="90" y="329" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="middle">2</text>
-<text x="122" y="329" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Repeatable</text>
-<text x="340" y="318" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">Two people, comparable inputs,</text>
-<text x="340" y="340" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">comparable outputs</text>
-<path d="M72 368H644" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="90" cy="413" r="17" fill="#E8EEFD" stroke="none" stroke-width="0"/>
-<text x="90" y="419" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="middle">3</text>
-<text x="122" y="419" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Measured</text>
-<text x="340" y="408" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">A number the process</text>
-<text x="340" y="430" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">already produces</text>
-<path d="M72 458H644" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="90" cy="503" r="17" fill="#E8EEFD" stroke="none" stroke-width="0"/>
-<text x="90" y="509" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="middle">4</text>
-<text x="122" y="509" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Held to a standard</text>
-<text x="340" y="498" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">A definition of good work</text>
-<text x="340" y="520" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">that can be checked</text>
-<path d="M72 548H644" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<circle cx="90" cy="593" r="17" fill="#E8EEFD" stroke="none" stroke-width="0"/>
-<text x="90" y="599" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="middle">5</text>
-<text x="122" y="599" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Owned</text>
-<text x="340" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">One person or team,</text>
-<text x="340" y="610" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">from end to end</text>
-<text x="716" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">COUNT THE NOES</text>
-<rect class="panel" x="716" y="184" width="412" height="138" rx="8" fill="#E5F4EC" stroke="#E5F4EC" stroke-width="1.5"/>
-<rect class="cell" x="736" y="204" width="24" height="24" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<path d="M743.2 216l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="766" y="204" width="24" height="24" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<path d="M773.2 216l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="796" y="204" width="24" height="24" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<path d="M803.2 216l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="826" y="204" width="24" height="24" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<path d="M833.2 216l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="856" y="204" width="24" height="24" rx="4" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
-<path d="M863.2 216l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<text x="1108" y="222" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#1B7A4B" text-anchor="end">None</text>
-<text x="736" y="260" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">Ready for design</text>
-<text x="736" y="285" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Map how the work moves, then</text>
-<text x="736" y="306" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">decide where a person approves.</text>
-<rect class="panel" x="716" y="336" width="412" height="138" rx="8" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
-<rect class="cell" x="736" y="356" width="24" height="24" rx="4" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
-<path d="M743.2 368l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="766" y="356" width="24" height="24" rx="4" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
-<path d="M773.2 368l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="796" y="356" width="24" height="24" rx="4" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
-<path d="M803.2 368l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="826" y="356" width="24" height="24" rx="4" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/>
-<path d="M834.0 364.0l8.0 8.0M842.0 364.0l-8.0 8.0" fill="none" stroke="#1F4FE0" stroke-width="2.6"/>
-<rect class="cell" x="856" y="356" width="24" height="24" rx="4" fill="#fff" stroke="#1F4FE0" stroke-width="1.5"/>
-<path d="M864.0 364.0l8.0 8.0M872.0 364.0l-8.0 8.0" fill="none" stroke="#1F4FE0" stroke-width="2.6"/>
-<text x="1108" y="374" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#1F4FE0" text-anchor="end">One or two</text>
-<text x="736" y="412" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">A repair list</text>
-<text x="736" y="437" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Clear the list first.</text>
-<text x="736" y="458" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Design waits until it is done.</text>
-<rect class="panel" x="716" y="488" width="412" height="138" rx="8" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
-<rect class="cell" x="736" y="508" width="24" height="24" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M743.2 520l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="766" y="508" width="24" height="24" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M773.2 520l3.6 4.0l6.800000000000001 -8.0" fill="none" stroke="#fff" stroke-width="2.6"/>
-<rect class="cell" x="796" y="508" width="24" height="24" rx="4" fill="#fff" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M804.0 516.0l8.0 8.0M812.0 516.0l-8.0 8.0" fill="none" stroke="#B4540A" stroke-width="2.6"/>
-<rect class="cell" x="826" y="508" width="24" height="24" rx="4" fill="#fff" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M834.0 516.0l8.0 8.0M842.0 516.0l-8.0 8.0" fill="none" stroke="#B4540A" stroke-width="2.6"/>
-<rect class="cell" x="856" y="508" width="24" height="24" rx="4" fill="#fff" stroke="#B4540A" stroke-width="1.5"/>
-<path d="M864.0 516.0l8.0 8.0M872.0 516.0l-8.0 8.0" fill="none" stroke="#B4540A" stroke-width="2.6"/>
-<text x="1108" y="526" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#B4540A" text-anchor="end">Three or more</text>
-<text x="736" y="564" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#0F1720" text-anchor="start">Process work comes first</text>
-<text x="736" y="589" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Write it down, name the owner,</text>
-<text x="736" y="610" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">measure, define the standard.</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1578" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">ASSESSING PROCESS READINESS</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">Five conditions, and what</text>
+<text x="40" y="193.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">the count of noes decides</text>
+<rect class="panel" x="40" y="232" width="1000" height="586" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="288" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE CONDITION, AND ITS EVIDENCE</text>
+<circle cx="102" cy="365" r="27" fill="#E8EEFD" stroke="none" stroke-width="0"/>
+<text x="102" y="377" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">1</text>
+<text x="152" y="358" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Documented</text>
+<text x="152" y="398" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Steps written down by someone who does the work</text>
+<path d="M76 414H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<circle cx="102" cy="463" r="27" fill="#E8EEFD" stroke="none" stroke-width="0"/>
+<text x="102" y="475" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">2</text>
+<text x="152" y="456" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Repeatable</text>
+<text x="152" y="496" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Two people, comparable inputs, comparable outputs</text>
+<path d="M76 512H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<circle cx="102" cy="561" r="27" fill="#E8EEFD" stroke="none" stroke-width="0"/>
+<text x="102" y="573" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">3</text>
+<text x="152" y="554" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Measured</text>
+<text x="152" y="594" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">A number the process already produces</text>
+<path d="M76 610H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<circle cx="102" cy="659" r="27" fill="#E8EEFD" stroke="none" stroke-width="0"/>
+<text x="102" y="671" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">4</text>
+<text x="152" y="652" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Held to a standard</text>
+<text x="152" y="692" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">A definition of good work that can be checked</text>
+<path d="M76 708H1004" fill="none" stroke="#DCE0E7" stroke-width="2"/>
+<circle cx="102" cy="757" r="27" fill="#E8EEFD" stroke="none" stroke-width="0"/>
+<text x="102" y="769" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="middle">5</text>
+<text x="152" y="750" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#0F1720" text-anchor="start">Owned</text>
+<text x="152" y="790" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">One person or team, from end to end</text>
+<rect class="panel" x="40" y="842" width="1000" height="628" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="898" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">COUNT THE NOES</text>
+<rect class="panel" x="60" y="924" width="960" height="166" rx="12" fill="#E5F4EC" stroke="#E5F4EC" stroke-width="1.5"/>
+<rect class="cell" x="84" y="942" width="38" height="38" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2.5"/>
+<path d="M93.8 961l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="132" y="942" width="38" height="38" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2.5"/>
+<path d="M141.8 961l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="180" y="942" width="38" height="38" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2.5"/>
+<path d="M189.8 961l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="228" y="942" width="38" height="38" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2.5"/>
+<path d="M237.8 961l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="276" y="942" width="38" height="38" rx="6" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="2.5"/>
+<path d="M285.8 961l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="996" y="973" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1B7A4B" text-anchor="end">None</text>
+<text x="84" y="1026" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">Ready for design</text>
+<text x="84" y="1069" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Map how the work moves and where a person approves.</text>
+<rect class="panel" x="60" y="1102" width="960" height="166" rx="12" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
+<rect class="cell" x="84" y="1120" width="38" height="38" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2.5"/>
+<path d="M93.8 1139l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="132" y="1120" width="38" height="38" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2.5"/>
+<path d="M141.8 1139l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="180" y="1120" width="38" height="38" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="2.5"/>
+<path d="M189.8 1139l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="228" y="1120" width="38" height="38" rx="6" fill="#fff" stroke="#1F4FE0" stroke-width="2.5"/>
+<path d="M241.0 1133.0l12.0 12.0M253.0 1133.0l-12.0 12.0" fill="none" stroke="#1F4FE0" stroke-width="5"/>
+<rect class="cell" x="276" y="1120" width="38" height="38" rx="6" fill="#fff" stroke="#1F4FE0" stroke-width="2.5"/>
+<path d="M289.0 1133.0l12.0 12.0M301.0 1133.0l-12.0 12.0" fill="none" stroke="#1F4FE0" stroke-width="5"/>
+<text x="996" y="1151" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#1F4FE0" text-anchor="end">One or two</text>
+<text x="84" y="1204" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">A repair list</text>
+<text x="84" y="1247" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Clear the list first. Design waits until it is done.</text>
+<rect class="panel" x="60" y="1280" width="960" height="166" rx="12" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<rect class="cell" x="84" y="1298" width="38" height="38" rx="6" fill="#B4540A" stroke="#B4540A" stroke-width="2.5"/>
+<path d="M93.8 1317l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="132" y="1298" width="38" height="38" rx="6" fill="#B4540A" stroke="#B4540A" stroke-width="2.5"/>
+<path d="M141.8 1317l5.3999999999999995 6.0l10.2 -12.0" fill="none" stroke="#fff" stroke-width="5"/>
+<rect class="cell" x="180" y="1298" width="38" height="38" rx="6" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
+<path d="M193.0 1311.0l12.0 12.0M205.0 1311.0l-12.0 12.0" fill="none" stroke="#B4540A" stroke-width="5"/>
+<rect class="cell" x="228" y="1298" width="38" height="38" rx="6" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
+<path d="M241.0 1311.0l12.0 12.0M253.0 1311.0l-12.0 12.0" fill="none" stroke="#B4540A" stroke-width="5"/>
+<rect class="cell" x="276" y="1298" width="38" height="38" rx="6" fill="#fff" stroke="#B4540A" stroke-width="2.5"/>
+<path d="M289.0 1311.0l12.0 12.0M301.0 1311.0l-12.0 12.0" fill="none" stroke="#B4540A" stroke-width="5"/>
+<text x="996" y="1329" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#B4540A" text-anchor="end">Three or more</text>
+<text x="84" y="1382" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:38px;font-weight:600;fill:#0F1720" text-anchor="start">Process work comes first</text>
+<text x="84" y="1425" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:400;fill:#3F4A5C" text-anchor="start">Write it down, name the owner, measure, set the standard.</text>
+<text x="40" y="1512.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">One process at a time. Each condition is answered yes or no, with no partial</text>
+<text x="40" y="1544.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">credit. Figure: Tawhid Rahman.</text>
 </svg>

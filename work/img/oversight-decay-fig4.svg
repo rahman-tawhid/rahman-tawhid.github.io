@@ -1,42 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1470" width="1080" height="1470" role="img" aria-labelledby="t d">
 <title id="t">A failure notice that is hard to miss</title><desc id="d">A log line that records success for an empty run, beside a notice that names a person, the failure, what depends on it and stays open until closed.</desc>
-<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
-<rect width="1200" height="720" fill="#F5F6F8"/>
-<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">OVERSIGHT DECAY</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">A failure notice that is hard to miss</text>
-<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job. Figure: Tawhid Rahman.</text>
-<rect class="panel" x="48" y="128" width="480" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">A LOG ENTRY</text>
-<rect class="panel" x="72" y="190" width="432" height="214" rx="8" fill="#10161F" stroke="#10161F" stroke-width="1.5"/>
-<text x="92" y="232" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:16px;font-weight:500;fill:#8FA0B8" text-anchor="start">07:00:02  start   research</text>
-<text x="92" y="276" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:16px;font-weight:500;fill:#8FA0B8" text-anchor="start">07:00:09  fetch   0 records</text>
-<text x="92" y="320" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:16px;font-weight:500;fill:#8FA0B8" text-anchor="start">07:00:09  write   0 records</text>
-<text x="92" y="364" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:16px;font-weight:500;fill:#7FD6A6" text-anchor="start">07:00:10  end     status=ok</text>
-<text x="72" y="452" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Who hears of it</text>
-<text x="72" y="476" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">whoever opens the log</text>
-<text x="72" y="514" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">What it says</text>
-<text x="72" y="538" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">the run succeeded</text>
-<text x="72" y="576" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">When it closes</text>
-<text x="72" y="600" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">it was never open</text>
-<rect class="panel" x="552" y="128" width="600" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="576" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">A NOTICE</text>
-<rect class="panel" x="576" y="190" width="552" height="430" rx="10" fill="#FCEFE3" stroke="#B4540A" stroke-width="2"/>
-<text x="600" y="232" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:600;fill:#0F1720" text-anchor="start">Research run delivered nothing</text>
-<rect class="cell" x="1024" y="210" width="80" height="30" rx="15" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
-<text x="1064" y="230" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#fff" text-anchor="middle">OPEN</text>
-<path d="M600 260H1104" fill="none" stroke="#EBCDB2" stroke-width="1.2"/>
-<text x="600" y="284" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B4540A" text-anchor="start">To</text>
-<text x="600" y="309" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">A named person, by phone</text>
-<path d="M600 330H1104" fill="none" stroke="#EBCDB2" stroke-width="1.2"/>
-<text x="600" y="354" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B4540A" text-anchor="start">What failed</text>
-<text x="600" y="379" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">0 records written. A normal day writes about 40.</text>
-<path d="M600 400H1104" fill="none" stroke="#EBCDB2" stroke-width="1.2"/>
-<text x="600" y="424" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B4540A" text-anchor="start">What depends on it</text>
-<text x="600" y="449" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">Scoring at 08:00 and outreach at 09:00, both held.</text>
-<path d="M600 470H1104" fill="none" stroke="#EBCDB2" stroke-width="1.2"/>
-<text x="600" y="494" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B4540A" text-anchor="start">Likely cause</text>
-<text x="600" y="519" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">The source login has expired.</text>
-<path d="M600 540H1104" fill="none" stroke="#EBCDB2" stroke-width="1.2"/>
-<text x="600" y="564" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#B4540A" text-anchor="start">Closes when</text>
-<text x="600" y="589" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#0F1720" text-anchor="start">That person marks it fixed and a run delivers.</text>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1080" height="1470" fill="#F5F6F8"/>
+<text x="40" y="72" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#5E6A7D" text-anchor="start">OVERSIGHT DECAY</text>
+<text x="40" y="136.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:48px;font-weight:600;fill:#0F1720" text-anchor="start">A failure notice that is hard to miss</text>
+<rect class="panel" x="40" y="174" width="1000" height="496" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="230" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#1F4FE0" text-anchor="start">A LOG ENTRY</text>
+<rect class="panel" x="60" y="254" width="960" height="218" rx="12" fill="#10161F" stroke="#10161F" stroke-width="1.5"/>
+<text x="88" y="302" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:34px;font-weight:500;fill:#A9B8CF" text-anchor="start">07:00:02  start   research</text>
+<text x="88" y="350" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:34px;font-weight:500;fill:#A9B8CF" text-anchor="start">07:00:09  fetch   0 records</text>
+<text x="88" y="398" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:34px;font-weight:500;fill:#A9B8CF" text-anchor="start">07:00:09  write   0 records</text>
+<text x="88" y="446" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:34px;font-weight:500;fill:#7FD6A6" text-anchor="start">07:00:10  end     status=ok</text>
+<text x="76" y="530" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#5E6A7D" text-anchor="start">Who hears of it</text>
+<text x="380" y="530" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">whoever opens the log</text>
+<text x="76" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#5E6A7D" text-anchor="start">What it says</text>
+<text x="380" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">the run succeeded</text>
+<text x="76" y="634" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:400;fill:#5E6A7D" text-anchor="start">When it closes</text>
+<text x="380" y="634" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:600;fill:#0F1720" text-anchor="start">it was never open</text>
+<rect class="panel" x="40" y="694" width="1000" height="700" rx="16" fill="#fff" stroke="#DCE0E7" stroke-width="2"/>
+<text x="76" y="750" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">A NOTICE</text>
+<rect class="panel" x="60" y="774" width="960" height="600" rx="14" fill="#FCEFE3" stroke="#B4540A" stroke-width="3"/>
+<text x="88" y="836" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:42px;font-weight:600;fill:#0F1720" text-anchor="start">Research run delivered nothing</text>
+<rect class="cell" x="876" y="798" width="120" height="52" rx="26" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
+<text x="936" y="835" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#fff" text-anchor="middle">OPEN</text>
+<path d="M88 870H992" fill="none" stroke="#EBCDB2" stroke-width="2.5"/>
+<text x="88" y="910" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">To</text>
+<text x="88" y="951" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">A named person, by phone</text>
+<path d="M88 968H992" fill="none" stroke="#EBCDB2" stroke-width="2.5"/>
+<text x="88" y="1008" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">What failed</text>
+<text x="88" y="1049" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">0 records written. A normal day writes about 40.</text>
+<path d="M88 1066H992" fill="none" stroke="#EBCDB2" stroke-width="2.5"/>
+<text x="88" y="1106" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">What depends on it</text>
+<text x="88" y="1147" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">Scoring at 08:00 and outreach at 09:00, both held.</text>
+<path d="M88 1164H992" fill="none" stroke="#EBCDB2" stroke-width="2.5"/>
+<text x="88" y="1204" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">Likely cause</text>
+<text x="88" y="1245" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">The source login has expired.</text>
+<path d="M88 1262H992" fill="none" stroke="#EBCDB2" stroke-width="2.5"/>
+<text x="88" y="1302" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#B4540A" text-anchor="start">Closes when</text>
+<text x="88" y="1343" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:34px;font-weight:500;fill:#0F1720" text-anchor="start">That person marks it fixed and a run delivers.</text>
+<text x="40" y="1436.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job. Figure: Tawhid Rahman.</text>
 </svg>
