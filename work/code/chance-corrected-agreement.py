@@ -42,27 +42,38 @@ def stats(table, n=None):
         )
 
 
-def audit(model, human, share_yes=None, reps=5000):
-    """Kappa of model against human (0/1 arrays) with a 95% bootstrap interval.
+def weighted_kappa(x, y, w):
+    """Cohen's kappa for two 0/1 arrays with a weight on each item."""
+    a, b = np.average(x, weights=w), np.average(y, weights=w)
+    chance = a * b + (1 - a) * (1 - b)
+    return (np.average(x == y, weights=w) - chance) / (1 - chance)
 
-    share_yes: the model's yes share over the full batch. Pass it when the audited
-    items were drawn half from the model's yes pile and half from its no pile.
+
+def audit(model, h1, h2, share_yes=None, reps=2000):
+    """Model kappa, human-pair kappa and the shortfall, with 95% bootstrap intervals.
+
+    0/1 labels from the model and two people for the audited items. share_yes: the
+    model's yes share over the full batch. Pass it when the sample was drawn half
+    from the model's yes pile and half from its no pile.
     """
-    model, human = np.asarray(model), np.asarray(human)
-    yes, no = human[model == 1], human[model == 0]
-    w = model.mean() if share_yes is None else share_yes
+    m, h1, h2 = (np.asarray(x) for x in (model, h1, h2))
+    yes, no, n = np.flatnonzero(m == 1), np.flatnonzero(m == 0), len(m)
+    w = np.ones(n)
+    if share_yes is not None:
+        w[yes], w[no] = share_yes / len(yes), (1 - share_yes) / len(no)
 
-    def kappa(hy, hn, w):
-        return stats(np.stack([w * hy, w * (1 - hy), (1 - w) * hn, (1 - w) * (1 - hn)], -1))["kappa"]
+    def score(i):
+        people = weighted_kappa(h1[i], h2[i], w[i])
+        mine = (weighted_kappa(m[i], h1[i], w[i]) + weighted_kappa(m[i], h2[i], w[i])) / 2
+        return mine, people, people - mine
 
-    if share_yes is None:
-        k = RNG.binomial(len(model), w, reps).clip(1, len(model) - 1)
-        wb = k / len(model)
-    else:
-        k, wb = len(yes), w
-    boot = kappa(RNG.binomial(k, yes.mean(), reps) / k,
-                 RNG.binomial(len(model) - k, no.mean(), reps) / (len(model) - k), wb)
-    return float(kappa(yes.mean(), no.mean(), w)), np.nanpercentile(boot, [2.5, 97.5])
+    def draw():
+        if share_yes is None:
+            return RNG.integers(0, n, n)
+        return np.r_[RNG.choice(yes, len(yes)), RNG.choice(no, len(no))]
+
+    boot = [score(draw()) for _ in range(reps)]
+    return np.array(score(np.arange(n))), np.nanpercentile(boot, [2.5, 97.5], axis=0)
 
 
 def half_width(prev, n, labeller, stratified, reps=40000):
@@ -85,6 +96,52 @@ def items_needed(prev, labeller, stratified, target=0.10):
     for _ in range(4):
         n = int(round(n * (half_width(prev, n, labeller, stratified) / target) ** 2))
     return n
+
+
+def shared_errors(prev, share, human=0.95, model=0.90):
+    """Model-human table when the model repeats this share of the person's errors."""
+    both = (1 - human) * share
+    m, h = (1 - model) - both, (1 - human) - both
+    ok = 1 - both - m - h
+    return np.array([prev * ok + (1 - prev) * both, prev * h + (1 - prev) * m,
+                     prev * m + (1 - prev) * h, prev * both + (1 - prev) * ok])
+
+
+def joint(prev, model):
+    """Shares of every (model, person 1, person 2) answer pattern."""
+    j = np.zeros((2, 2, 2))
+    for truth, share in ((1, prev), (0, 1 - prev)):
+        for i in np.ndindex(2, 2, 2):
+            acc = (model, HUMAN["sens"], HUMAN["sens"])
+            j[i] += share * np.prod([a if v == truth else 1 - a for a, v in zip(acc, i)])
+    return j
+
+
+def shortfall(j):
+    """Model kappa, human-pair kappa and the gap, from shares with axes (..., model, 1, 2)."""
+    def k(drop):
+        m = j.sum(axis=j.ndim - 3 + drop)
+        return stats(np.stack([m[..., 1, 1], m[..., 1, 0], m[..., 0, 1], m[..., 0, 0]], -1))["kappa"]
+    people, mine = k(0), (k(1) + k(2)) / 2
+    return mine, people, people - mine
+
+
+def decisions(prev, model, n, margin=0.10, reps=20000):
+    """How often an audit of n items, half from each pile, clears, stops or leaves open a labeller.
+
+    Two people label every item. The 95% interval for the shortfall is taken at the
+    width the design gives over repeated audits.
+    """
+    rng = np.random.default_rng(20261226)
+    j = joint(prev, model)
+    w = j[1].sum()
+    s = np.zeros((reps, 2, 2, 2))
+    s[:, 1] = w * rng.multinomial(n // 2, (j[1] / w).ravel(), reps).reshape(-1, 2, 2) / (n // 2)
+    s[:, 0] = (1 - w) * rng.multinomial(n // 2, (j[0] / (1 - w)).ravel(), reps).reshape(-1, 2, 2) / (n // 2)
+    d = shortfall(s)[2]
+    half = (np.percentile(d, 97.5) - np.percentile(d, 2.5)) / 2
+    clear, stop = np.mean(d + half < margin), np.mean(d - half > margin)
+    return float(shortfall(j)[2]), float(clear), float(1 - clear - stop), float(stop)
 
 
 def published_pairs():
@@ -123,23 +180,28 @@ if __name__ == "__main__":
     for lab, name in ((MODEL, "working"), (STRICT, "strict")):
         for p in (.5, .3, .2, .1, .05, .02):
             print(name, f"{p:4.0%}", "random", items_needed(p, lab, False), "stratified", items_needed(p, lab, True))
+    for m in (.95, .90, .85, .80):
+        for n in (200, 350, 700, 1000):
+            print("decision at 10%%, model right %.0f%%, n %d: shortfall %.3f clear %.2f open %.2f stop %.2f"
+                  % ((100 * m, n) + decisions(.10, m, n)))
+    for p in (.5, .1):
+        print("shared errors at", p, [(s, round(float(stats(shared_errors(p, s))["kappa"]), 3),
+                                       round(float(stats(shared_errors(p, s))["agreement"]), 3)) for s in (.1, .25, .5, .75, 1)])
     for row in published_pairs():
         print(row)
     miss = 1 - .05 ** (1 / 300)
     print("0 misses in 300: miss rate up to %.4f; recall at least %.3f if 1%% are labelled yes"
           % (miss, .01 / (.01 + .99 * miss)))
-    # check the audit function: coverage of its interval, both designs
+    # check audit(): how often its three intervals hold the true values, at 10% true yes
+    j = joint(.10, MODEL["sens"])
+    truth, w = np.array(shortfall(j)), j[1].sum()
     for strat in (False, True):
-        hit = 0
-        c = cells(.05, MODEL, HUMAN)
-        true, w = stats(c)["kappa"], c[0] + c[1]
-        for _ in range(1000):
+        hit = np.zeros(3)
+        for _ in range(500):
             if strat:
-                m = np.r_[np.ones(180, int), np.zeros(180, int)]
-                hu = np.r_[RNG.random(180) < c[0] / w, RNG.random(180) < c[2] / (1 - w)].astype(int)
-                k, ci = audit(m, hu, share_yes=w, reps=1000)
+                x = np.r_[4 + RNG.choice(4, 175, p=j[1].ravel() / w), RNG.choice(4, 175, p=j[0].ravel() / (1 - w))]
             else:
-                x = RNG.choice(4, 360, p=c)
-                k, ci = audit((x < 2).astype(int), np.isin(x, (0, 2)).astype(int), reps=1000)
-            hit += ci[0] <= true <= ci[1]
-        print("audit() interval covers the true kappa, stratified" if strat else "audit() interval covers the true kappa, random", hit / 1000)
+                x = RNG.choice(8, 350, p=j.ravel())
+            _, ci = audit(x // 4, x // 2 % 2, x % 2, share_yes=w if strat else None, reps=400)
+            hit += (ci[0] <= truth) & (truth <= ci[1])
+        print("audit() coverage (model, people, shortfall),", "stratified" if strat else "random", hit / 500)
