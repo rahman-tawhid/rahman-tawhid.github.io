@@ -29,7 +29,7 @@
    "acc": 0.9195488721804511,
    "right_when_first": 0.8556390977443609,
    "right_when_second": 0.9834586466165415,
-   "noise": 0.022669172932330825,
+   "noise": 0.02857142857142857,
    "locked_first": 1,
    "locked_second": 10
   },
@@ -113,7 +113,7 @@
    "acc": 0.7954887218045112,
    "right_when_first": 0.750375939849624,
    "right_when_second": 0.8406015037593985,
-   "noise": 0.12390977443609023,
+   "noise": 0.1548872180451128,
    "locked_first": 3,
    "locked_second": 10
   },
@@ -197,7 +197,7 @@
    "acc": 0.9917293233082707,
    "right_when_first": 0.9909774436090226,
    "right_when_second": 0.9924812030075187,
-   "noise": 0.0036090225563909775,
+   "noise": 0.004511278195488722,
    "locked_first": 1,
    "locked_second": 0
   },

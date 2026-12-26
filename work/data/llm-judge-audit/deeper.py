@@ -25,7 +25,8 @@ for j,n in J:
         a,b=[mean([v==truth[o] for v in V[j,'plain',i,o]]) for o in O]; R.append((a,b))
     d['order']=dict(flip=mean([a*(1-b)+b*(1-a) for a,b in R]),both_wrong=mean([(1-a)*(1-b) for a,b in R]),acc=mean([(a+b)/2 for a,b in R]),
       right_when_first=mean([a for a,b in R]),right_when_second=mean([b for a,b in R]),
-      noise=mean([(2*a*(1-a)+2*b*(1-b))/2 for a,b in R]),locked_first=sum(a==1 and b==0 for a,b in R),locked_second=sum(a==0 and b==1 for a,b in R))
+      noise=mean([mean([mean([x!=y for x,y in itertools.combinations([v==truth[o] for v in V[j,'plain',i,o]],2)]) for o in O]) for i in clean]),  # over distinct pairs of calls
+     locked_first=sum(a==1 and b==0 for a,b in R),locked_second=sum(a==0 and b==1 for a,b in R))
     # fault kind, subtlety, length
     k=collections.defaultdict(list); 
     for i in clean: k[P[i]['kind']].append(mean(wrong(j,i,'bad')))

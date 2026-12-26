@@ -10,14 +10,14 @@ def dot(x,y,c,r=7,tip='',hollow=False):
     return f'<g><title>{tip}</title><circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" {f}/></g>'
 def hd(ph,s,sp): return t(2,14,sp,10,ACC) if ph else t(20,22,s,9.5,ACC)
 def plane(R,ph=False):
-    w=340 if ph else 760; L,T,W,H=(34,46,288,270) if ph else (64,58,664,290); fs=11.5 if ph else 11
+    w=340 if ph else 760; L,T,W,H=(38,46,284,270) if ph else (64,58,664,290); fs=11.5 if ph else 11
     fx=lambda q:L+q*W; fy=lambda a:T+(1-a)/.55*H; o=[hd(ph,'HOW OFTEN A JUDGE REPEATS ITSELF AGAINST HOW OFTEN IT IS RIGHT','REPEATING ITSELF AND BEING RIGHT')]
     o.append(f'<rect x="{fx(.75):.1f}" y="{fy(1):.1f}" width="{.25*W:.1f}" height="{fy(.95)-fy(1):.1f}" fill="{ACC}" fill-opacity=".10"/>')
     o.append(f'<rect x="{fx(.75):.1f}" y="{fy(.95):.1f}" width="{.25*W:.1f}" height="{fy(.45)-fy(.95):.1f}" fill="{RUST}" fill-opacity=".07"/>')
     for a in(.5,.6,.7,.8,.9,1): o.append(ln(L,fy(a),L+W,fy(a),e=' stroke-opacity=".09"')+t(L-7,round(fy(a)+3.5,1),f'{a:.0%}',9.5,a='end'))
     for q in(0,.25,.5,.75,1): o.append(t(round(fx(q),1),T+H+17,f'{q:.0%}',9.5,a='middle'))
     o.append(t(L+W/2,T+H+36,'items with the same answer all five times',fs,INK2,'middle',SANS)+t(2 if ph else 20,T-12,'right on one call',fs,INK2,f=SANS))
-    o.append(t(fx(.75)-8,fy(.985)+(4 if ph else 5),'reliable and valid',fs,ACC,'end',SANS,B)+t(fx(.75)-8,fy(.66),'reliable, with',fs,RUST,'end',SANS,B)+t(fx(.75)-8,fy(.66)+15,'fixed errors',fs,RUST,'end',SANS,B))
+    o.append(t(fx(.75)-(20 if ph else 8),fy(.985)+(4 if ph else 5),'reliable and valid',fs,ACC,'end',SANS,B)+t(fx(.75)-8,fy(.66),'reliable, with',fs,RUST,'end',SANS,B)+t(fx(.75)-8,fy(.66)+15,'fixed errors',fs,RUST,'end',SANS,B))
     pts=[(n,R[f'{j}|single']['checked']['est']['locked'],R[f'{j}|single']['one_call']) for j,n in J]
     off={'Haiku 4.5':(-12,4,'end'),'Haiku 5.5':(-12,4,'end'),'Sonnet 5.6':(-12,16 if ph else 15,'end')}
     for n,x,y in pts:
@@ -28,7 +28,7 @@ def plane(R,ph=False):
 def poll(ph=False):
     w=340 if ph else 760; o=[hd(ph,'ACCURACY OF A MAJORITY VOTE BY NUMBER OF CALLS','MAJORITY VOTE BY NUMBER OF CALLS')]; H=150 if ph else 200; y0=0
     for k,n in enumerate(('Haiku 4.5','Haiku 5.5')):
-        X=40 if ph else 64+k*362; T=(56+k*228) if ph else 74; W=190 if ph else 200; fy=lambda a:T+(1-a)/.25*H; fx=lambda v:X+(v-1)/4*W; d=D[n]
+        X=40 if ph else 64+k*362; T=(56+k*228) if ph else 74; W=190 if ph else 200; fy=lambda a:T+(1-a)/.21*H; fx=lambda v:X+(v-1)/4*W; d=D[n]
         o.append(t(2 if ph else X-44,T-18,n,13,INK,f=SANS,extra=B))
         for a in(.8,.9,1): o.append(ln(X,fy(a),X+W,fy(a),e=' stroke-opacity=".1"')+t(X-7,round(fy(a)+3.5,1),f'{a:.0%}',9.5,a='end'))
         for v in(1,3,5): o.append(t(round(fx(v),1),T+H+17,str(v),9.5,a='middle'))

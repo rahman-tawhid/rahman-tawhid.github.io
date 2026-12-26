@@ -52,10 +52,10 @@ def fig1(checked=False,static=True,phone=False):
     return f'<svg {"" if static else "class=\"vg\" "}viewBox="0 0 {VW} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grid of verdicts for three judges on 150 correct and 150 faulty functions, each asked five times. Wrong answers cluster on the correct functions and repeat every time.">'+''.join(o)+'</svg>'
 def lab(n,x,y,an):
     H=' stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"'
-    L=n.split(', ') if n.endswith('after') else [n]
+    L=n.split(', ') if ', ' in n else [n]
     return ''.join(t(round(x,1),round(y+13*k,1),q,11,INK,an,SANS,H) for k,q in enumerate(L))
 def fig2(R,static=True,phone=False):
-    L,T,W,Hh=(34,48,290,290) if phone else (64,56,664,300); fx=lambda q:L+q*W; fy=lambda a:T+(1-a)/.5*Hh; o=[]
+    L,T,W,Hh=(38,48,286,290) if phone else (64,56,664,300); fx=lambda q:L+q*W; fy=lambda a:T+(1-a)/.5*Hh; o=[]
     o.append(t(2,14,'THE LINE IS 1 &#8722; &#966;/2',10,ACC) if phone else t(20,22,'ACCURACY AGAINST ORDER SENSITIVITY · THE LINE IS 1 &#8722; &#966;/2',9.5,ACC))
     o.append('<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#C9CFD9" stroke-width="1.2"/></pattern></defs>')
     o.append(f'<path d="M{fx(0)} {fy(1)}H{fx(1)}V{fy(.5)}Z" fill="url(#h)"/>')
@@ -67,10 +67,10 @@ def fig2(R,static=True,phone=False):
     pts=[]
     for j,n in J:
         e=R[f'{j}|plain']['checked']['est']; pts.append((n,e['flip'],e['acc'],'this audit',ACC))
-    ext=[('Gemini-2.0-Flash',.98,.51,'JudgeBench'),('Gemini-2.5-Pro, before',.56,.635,'one prompt format'),('Gemini-2.5-Pro, after',.069,.885,'another format')]
+    ext=[('Gemini-2.0-Flash',.98,.51,'JudgeBench'),('Gemini-2.5-Pro, single-letter answer',.56,.635,'JudgeBench'),('Gemini-2.5-Pro, verdict, then reasons',.069,.885,'JudgeBench')]
     o.append(f'<path d="M{fx(.56)-9:.1f} {fy(.635)-5:.1f}L{fx(.069)+11:.1f} {fy(.885)+6:.1f}" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>')
-    P2={'Haiku 4.5':(11,-8,'start'),'Haiku 5.5':(12,18,'start'),'Sonnet 5.6':(14,-5,'start'),'Gemini-2.0-Flash':(-13,-1,'end'),'Gemini-2.5-Pro, before':(-6,24,'middle'),'Gemini-2.5-Pro, after':(-8,24,'middle')}
-    if phone: P2|={'Haiku 5.5':(-12,16,'end'),'Haiku 4.5':(12,2,'start'),'Gemini-2.5-Pro, after':(-8,24,'start'),'Gemini-2.5-Pro, before':(0,24,'middle')}
+    P2={'Haiku 4.5':(11,-8,'start'),'Haiku 5.5':(12,18,'start'),'Sonnet 5.6':(14,-5,'start'),'Gemini-2.0-Flash':(-13,-1,'end'),'Gemini-2.5-Pro, single-letter answer':(-6,24,'middle'),'Gemini-2.5-Pro, verdict, then reasons':(-8,24,'middle')}
+    if phone: P2|={'Haiku 5.5':(-12,16,'end'),'Haiku 4.5':(12,2,'start'),'Gemini-2.5-Pro, verdict, then reasons':(-17,24,'start'),'Gemini-2.5-Pro, single-letter answer':(0,24,'middle')}
     for n,q,a,s,c in pts+[(*e,'#B7791F') for e in ext]:
         x,y=fx(q),fy(a); dx,dy,an=P2[n]; diamond=c!=ACC
         m=f'<path d="M{x:.1f} {y-7:.1f}L{x+7:.1f} {y:.1f}L{x:.1f} {y+7:.1f}L{x-7:.1f} {y:.1f}Z" fill="{c}" stroke="#fff" stroke-width="2"/>' if diamond else f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{c}" stroke="#fff" stroke-width="2"/>'
