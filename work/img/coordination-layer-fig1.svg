@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">Four layers improve one worker. The fifth connects them</title><desc id="d">Nested layers around a model: prompt, context, harness and loop. Four such loops, research, publishing, distribution and results, feed one another, and the connections between them are the coordination layer.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">COORDINATION AS THE NEXT LAYER</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Four layers improve one worker. The fifth connects them</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Developers have called the fifth layer graph engineering since mid-2026. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="440" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<rect class="panel" x="512" y="128" width="640" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">INSIDE ONE WORKER</text>
+<text x="536" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#B4540A" text-anchor="start">BETWEEN WORKERS</text>
+<circle cx="268" cy="410" r="200" fill="#EEF2FE" stroke="#fff" stroke-width="2"/>
+<circle cx="268" cy="410" r="158" fill="#D9E3FC" stroke="#fff" stroke-width="2"/>
+<circle cx="268" cy="410" r="116" fill="#B9CBF9" stroke="#fff" stroke-width="2"/>
+<circle cx="268" cy="410" r="74" fill="#7E9DF3" stroke="#fff" stroke-width="2"/>
+<circle cx="268" cy="410" r="36" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="268" y="415" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#fff" text-anchor="middle">Model</text>
+<text x="268" y="235" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="middle">Loop</text>
+<text x="268" y="277" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="middle">Harness</text>
+<text x="268" y="319" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="middle">Context</text>
+<text x="268" y="361" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="middle">Prompt</text>
+<text x="268" y="632" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">Each layer answers the limit of the last</text>
+<circle cx="680" cy="280" r="58" fill="#EEF2FE" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="280" r="46" fill="#D9E3FC" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="280" r="34" fill="#B9CBF9" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="280" r="22" fill="#7E9DF3" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="280" r="11" fill="#1F4FE0" stroke="#fff" stroke-width="1.5"/>
+<text x="680" y="210" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="middle">Research</text>
+<circle cx="980" cy="280" r="58" fill="#EEF2FE" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="280" r="46" fill="#D9E3FC" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="280" r="34" fill="#B9CBF9" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="280" r="22" fill="#7E9DF3" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="280" r="11" fill="#1F4FE0" stroke="#fff" stroke-width="1.5"/>
+<text x="980" y="210" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="middle">Publishing</text>
+<circle cx="980" cy="500" r="58" fill="#EEF2FE" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="500" r="46" fill="#D9E3FC" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="500" r="34" fill="#B9CBF9" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="500" r="22" fill="#7E9DF3" stroke="#fff" stroke-width="1.5"/>
+<circle cx="980" cy="500" r="11" fill="#1F4FE0" stroke="#fff" stroke-width="1.5"/>
+<text x="980" y="580" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="middle">Distribution</text>
+<circle cx="680" cy="500" r="58" fill="#EEF2FE" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="500" r="46" fill="#D9E3FC" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="500" r="34" fill="#B9CBF9" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="500" r="22" fill="#7E9DF3" stroke="#fff" stroke-width="1.5"/>
+<circle cx="680" cy="500" r="11" fill="#1F4FE0" stroke="#fff" stroke-width="1.5"/>
+<text x="680" y="580" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="middle">Results</text>
+<path d="M744 280H914" fill="none" stroke="#B4540A" stroke-width="3.5" marker-end="url(#ao)"/>
+<path d="M980 344V434" fill="none" stroke="#B4540A" stroke-width="3.5" marker-end="url(#ao)"/>
+<path d="M916 500H746" fill="none" stroke="#B4540A" stroke-width="3.5" marker-end="url(#ao)"/>
+<path d="M680 436V346" fill="none" stroke="#B4540A" stroke-width="3.5" marker-end="url(#ao)"/>
+<text x="820" y="254" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#B4540A" text-anchor="middle">what it may assume</text>
+<text x="840" y="532" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#B4540A" text-anchor="middle">what came of it</text>
+<text x="830" y="384" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:600;fill:#B4540A" text-anchor="middle">Coordination</text>
+<text x="830" y="408" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="middle">who depends on whom,</text>
+<text x="830" y="429" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="middle">and where a person decides</text>
+<text x="830" y="632" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">Four sound loops can still fail between them</text>
+</svg>
