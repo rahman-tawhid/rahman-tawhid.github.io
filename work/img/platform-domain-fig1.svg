@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">The same system, with the industry scattered and with the industry gathered</title><desc id="d">Two versions of one system. On the left, industry knowledge is scattered through every component, so a change of industry touches everything. On the right it is gathered below a line, and only the skill files change.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">PLATFORM-DOMAIN SEPARATION</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">The same system, with the industry scattered and with the industry gathered</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative. Each square is a piece of the system: a rule, a limit, a schedule, a word list. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="540" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WRITTEN IN THE ORDER THE WORK HAPPENS</text>
+<text x="72" y="190" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#5E6A7D" text-anchor="start">Change the industry and every component opens.</text>
+<text x="72" y="250" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Orchestration</text>
+<rect class="cell" x="214" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="289" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="314" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="339" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="364" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="464" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="214" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="289" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="314" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="339" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="364" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="389" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="464" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="245" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<text x="542" y="248" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">opens</text>
+<text x="72" y="326" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Governance</text>
+<rect class="cell" x="214" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="289" y="296" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="314" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="339" y="296" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="364" y="296" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="389" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="464" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="214" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="321" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="289" y="321" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="314" y="321" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="339" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="364" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="321" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="414" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="464" y="321" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="489" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="542" y="324" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">opens</text>
+<text x="72" y="402" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Observation</text>
+<rect class="cell" x="214" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="372" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="289" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="314" y="372" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="339" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="364" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="372" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="464" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="214" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="239" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="289" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="314" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="339" y="397" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="364" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="464" y="397" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="489" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="542" y="400" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">opens</text>
+<text x="72" y="478" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Skills</text>
+<rect class="cell" x="214" y="448" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="239" y="448" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="264" y="448" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="289" y="448" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="314" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="339" y="448" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="364" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="414" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="439" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="464" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="448" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="214" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="239" y="473" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="264" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="289" y="473" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="314" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="339" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="364" y="473" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="389" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="414" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="439" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="464" y="473" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="489" y="473" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<text x="542" y="476" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">opens</text>
+<path d="M72 580H564" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
+<rect class="panel" x="612" y="128" width="540" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="636" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">DIVIDED BY WHAT IS LIKELY TO CHANGE</text>
+<text x="636" y="190" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#5E6A7D" text-anchor="start">Change the industry and the platform stays shut.</text>
+<text x="636" y="250" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Orchestration</text>
+<rect class="cell" x="778" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="220" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="778" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="245" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="1106" y="248" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1B7A4B" text-anchor="middle">shut</text>
+<text x="636" y="326" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Governance</text>
+<rect class="cell" x="778" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="296" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="778" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="321" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="1106" y="324" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1B7A4B" text-anchor="middle">shut</text>
+<text x="636" y="402" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Observation</text>
+<rect class="cell" x="778" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="372" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="778" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="803" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="828" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="853" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="878" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="903" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="928" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="953" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="978" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1003" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1028" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<rect class="cell" x="1053" y="397" width="20" height="20" rx="4" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="1106" y="400" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1B7A4B" text-anchor="middle">shut</text>
+<text x="636" y="512" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="start">Skills</text>
+<rect class="cell" x="778" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="803" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="828" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="853" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="878" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="903" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="928" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="953" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="978" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1003" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1028" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1053" y="482" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="778" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="803" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="828" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="853" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="878" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="903" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="928" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="953" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="978" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1003" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1028" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<rect class="cell" x="1053" y="507" width="20" height="20" rx="4" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<text x="1106" y="510" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">opens</text>
+<path d="M636 456H1128" fill="none" stroke="#0F1720" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect class="cell" x="808" y="444" width="148" height="24" rx="0" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="882" y="461" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#0F1720" text-anchor="middle">THE LINE</text>
+<path d="M636 580H1128" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="618" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:600;fill:#B4540A" text-anchor="start">4 of 4 components open</text>
+<text x="636" y="618" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;font-weight:600;fill:#1B7A4B" text-anchor="start">1 of 4 components opens</text>
+<rect class="cell" x="400" y="601" width="16" height="16" rx="3" fill="#B4540A" stroke="#B4540A" stroke-width="0"/>
+<text x="424" y="614" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">industry</text>
+<rect class="cell" x="490" y="601" width="16" height="16" rx="3" fill="#C9D6FA" stroke="#C9D6FA" stroke-width="0"/>
+<text x="514" y="614" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">platform</text>
+</svg>
