@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">Total build cost across five clients in five industries</title><desc id="d">Separate builds reach 5.0 full builds by client five. A platform that costs 1.5 for the first client and 35% for each later one reaches 2.9. If the line leaks, at 60% each, it reaches 3.9.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">PLATFORM-DOMAIN SEPARATION</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Total build cost across five clients in five industries</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Worked example. First platform build taken as 1.5 full builds, later industries at 35%, or 60% when the line leaks. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">RUNNING TOTAL, IN FULL BUILDS</text>
+<path d="M130 560.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="565.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">0</text>
+<path d="M130 488.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="493.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">1</text>
+<path d="M130 416.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="421.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">2</text>
+<path d="M130 344.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="349.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">3</text>
+<path d="M130 272.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="277.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">4</text>
+<path d="M130 200.0H850" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="116" y="205.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">5</text>
+<text x="180.0" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">client 1</text>
+<text x="347.5" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">client 2</text>
+<text x="515.0" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">client 3</text>
+<text x="682.5" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">client 4</text>
+<text x="850.0" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">client 5</text>
+<path d="M180.0 488.0L347.5 416.0L515.0 344.0L682.5 272.0L850.0 200.0" fill="none" stroke="#8A94A6" stroke-width="4"/>
+<circle cx="180.0" cy="488.0" r="6" fill="#8A94A6" stroke="#fff" stroke-width="2"/>
+<circle cx="347.5" cy="416.0" r="6" fill="#8A94A6" stroke="#fff" stroke-width="2"/>
+<circle cx="515.0" cy="344.0" r="6" fill="#8A94A6" stroke="#fff" stroke-width="2"/>
+<circle cx="682.5" cy="272.0" r="6" fill="#8A94A6" stroke="#fff" stroke-width="2"/>
+<circle cx="850.0" cy="200.0" r="6" fill="#8A94A6" stroke="#fff" stroke-width="2"/>
+<text x="872" y="202" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#5E6A7D" text-anchor="start">Separate builds</text>
+<text x="872" y="224" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">5.0 after five clients</text>
+<path d="M180.0 452.0L347.5 408.8L515.0 365.6L682.5 322.4L850.0 279.2" fill="none" stroke="#B4540A" stroke-width="4"/>
+<circle cx="180.0" cy="452.0" r="6" fill="#B4540A" stroke="#fff" stroke-width="2"/>
+<circle cx="347.5" cy="408.8" r="6" fill="#B4540A" stroke="#fff" stroke-width="2"/>
+<circle cx="515.0" cy="365.6" r="6" fill="#B4540A" stroke="#fff" stroke-width="2"/>
+<circle cx="682.5" cy="322.4" r="6" fill="#B4540A" stroke="#fff" stroke-width="2"/>
+<circle cx="850.0" cy="279.2" r="6" fill="#B4540A" stroke="#fff" stroke-width="2"/>
+<text x="872" y="281" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#B4540A" text-anchor="start">Platform, line leaked</text>
+<text x="872" y="303" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">3.9 after five clients</text>
+<path d="M180.0 452.0L347.5 426.8L515.0 401.6L682.5 376.4L850.0 351.2" fill="none" stroke="#1F4FE0" stroke-width="4"/>
+<circle cx="180.0" cy="452.0" r="6" fill="#1F4FE0" stroke="#fff" stroke-width="2"/>
+<circle cx="347.5" cy="426.8" r="6" fill="#1F4FE0" stroke="#fff" stroke-width="2"/>
+<circle cx="515.0" cy="401.6" r="6" fill="#1F4FE0" stroke="#fff" stroke-width="2"/>
+<circle cx="682.5" cy="376.4" r="6" fill="#1F4FE0" stroke="#fff" stroke-width="2"/>
+<circle cx="850.0" cy="351.2" r="6" fill="#1F4FE0" stroke="#fff" stroke-width="2"/>
+<text x="872" y="353" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#1F4FE0" text-anchor="start">Platform, line held</text>
+<text x="872" y="375" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">2.9 after five clients</text>
+<path d="M347.5 439V506" fill="none" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="357.5" y="508" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1F4FE0" text-anchor="start">1.85 against 2.0: the platform is already cheaper</text>
+</svg>

@@ -56,7 +56,7 @@
 <circle cx="82" cy="622" r="8" fill="#1B7A4B" stroke="none" stroke-width="0"/>
 <text x="98" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">clean run</text>
 <circle cx="192" cy="622" r="7" fill="#fff" stroke="#5E6A7D" stroke-width="3"/>
-<text x="208" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">held: needed a retry, or nobody checked</text>
+<text x="208" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">held: needed a retry, or went unchecked</text>
 <circle cx="496" cy="622" r="9" fill="#B4540A" stroke="none" stroke-width="0"/>
 <text x="512" y="627" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">escalation: one level lost at once</text>
 </svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">One approval gate, set differently for each industry</title><desc id="d">Three settings files, for a software vendor, a hospital supplier and a bank, feed the same approval gate, whose code does not change.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">PLATFORM-DOMAIN SEPARATION</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">One approval gate, set differently for each industry</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative settings. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="700" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">SETTINGS, WRITTEN WITH AN EXPERT IN THE INDUSTRY</text>
+<rect class="panel" x="72" y="188" width="652" height="128" rx="8" fill="#FCEFE3" stroke="#B4540A" stroke-width="1.5"/>
+<text x="92" y="220" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Software vendor</text>
+<text x="92" y="256" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Pass score</text>
+<text x="92" y="284" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">0.80</text>
+<text x="222" y="256" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Signatures</text>
+<text x="222" y="284" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">1</text>
+<text x="352" y="256" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Always held for a person</text>
+<text x="352" y="284" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">client email</text>
+<path d="M752 252L842 350" fill="none" stroke="#8A94A6" stroke-width="2.4" marker-end="url(#ag)"/>
+<rect class="panel" x="72" y="336" width="652" height="128" rx="8" fill="#FCEFE3" stroke="#B4540A" stroke-width="1.5"/>
+<text x="92" y="368" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Hospital supplier</text>
+<text x="92" y="404" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Pass score</text>
+<text x="92" y="432" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">0.90</text>
+<text x="222" y="404" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Signatures</text>
+<text x="222" y="432" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">1</text>
+<text x="352" y="404" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Always held for a person</text>
+<text x="352" y="432" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">anything with patient data</text>
+<path d="M752 400L842 392" fill="none" stroke="#8A94A6" stroke-width="2.4" marker-end="url(#ag)"/>
+<rect class="panel" x="72" y="484" width="652" height="128" rx="8" fill="#FCEFE3" stroke="#B4540A" stroke-width="1.5"/>
+<text x="92" y="516" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;font-weight:600;fill:#0F1720" text-anchor="start">Bank</text>
+<text x="92" y="552" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Pass score</text>
+<text x="92" y="580" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">0.90</text>
+<text x="222" y="552" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Signatures</text>
+<text x="222" y="580" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-weight:600;fill:#B4540A" text-anchor="start">2</text>
+<text x="352" y="552" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">Always held for a person</text>
+<text x="352" y="580" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">any message to a client</text>
+<path d="M752 548L842 434" fill="none" stroke="#8A94A6" stroke-width="2.4" marker-end="url(#ag)"/>
+<rect class="panel" x="850" y="250" width="302" height="284" rx="12" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="874" y="288" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#D5E0FF" text-anchor="start">THE PLATFORM</text>
+<text x="874" y="328" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#fff" text-anchor="start">Approval gate</text>
+<text x="874" y="366.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#EAF0FF" text-anchor="start">Reads the pass score.</text>
+<text x="874" y="393.2" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#EAF0FF" text-anchor="start">Counts the signatures.</text>
+<text x="874" y="420.4" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#EAF0FF" text-anchor="start">Holds what must be held.</text>
+<text x="874" y="447.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:500;fill:#EAF0FF" text-anchor="start">Records who approved.</text>
+<text x="874" y="512" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#fff" text-anchor="start">Same code for all three</text>
+</svg>

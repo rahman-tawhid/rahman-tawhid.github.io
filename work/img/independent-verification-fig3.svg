@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">How a failed check improves the next attempt</title><desc id="d">Three attempts score 0.55, 0.72 and 0.86 against a threshold of 0.8. The objection from each failed check is passed to the next attempt. A fourth attempt is the ceiling and is not needed.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">How a failed check improves the next attempt</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Illustrative job with a threshold of 0.8 and a ceiling of four attempts. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE VERIFIER&#x27;S SCORE, ATTEMPT BY ATTEMPT</text>
+<path d="M120 530H1128" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="108" y="535" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">0</text>
+<path d="M120 210H1128" fill="none" stroke="#DCE0E7" stroke-width="1.2"/>
+<text x="108" y="215" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="end">1</text>
+<rect class="cell" x="150" y="354.0" width="120" height="176.0" rx="5" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
+<text x="210" y="390.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#fff" text-anchor="middle">0.55</text>
+<text x="210" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="middle">Attempt 1</text>
+<text x="210" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">fail</text>
+<rect class="cell" x="400" y="299.6" width="120" height="230.39999999999998" rx="5" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
+<text x="460" y="335.6" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#fff" text-anchor="middle">0.72</text>
+<text x="460" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="middle">Attempt 2</text>
+<text x="460" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#B4540A" text-anchor="middle">fail</text>
+<rect class="cell" x="650" y="254.8" width="120" height="275.2" rx="5" fill="#1B7A4B" stroke="#1B7A4B" stroke-width="1.5"/>
+<text x="710" y="310.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#fff" text-anchor="middle">0.86</text>
+<text x="710" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#0F1720" text-anchor="middle">Attempt 3</text>
+<text x="710" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#1B7A4B" text-anchor="middle">pass, loop ends</text>
+<rect class="cell" x="900" y="210" width="120" height="320" rx="5" fill="none" stroke="#B9C0CC" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="960" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#5E6A7D" text-anchor="middle">Attempt 4</text>
+<text x="960" y="582" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#5E6A7D" text-anchor="middle">ceiling, not needed</text>
+<path d="M120 274.0H1128" fill="none" stroke="#0F1720" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="1128" y="264.0" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="end">pass at 0.8</text>
+<path d="M276 440H392" fill="none" stroke="#B4540A" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="334" y="404" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="middle">Budget table</text>
+<text x="334" y="424" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="middle">is missing</text>
+<path d="M526 440H642" fill="none" stroke="#B4540A" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="584" y="404" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="middle">Totals do</text>
+<text x="584" y="424" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;fill:#0F1720" text-anchor="middle">not match</text>
+<text x="72" y="626" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:500;fill:#3F4A5C" text-anchor="start">The objection goes into the next attempt. At the ceiling, the best attempt is handed over or a person is called.</text>
+</svg>

@@ -51,7 +51,7 @@
 <text x="634" y="390" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#fff" text-anchor="middle">3</text>
 <text x="658" y="390" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Scheduled runs</text>
 <text x="620" y="420" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">The clock starts the run.</text>
-<text x="620" y="441" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Nobody is present.</text>
+<text x="620" y="441" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">No person is present.</text>
 <circle cx="626.0" cy="334" r="5.5" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
 <circle cx="642.6" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
 <circle cx="659.2" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
@@ -87,5 +87,5 @@
 <circle cx="80" cy="188" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
 <text x="94" y="193" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">read by a person</text>
 <circle cx="220" cy="188" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
-<text x="234" y="193" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">read by nobody</text>
+<text x="234" y="193" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">not read</text>
 </svg>

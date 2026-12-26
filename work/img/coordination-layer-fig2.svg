@@ -176,7 +176,7 @@
 <path d="M1078.6 501l4.05 4.5l7.65 -9.0" fill="none" stroke="#1B7A4B" stroke-width="2.6"/>
 <path d="M636 556H1128" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
 <text x="72" y="590" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#1B7A4B" text-anchor="start">0 failures</text>
-<text x="72" y="618" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Two blanks that nobody is told about.</text>
+<text x="72" y="618" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Two blanks, and no alert for them.</text>
 <text x="636" y="590" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#B4540A" text-anchor="start">9 failures</text>
 <text x="636" y="618" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">7 ran and delivered nothing (0), 2 never reported in (?).</text>
 </svg>

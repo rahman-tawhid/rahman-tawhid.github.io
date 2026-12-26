@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">How a fault travels along four loops</title><desc id="d">Each of four loops hands on sound work 95% of the time. Sound work after each loop falls from 95% to 90%, 86% and 81%. The cause is in the first loop and the symptom shows in the last.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">COORDINATION AS THE NEXT LAYER</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">How a fault travels along four loops</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Worked example: 95% at each loop, faults independent, no check between loops. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">SOUND WORK LEFT AFTER EACH LOOP</text>
+<rect class="cell" x="90" y="210" width="180" height="230" rx="6" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<rect class="cell" x="90" y="221.50000000000003" width="180" height="218.49999999999997" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="180" y="340.75" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#fff" text-anchor="middle">95%</text>
+<text x="180" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="middle">Research</text>
+<text x="180" y="498" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">its own rate: 95%</text>
+<path d="M282 330H346" fill="none" stroke="#8A94A6" stroke-width="2.6" marker-end="url(#ag)"/>
+<rect class="cell" x="358" y="210" width="180" height="230" rx="6" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<rect class="cell" x="358" y="233.00000000000003" width="180" height="206.99999999999997" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="448" y="346.5" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#fff" text-anchor="middle">90%</text>
+<text x="448" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="middle">Publishing</text>
+<text x="448" y="498" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">its own rate: 95%</text>
+<path d="M550 330H614" fill="none" stroke="#8A94A6" stroke-width="2.6" marker-end="url(#ag)"/>
+<rect class="cell" x="626" y="210" width="180" height="230" rx="6" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<rect class="cell" x="626" y="242.20000000000002" width="180" height="197.79999999999998" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="716" y="351.1" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#fff" text-anchor="middle">86%</text>
+<text x="716" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="middle">Distribution</text>
+<text x="716" y="498" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">its own rate: 95%</text>
+<path d="M818 330H882" fill="none" stroke="#8A94A6" stroke-width="2.6" marker-end="url(#ag)"/>
+<rect class="cell" x="894" y="210" width="180" height="230" rx="6" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<rect class="cell" x="894" y="253.70000000000002" width="180" height="186.29999999999998" rx="6" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="984" y="356.85" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:32px;font-weight:600;fill:#fff" text-anchor="middle">81%</text>
+<text x="984" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="middle">Results</text>
+<text x="984" y="498" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="middle">its own rate: 95%</text>
+<circle cx="180" cy="548" r="9" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="200" y="554" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#B4540A" text-anchor="start">Cause: a wrong assumption</text>
+<circle cx="984" cy="548" r="9" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="964" y="554" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#B4540A" text-anchor="end">Symptom: a weak quarter</text>
+<path d="M180 562V596H984V566" fill="none" stroke="#B4540A" stroke-width="2" marker-end="url(#ao)" stroke-dasharray="7 6"/>
+<text x="582" y="622" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:500;fill:#3F4A5C" text-anchor="middle">With the link undocumented, the repair is made at the wrong end</text>
+</svg>
