@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
-<title id="t">What the judge reads, and what is kept from it</title><desc id="d">The verifier receives the files, criteria, objective and constraints. The agent summary, decisions and raw output are redacted. In four cases the verdict overrides the self-report.</desc>
+<title id="t">What the verifier reads, and what is kept from it</title><desc id="d">The verifier receives the files, criteria, objective and constraints. The agent summary, decisions and raw output are redacted. In four cases the verdict overrides the self-report.</desc>
 <defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
 <rect width="1200" height="720" fill="#F5F6F8"/>
 <text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">INDEPENDENT VERIFICATION</text>
-<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">What the judge reads, and what is kept from it</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">What the verifier reads, and what is kept from it</text>
 <text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Cases follow the rules of my own runtime. The interrupted draft is a real run. Figure: Tawhid Rahman.</text>
 <rect class="panel" x="48" y="128" width="520" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
 <rect class="panel" x="592" y="128" width="560" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">THE CASE FILE</text>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHAT THE VERIFIER RECEIVES</text>
 <rect class="cell" x="72" y="186" width="472" height="38" rx="6" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
 <path d="M88.6 205l4.05 4.5l7.65 -9.0" fill="none" stroke="#1F4FE0" stroke-width="2.6"/>
 <text x="116" y="211" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#0F1720" text-anchor="start">The files on disk</text>
@@ -31,9 +31,9 @@
 <rect class="cell" x="290" y="515" width="236" height="20" rx="2" fill="#0F1720" stroke="#0F1720" stroke-width="1.5"/>
 <text x="72" y="400" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#B4540A" text-anchor="start">WITHHELD</text>
 <path d="M72 572H544" fill="none" stroke="#DCE0E7" stroke-width="1.5"/>
-<text x="72" y="602" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">A reviewer who has read the explanation</text>
-<text x="72" y="625" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">begins to grade the explanation.</text>
-<text x="616" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHO THE RECORD BELIEVES</text>
+<text x="72" y="602" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">The verdict rests on the files</text>
+<text x="72" y="625" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;fill:#3F4A5C" text-anchor="start">and the written criteria.</text>
+<text x="616" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHAT GOES ON THE RECORD</text>
 <text x="616" y="200" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="start">WHAT HAPPENED</text>
 <text x="822" y="200" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="start">AGENT SAID</text>
 <text x="926" y="200" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:12px;font-weight:600;fill:#5E6A7D" text-anchor="start">VERIFIER</text>
