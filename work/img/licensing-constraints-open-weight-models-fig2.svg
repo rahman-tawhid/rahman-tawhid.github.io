@@ -1,0 +1,89 @@
+<svg viewBox="0 0 760 700" xmlns="http://www.w3.org/2000/svg" font-family="Geist, Arial, sans-serif"><rect width="760" height="700" fill="#fff"/><g>
+<rect width="760" height="342" fill="#fff"/>
+<text x="16" y="20" font-family="Geist Mono, monospace" font-size="9.5" fill="#1F4FE0" letter-spacing=".6">TAG FILTER: ONLY A RECOGNISED PERMISSIVE TAG PASSES</text>
+<rect x="180" y="34" width="104" height="292" rx="6" fill="#F1F4FA"/><text x="232" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">1  Tag</text>
+<rect x="300" y="34" width="104" height="292" rx="6" fill="#FAFBFC"/><text x="352" y="53" font-size="11.5" font-weight="600" fill="#A9B1BE" text-anchor="middle">2  Parent</text>
+<rect x="430" y="34" width="104" height="292" rx="6" fill="#FAFBFC"/><text x="482" y="53" font-size="11.5" font-weight="600" fill="#A9B1BE" text-anchor="middle">3  Text</text>
+<rect x="552" y="34" width="104" height="292" rx="6" fill="#FAFBFC"/><text x="604" y="53" font-size="11.5" font-weight="600" fill="#A9B1BE" text-anchor="middle">4  Use</text>
+<text x="708" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">Result</text>
+<text x="16" y="92" font-size="11.5" font-weight="600" fill="#0F1720">Qwen3-235B</text><text x="16" y="107" font-size="9.5" fill="#5E6A7D">Alibaba base model</text>
+<line x1="140" y1="88" x2="674" y2="88" stroke="#1F4FE0" stroke-width="3"/>
+<circle cx="232" cy="88" r="8" fill="#1F4FE0"/><path d="M228.4 88l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="232" y="114" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">apache-2.0</text>
+<text x="708" y="92" font-size="11.5" font-weight="600" fill="#1F4FE0" text-anchor="middle">ADMIT</text><text x="708" y="107" font-size="9.5" fill="#5E6A7D" text-anchor="middle"></text>
+<line x1="16" y1="128" x2="744" y2="128" stroke="#DCE0E7"/>
+<text x="16" y="158" font-size="11.5" font-weight="600" fill="#0F1720">Nemotron 3 Ultra</text><text x="16" y="173" font-size="9.5" fill="#5E6A7D">NVIDIA base model</text>
+<line x1="140" y1="154" x2="232" y2="154" stroke="#B5462F" stroke-width="3"/>
+<line x1="244" y1="154" x2="674" y2="154" stroke="#C9CFD9" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="223" y="143" width="18" height="22" rx="3" fill="#B5462F"/><path d="M228 150l8 8m0-8l-8 8" stroke="#fff" stroke-width="2"/>
+<text x="232" y="180" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">other</text>
+<text x="708" y="158" font-size="11.5" font-weight="600" fill="#B5462F" text-anchor="middle">REJECT</text><text x="708" y="173" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Wrongly</text>
+<line x1="16" y1="194" x2="744" y2="194" stroke="#DCE0E7"/>
+<text x="16" y="224" font-size="11.5" font-weight="600" fill="#0F1720">Quantised M2.7</text><text x="16" y="239" font-size="9.5" fill="#5E6A7D">Third-party 4-bit copy</text>
+<line x1="140" y1="220" x2="674" y2="220" stroke="#1F4FE0" stroke-width="3"/>
+<circle cx="232" cy="220" r="8" fill="#1F4FE0"/><path d="M228.4 220l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="232" y="246" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">mit</text>
+<text x="708" y="224" font-size="11.5" font-weight="600" fill="#1F4FE0" text-anchor="middle">ADMIT</text><text x="708" y="239" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Wrongly</text>
+<line x1="16" y1="260" x2="744" y2="260" stroke="#DCE0E7"/>
+<text x="16" y="290" font-size="11.5" font-weight="600" fill="#0F1720">Kimi K3</text><text x="16" y="305" font-size="9.5" fill="#5E6A7D">Moonshot base model</text>
+<line x1="140" y1="286" x2="232" y2="286" stroke="#B5462F" stroke-width="3"/>
+<line x1="244" y1="286" x2="674" y2="286" stroke="#C9CFD9" stroke-width="1.5" stroke-dasharray="2 5"/>
+<rect x="223" y="275" width="18" height="22" rx="3" fill="#B5462F"/><path d="M228 282l8 8m0-8l-8 8" stroke="#fff" stroke-width="2"/>
+<text x="232" y="312" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">other</text>
+<text x="708" y="290" font-size="11.5" font-weight="600" fill="#B5462F" text-anchor="middle">REJECT</text><text x="708" y="305" font-size="9.5" fill="#5E6A7D" text-anchor="middle">For every use</text>
+</g><g transform="translate(0 356)">
+<rect width="760" height="342" fill="#fff"/>
+<text x="16" y="20" font-family="Geist Mono, monospace" font-size="9.5" fill="#1F4FE0" letter-spacing=".6">FULL GATE: TAG, PARENT, TEXT, USE</text>
+<rect x="180" y="34" width="104" height="292" rx="6" fill="#F1F4FA"/><text x="232" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">1  Tag</text>
+<rect x="300" y="34" width="104" height="292" rx="6" fill="#F1F4FA"/><text x="352" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">2  Parent</text>
+<rect x="430" y="34" width="104" height="292" rx="6" fill="#F1F4FA"/><text x="482" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">3  Text</text>
+<rect x="552" y="34" width="104" height="292" rx="6" fill="#F1F4FA"/><text x="604" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">4  Use</text>
+<text x="708" y="53" font-size="11.5" font-weight="600" fill="#0F1720" text-anchor="middle">Result</text>
+<text x="16" y="92" font-size="11.5" font-weight="600" fill="#0F1720">Qwen3-235B</text><text x="16" y="107" font-size="9.5" fill="#5E6A7D">Alibaba base model</text>
+<line x1="140" y1="88" x2="674" y2="88" stroke="#1F4FE0" stroke-width="3"/>
+<circle cx="232" cy="88" r="8" fill="#1F4FE0"/><path d="M228.4 88l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="232" y="114" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">apache-2.0</text>
+<circle cx="352" cy="88" r="8" fill="#1F4FE0"/><path d="M348.4 88l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="352" y="114" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">none declared</text>
+<circle cx="482" cy="88" r="8" fill="#1F4FE0"/><path d="M478.4 88l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="482" y="114" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">Apache-2.0</text>
+<circle cx="604" cy="88" r="8" fill="#1F4FE0"/><path d="M600.4 88l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="604" y="114" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">any use</text>
+<text x="708" y="92" font-size="11.5" font-weight="600" fill="#1F4FE0" text-anchor="middle">ADMIT</text><text x="708" y="107" font-size="9.5" fill="#5E6A7D" text-anchor="middle"></text>
+<line x1="16" y1="128" x2="744" y2="128" stroke="#DCE0E7"/>
+<text x="16" y="158" font-size="11.5" font-weight="600" fill="#0F1720">Nemotron 3 Ultra</text><text x="16" y="173" font-size="9.5" fill="#5E6A7D">NVIDIA base model</text>
+<line x1="140" y1="154" x2="674" y2="154" stroke="#1F4FE0" stroke-width="3"/>
+<circle cx="232" cy="154" r="8" fill="#fff" stroke="#B7791F" stroke-width="2.5"/><text x="232" y="157.5" font-size="10" font-weight="600" fill="#B7791F" text-anchor="middle">?</text>
+<text x="232" y="180" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">other</text>
+<circle cx="352" cy="154" r="8" fill="#1F4FE0"/><path d="M348.4 154l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="352" y="180" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">none declared</text>
+<circle cx="482" cy="154" r="8" fill="#1F4FE0"/><path d="M478.4 154l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="482" y="180" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">OpenMDW 1.1</text>
+<circle cx="604" cy="154" r="8" fill="#1F4FE0"/><path d="M600.4 154l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="604" y="180" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">any use</text>
+<text x="708" y="158" font-size="11.5" font-weight="600" fill="#1F4FE0" text-anchor="middle">ADMIT</text><text x="708" y="173" font-size="9.5" fill="#5E6A7D" text-anchor="middle"></text>
+<line x1="16" y1="194" x2="744" y2="194" stroke="#DCE0E7"/>
+<text x="16" y="224" font-size="11.5" font-weight="600" fill="#0F1720">Quantised M2.7</text><text x="16" y="239" font-size="9.5" fill="#5E6A7D">Third-party 4-bit copy</text>
+<line x1="140" y1="220" x2="482" y2="220" stroke="#B5462F" stroke-width="3"/>
+<line x1="494" y1="220" x2="674" y2="220" stroke="#C9CFD9" stroke-width="1.5" stroke-dasharray="2 5"/>
+<circle cx="232" cy="220" r="8" fill="#1F4FE0"/><path d="M228.4 220l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="232" y="246" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">mit</text>
+<circle cx="352" cy="220" r="8" fill="#fff" stroke="#B7791F" stroke-width="2.5"/><text x="352" y="223.5" font-size="10" font-weight="600" fill="#B7791F" text-anchor="middle">?</text>
+<text x="352" y="246" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">MiniMax-M2.7</text>
+<rect x="473" y="209" width="18" height="22" rx="3" fill="#B5462F"/><path d="M478 216l8 8m0-8l-8 8" stroke="#fff" stroke-width="2"/>
+<text x="482" y="246" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">non-commercial</text>
+<text x="708" y="224" font-size="11.5" font-weight="600" fill="#B5462F" text-anchor="middle">BLOCK</text><text x="708" y="239" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Inherited terms</text>
+<line x1="16" y1="260" x2="744" y2="260" stroke="#DCE0E7"/>
+<text x="16" y="290" font-size="11.5" font-weight="600" fill="#0F1720">Kimi K3</text><text x="16" y="305" font-size="9.5" fill="#5E6A7D">Moonshot base model</text>
+<line x1="140" y1="286" x2="604" y2="286" stroke="#B7791F" stroke-width="3"/>
+<line x1="616" y1="286" x2="674" y2="286" stroke="#C9CFD9" stroke-width="1.5" stroke-dasharray="2 5"/>
+<circle cx="232" cy="286" r="8" fill="#fff" stroke="#B7791F" stroke-width="2.5"/><text x="232" y="289.5" font-size="10" font-weight="600" fill="#B7791F" text-anchor="middle">?</text>
+<text x="232" y="312" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">other</text>
+<circle cx="352" cy="286" r="8" fill="#1F4FE0"/><path d="M348.4 286l2.6 2.8 4.8-5.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<text x="352" y="312" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">none declared</text>
+<circle cx="482" cy="286" r="8" fill="#fff" stroke="#B7791F" stroke-width="2.5"/><text x="482" y="289.5" font-size="10" font-weight="600" fill="#B7791F" text-anchor="middle">?</text>
+<text x="482" y="312" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">threshold</text>
+<rect x="595" y="275" width="18" height="22" rx="3" fill="#B7791F"/><path d="M600 282l8 8m0-8l-8 8" stroke="#fff" stroke-width="2"/>
+<text x="604" y="312" font-family="Geist Mono, monospace" font-size="9.5" fill="#0F1720" text-anchor="middle">sold as model API</text>
+<text x="708" y="290" font-size="11.5" font-weight="600" fill="#B7791F" text-anchor="middle">HOLD</text><text x="708" y="305" font-size="9.5" fill="#5E6A7D" text-anchor="middle">Agreement first</text>
+</g></svg>
