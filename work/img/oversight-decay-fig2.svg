@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">Four stages, and the question that guards each step</title><desc id="d">An agent system climbs from single skills to pipelines to scheduled runs to an observing layer. Attention falls at stage three, where the system must report its own failures.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F4FE0"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A94A6"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B4540A"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B7A4B"/></marker></defs>
+<rect width="1200" height="720" fill="#F5F6F8"/>
+<text x="48" y="58" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:14px;font-weight:600;fill:#5E6A7D" text-anchor="start">OVERSIGHT DECAY</text>
+<text x="48" y="94" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:26px;font-weight:600;fill:#0F1720" text-anchor="start">Four stages, and the question that guards each step</text>
+<text x="48" y="690" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#5E6A7D" text-anchor="start">Dots show how much of the output a person still reads at each stage. Illustrative. Figure: Tawhid Rahman.</text>
+<rect class="panel" x="48" y="128" width="1104" height="520" rx="10" fill="#fff" stroke="#DCE0E7" stroke-width="1.5"/>
+<rect class="cell" x="66" y="520" width="258" height="112" rx="6" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
+<circle cx="94" cy="552" r="15" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="94" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#fff" text-anchor="middle">1</text>
+<text x="118" y="558" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Single skills</text>
+<text x="80" y="588" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">A person calls each one</text>
+<text x="80" y="609" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">and reads every result.</text>
+<circle cx="86.0" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="102.6" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="119.2" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="135.8" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="152.4" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="169.0" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="185.60000000000002" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="202.20000000000002" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="218.8" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="235.4" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="252.0" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="268.6" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="285.20000000000005" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="301.8" cy="502" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<rect class="cell" x="336" y="436" width="258" height="196" rx="6" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
+<circle cx="364" cy="468" r="15" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="364" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#fff" text-anchor="middle">2</text>
+<text x="388" y="474" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Pipelines</text>
+<text x="350" y="504" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Skills feed each other.</text>
+<text x="350" y="525" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">A person starts the run.</text>
+<circle cx="356.0" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="372.6" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="389.2" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="405.8" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="422.4" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="439.0" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="455.6" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="472.20000000000005" cy="418" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<circle cx="488.8" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="505.4" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="522.0" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="538.6" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="555.2" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="571.8" cy="418" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<rect class="cell" x="606" y="352" width="258" height="280" rx="6" fill="#FCEFE3" stroke="#FCEFE3" stroke-width="1.5"/>
+<circle cx="634" cy="384" r="15" fill="#B4540A" stroke="none" stroke-width="0"/>
+<text x="634" y="390" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#fff" text-anchor="middle">3</text>
+<text x="658" y="390" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Scheduled runs</text>
+<text x="620" y="420" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">The clock starts the run.</text>
+<text x="620" y="441" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Nobody is present.</text>
+<circle cx="626.0" cy="334" r="5.5" fill="#B4540A" stroke="#B4540A" stroke-width="1.5"/>
+<circle cx="642.6" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="659.2" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="675.8" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="692.4" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="709.0" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="725.6" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="742.2" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="758.8" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="775.4" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="792.0" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="808.6" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="825.2" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<circle cx="841.8" cy="334" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<rect class="cell" x="876" y="268" width="258" height="364" rx="6" fill="#E8EEFD" stroke="#E8EEFD" stroke-width="1.5"/>
+<circle cx="904" cy="300" r="15" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="904" y="306" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#fff" text-anchor="middle">4</text>
+<text x="928" y="306" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;fill:#0F1720" text-anchor="start">Observing layer</text>
+<text x="890" y="336" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Reads every system.</text>
+<text x="890" y="357" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#3F4A5C" text-anchor="start">Writes to none.</text>
+<path d="M966 244q39 -34 78 0q-39 34 -78 0z" fill="#fff" stroke="#1F4FE0" stroke-width="2.5"/>
+<circle cx="1005" cy="244" r="9" fill="#1F4FE0" stroke="none" stroke-width="0"/>
+<text x="316" y="436" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="end">GATE 1</text>
+<text x="316" y="458" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#0F1720" text-anchor="end">Is the output consistent</text>
+<text x="316" y="479" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#0F1720" text-anchor="end">and in a defined form?</text>
+<text x="586" y="352" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="end">GATE 2</text>
+<text x="586" y="374" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#0F1720" text-anchor="end">Does it recover from a failure</text>
+<text x="586" y="395" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:400;fill:#0F1720" text-anchor="end">upstream without help?</text>
+<text x="856" y="268" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#B4540A" text-anchor="end">GATE 3</text>
+<text x="856" y="290" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="end">Does it report its own failures</text>
+<text x="856" y="311" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#0F1720" text-anchor="end">before they reach production?</text>
+<text x="72" y="164" style="font-family:'Geist Mono','SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:13px;font-weight:600;fill:#1F4FE0" text-anchor="start">WHO IS STILL READING THE OUTPUT</text>
+<circle cx="80" cy="188" r="5.5" fill="#1F4FE0" stroke="#1F4FE0" stroke-width="1.5"/>
+<text x="94" y="193" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">read by a person</text>
+<circle cx="220" cy="188" r="5.5" fill="#fff" stroke="#B9C0CC" stroke-width="1.5"/>
+<text x="234" y="193" style="font-family:Geist,Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-weight:400;fill:#5E6A7D" text-anchor="start">read by nobody</text>
+</svg>
