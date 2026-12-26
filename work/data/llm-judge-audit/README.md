@@ -11,7 +11,8 @@ Run on 26 December 2026. The judges were Claude Haiku 4.5, Claude Haiku 5.5 and 
 | `verdicts.jsonl` | All 12,150 replies. `arm` is `single` (PASS or FAIL), `plain` (two versions side by side), or either with a reassuring comment on the faulty version (`single_note`, `note`). |
 | `recheck.py`, `proven_faults.json` | The 17 reference solutions that break their own specification, with a runnable call for each. |
 | `audit.py`, `results.json` | Repeatability, error rates, order sensitivity, kappa, and bootstrap intervals. |
-| `figures.py` | Draws the two figures. |
+| `deeper.py`, `deeper.json` | Polling against independent errors, the share of error fixed to the item, unanimity, the panel of three, position against noise, and break-even costs. |
+| `figures.py`, `figures2.py`, `extras.py` | Draw the figures. |
 | `certify.py`, `certify.json` | The unit tests run on both versions of each pair, with timings. |
 | `thinking.py`, `thinking.json` | How often a judge used reasoning tokens although the budget was zero. |
 

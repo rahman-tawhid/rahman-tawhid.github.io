@@ -57,7 +57,7 @@ if __name__=='__main__':
                 clean=[i for i in per if i not in PROVEN]
                 maj=lambda c:sum(v=='PASS' for v in c)*2>len(c)
                 r['majority']=mean([maj(V[j,'single',i,'good']) for i in clean]+[not maj(V[j,'single',i,'bad']) for i in clean])
-                r['one_call']=mean([V[j,'single',i,'good'][0]=='PASS' for i in clean]+[V[j,'single',i,'bad'][0]=='FAIL' for i in clean])
+                r['one_call']=mean([1-per[i]['false_reject'] for i in clean]+[1-per[i]['false_accept'] for i in clean])   # average over the five calls
             out[f'{j}|{arm}']=r
             print(f"\n{j} {arm}: {r['calls']} calls, {r['unparsed']} unparsed, {r['tests']['n']} pairs, {r['checked']['n']} after the check", {k:round(r[k],3) for k in('reject_proven','majority','one_call') if k in r})
             for k in r['tests']['est']: print(f"  {k:18s} {r['tests']['est'][k]:.3f} [{r['tests']['ci'][k][0]:.3f}, {r['tests']['ci'][k][1]:.3f}]   checked {r['checked']['est'][k]:.3f} [{r['checked']['ci'][k][0]:.3f}, {r['checked']['ci'][k][1]:.3f}]")
