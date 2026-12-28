@@ -1,0 +1,60 @@
+# Shows an approved piece on its date. Plain script, no AI, no secrets.
+# A piece gets here only through a merge to main, which happens on Tawhid's yes.
+name: Publish due pieces
+
+on:
+  schedule:
+    - cron: "3,33 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-due
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Release what is due
+        id: due
+        run: |
+          python3 .github/scripts/publish_due.py | sed '/^$/d' > "$RUNNER_TEMP/released"
+          cat "$RUNNER_TEMP/released"
+          echo "count=$(wc -l < "$RUNNER_TEMP/released")" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and ask Pages for a build
+        if: steps.due.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish on date: $(paste -sd' ' "$RUNNER_TEMP/released")"
+          git push origin HEAD:main
+          # A push made with this token does not start a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Check each page is live
+        if: steps.due.outputs.count != '0'
+        run: |
+          while read -r url; do
+            for try in $(seq 1 40); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "https://rahman-tawhid.github.io$url?t=$(date +%s)")
+              [ "$code" = 200 ] && echo "live: $url" && break
+              [ "$try" = 40 ] && echo "::error::$url is not live after 10 minutes" && exit 1
+              sleep 15
+            done
+          done < "$RUNNER_TEMP/released"
+
+      - name: Report a waiting piece that cannot be released
+        if: always()
+        run: python3 .github/scripts/publish_due.py --check
