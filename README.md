@@ -25,3 +25,22 @@ Open http://localhost:8000/ at desktop width and at 375px. Click each filter chi
 4. Never type a count. The numbers in the filter chips are counted from the cards when the page loads, and the Latest tag moves by itself.
 
 A new category needs a chip in the filter row (`<button class="chip" data-filter="...">`) with the same value as the cards' `data-cat`. The address hash follows the chip, for example `/#visual-stories`.
+
+## Publishing on a date
+
+An approved piece can be merged before its date. It waits in `_scheduled/<name>/`, a folder GitHub Pages does not serve, and a GitHub Action moves it onto the site when its time comes.
+
+1. Put the page and its images in `_scheduled/<name>/files/`, at the paths they will have on the site, for example `files/work/<page>.html`.
+2. Put the homepage card, one `<a class="item">` element, in `_scheduled/<name>/card.html`. Use the publish date as its `data-date`. Use `class="item wide"`, which fills its own row, so the cards around it keep their places. A new glyph goes in `index.html` in the same pull request.
+3. Write `_scheduled/<name>/publish.json`:
+
+   ```json
+   {"at": "2027-01-07T18:30:00+05:30", "url": "/work/<page>.html", "shelf": "series"}
+   ```
+
+   `shelf` is the `id` of the homepage section the card goes in.
+4. Run `python3 .github/scripts/publish_due.py --check`, then merge on approval.
+
+The Action looks twice an hour, so a page appears within about half an hour of its time, later if GitHub is busy. It commits to `main`, asks Pages for a build and checks that the page opens; if anything fails, the run turns red. To hold a piece, change its date or remove its folder. The repository is public, so a waiting piece can be read in the source before its date.
+
+Tests: `python3 -m unittest discover -s .github/scripts`
