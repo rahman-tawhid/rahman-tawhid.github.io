@@ -12,14 +12,18 @@ A waiting piece is one folder:
 GitHub Pages does not serve folders whose name starts with an underscore.
 
     publish_due.py --check   test every waiting piece, change nothing
+    publish_due.py --next    print the seconds until the next release within a day
     publish_due.py           release what is due and print the address of each
 """
 import json
+import math
 import re
 import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+DAY = 24 * 60 * 60
 
 
 def load(folder, root):
@@ -65,17 +69,31 @@ def add_card(home, piece):
     return home[:start.end()] + "      " + piece["card"] + "\n" + home[start.end():]
 
 
-def run(root, now, check=False):
-    """Release what is due. Returns (addresses released, problems found)."""
-    index = root / "index.html"
-    waiting, problems, released = [], [], []
+def pieces(root):
+    """Return (pieces that can be released, problems found)."""
+    waiting, problems = [], []
     for folder in sorted((root / "_scheduled").glob("*/")):
         try:
             piece = load(folder, root)
-            add_card(index.read_text(encoding="utf-8"), piece)
+            add_card((root / "index.html").read_text(encoding="utf-8"), piece)
             waiting.append(piece)
         except ValueError as err:
             problems.append(str(err))
+    return waiting, problems
+
+
+def seconds_to_next(root, now):
+    """Seconds until the next release, 0 if one is due, None if none is within a day."""
+    left = [(piece["at"] - now).total_seconds() for piece in pieces(root)[0]]
+    left = [s for s in left if s <= DAY]
+    return max(0, math.ceil(min(left))) if left else None
+
+
+def run(root, now, check=False):
+    """Release what is due. Returns (addresses released, problems found)."""
+    index = root / "index.html"
+    released = []
+    waiting, problems = pieces(root)
     # Oldest first, so the newest card ends up on top.
     for piece in sorted(waiting, key=lambda p: p["at"]):
         if check:
@@ -101,6 +119,10 @@ def run(root, now, check=False):
 
 
 if __name__ == "__main__":
+    if "--next" in sys.argv:
+        seconds = seconds_to_next(Path.cwd(), datetime.now(timezone.utc))
+        print("" if seconds is None else seconds)
+        sys.exit(0)
     done, wrong = run(Path.cwd(), datetime.now(timezone.utc), check="--check" in sys.argv)
     print("\n".join(done))
     for line in wrong:

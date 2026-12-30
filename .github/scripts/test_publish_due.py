@@ -6,7 +6,7 @@ import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from publish_due import run
+from publish_due import run, seconds_to_next
 
 ROOT = Path(__file__).resolve().parents[2]
 AT = datetime.fromisoformat("2027-01-07T18:30:00+05:30")
@@ -63,6 +63,16 @@ class PublishDue(unittest.TestCase):
         self.piece("b-older", AT - timedelta(days=1))
         self.assertEqual(run(self.root, AT)[0], ["/work/b-older.html", "/work/a-newer.html"])
         self.assertLess(self.home().index("a-newer"), self.home().index("b-older"))
+
+    def test_next_release_within_a_day(self):
+        self.assertIsNone(seconds_to_next(self.root, AT))
+        self.piece("a-later", AT + timedelta(hours=2))
+        self.piece("b-first", AT)
+        self.piece("c-broken", AT - timedelta(hours=1), shelf="nowhere")
+        self.assertIsNone(seconds_to_next(self.root, AT - timedelta(hours=25)))
+        self.assertEqual(seconds_to_next(self.root, AT - timedelta(hours=3)), 10800)
+        self.assertEqual(seconds_to_next(self.root, AT - timedelta(milliseconds=1)), 1)
+        self.assertEqual(seconds_to_next(self.root, AT + timedelta(minutes=5)), 0)
 
     def test_check_changes_nothing(self):
         folder = self.piece()

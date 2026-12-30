@@ -41,6 +41,6 @@ An approved piece can be merged before its date. It waits in `_scheduled/<name>/
    `shelf` is the `id` of the homepage section the card goes in.
 4. Run `python3 .github/scripts/publish_due.py --check`, then merge on approval.
 
-The Action looks twice an hour, so a page appears within about half an hour of its time, later if GitHub is busy. It commits to `main`, asks Pages for a build and checks that the page opens; if anything fails, the run turns red. To hold a piece, change its date or remove its folder. The repository is public, so a waiting piece can be read in the source before its date.
+The Action starts on the merge and several times a day after it. A run that finds a piece due within a day waits for its minute, so the page appears a few minutes after its time. It commits to `main`, asks Pages for a build and checks that the page opens; if anything fails, the run turns red. To hold a piece, change its date or remove its folder. The repository is public, so a waiting piece can be read in the source before its date.
 
 Tests: `python3 -m unittest discover -s .github/scripts`
