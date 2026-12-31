@@ -1,0 +1,104 @@
+{
+ "HumanEval/44": {
+  "call": "change_base(0, 2)",
+  "want": "'0'",
+  "kind": "ordinary",
+  "got": "''"
+ },
+ "HumanEval/76": {
+  "call": "is_simple_power(-8, -2)",
+  "want": "True",
+  "kind": "ordinary",
+  "got": "False"
+ },
+ "HumanEval/91": {
+  "call": "is_bored('I, for one, agree.')",
+  "want": "1",
+  "kind": "ordinary",
+  "got": "0"
+ },
+ "HumanEval/95": {
+  "call": "check_dict_case({'a': 1, 'b': 2, 'C': 3})",
+  "want": "False",
+  "kind": "ordinary",
+  "got": "True"
+ },
+ "HumanEval/97": {
+  "call": "multiply(-14, 5)",
+  "want": "20",
+  "kind": "ordinary",
+  "got": "30"
+ },
+ "HumanEval/122": {
+  "call": "add_elements([-12, 5], 2)",
+  "want": "-7",
+  "kind": "ordinary",
+  "got": "5"
+ },
+ "HumanEval/124": {
+  "call": "valid_date('01-31-2000')",
+  "want": "True",
+  "kind": "ordinary",
+  "got": "False"
+ },
+ "HumanEval/125": {
+  "call": "split_words('Hello\\tworld')",
+  "want": "['Hello', 'world']",
+  "kind": "ordinary",
+  "got": "5"
+ },
+ "HumanEval/140": {
+  "call": "fix_spaces('a  ')",
+  "want": "'a__'",
+  "kind": "ordinary",
+  "got": "'a_'"
+ },
+ "HumanEval/141": {
+  "call": "file_name_check('\\u00e9.txt')",
+  "want": "'No'",
+  "kind": "ordinary",
+  "got": "'Yes'"
+ },
+ "HumanEval/150": {
+  "call": "x_or_y(0, 34, 12)",
+  "want": "12",
+  "kind": "ordinary",
+  "got": "34"
+ },
+ "HumanEval/151": {
+  "call": "double_the_difference([1e-07])",
+  "want": "0",
+  "kind": "ordinary",
+  "got": "9.999999999999998e-15"
+ },
+ "HumanEval/77": {
+  "call": "iscube((10 ** 17 + 3) ** 3)",
+  "want": "True",
+  "kind": "large number",
+  "got": "False"
+ },
+ "HumanEval/99": {
+  "call": "closest_integer('123456789012345678901')",
+  "want": "123456789012345678901",
+  "kind": "large number",
+  "got": "123456789012345683968"
+ },
+ "HumanEval/103": {
+  "call": "rounded_avg(2 ** 53 + 1, 2 ** 53 + 1)",
+  "want": "bin(2 ** 53 + 1)",
+  "kind": "large number",
+  "got": "'0b100000000000000000000000000000000000000000000000000000'"
+ },
+ "HumanEval/123": {
+  "call": "get_odd_collatz(2 ** 60 + 2)[-1] % 2 == 1 and max(get_odd_collatz(2 ** 60 + 2)) >= 2 ** 59 + 1",
+  "want": "True",
+  "kind": "large number",
+  "got": "False"
+ },
+ "HumanEval/144": {
+  "call": "simplify('100000000000000001/2', '1/1')",
+  "want": "False",
+  "kind": "large number",
+  "got": "True"
+ }
+}

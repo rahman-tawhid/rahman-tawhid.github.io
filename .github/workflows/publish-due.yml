@@ -38,7 +38,7 @@ jobs:
             git pull -q --ff-only
             left=$(python3 .github/scripts/publish_due.py --next)
             [ "${left:-0}" -gt 0 ] || break
-            if [ "$SECONDS" -ge 18000 ]; then
+            if [ "$SECONDS" -ge 60 ]; then
               gh workflow run publish-due.yml --ref "$GITHUB_REF_NAME"
               break
             fi
@@ -67,7 +67,7 @@ jobs:
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
 
       - name: Check each page is live
-        if: steps.due.outputs.count != '0' && github.ref_name == 'main'
+        if: steps.due.outputs.count != '0'
         run: |
           while read -r url; do
             for try in $(seq 1 40); do
@@ -76,7 +76,7 @@ jobs:
               [ "$try" = 40 ] && echo "::error::$url is not live after 10 minutes" && exit 1
               sleep 15
             done
-          done < "$RUNNER_TEMP/released"
+          done <<< /work/agent-readiness-commercial-web.html
 
       - name: Report a waiting piece that cannot be released
         if: always()
