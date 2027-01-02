@@ -1,0 +1,83 @@
+# Shows an approved piece on its date. Plain script, no AI, no secrets.
+# A piece gets here only through a merge to main, which happens on Tawhid's yes.
+name: Publish due pieces
+
+# GitHub starts scheduled runs hours late, so a run that finds a piece due within
+# a day waits for its minute, and starts a new run if the wait passes five hours.
+# Run by hand on another branch, it rehearses there and leaves main alone.
+on:
+  schedule:
+    - cron: "3,33 * * * *"
+  push:
+    branches: [main]
+    paths: ["_scheduled/**"]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-due-${{ github.ref_name }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Wait for the next piece
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while :; do
+            git pull -q --ff-only
+            left=$(python3 .github/scripts/publish_due.py --next)
+            [ "${left:-0}" -gt 0 ] || break
+            if [ "$SECONDS" -ge 18000 ]; then
+              gh workflow run publish-due.yml --ref "$GITHUB_REF_NAME"
+              break
+            fi
+            echo "$(date -u +%H:%M:%S) next release in $left seconds"
+            sleep $(( left < 300 ? left : 300 ))
+          done
+
+      - name: Release what is due
+        id: due
+        run: |
+          python3 .github/scripts/publish_due.py | sed '/^$/d' > "$RUNNER_TEMP/released"
+          cat "$RUNNER_TEMP/released"
+          echo "count=$(wc -l < "$RUNNER_TEMP/released")" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and ask Pages for a build
+        if: steps.due.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish on date: $(paste -sd' ' "$RUNNER_TEMP/released")"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          # A push made with this token does not start a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Check each page is live
+        if: steps.due.outputs.count != '0' && github.ref_name == 'main'
+        run: |
+          while read -r url; do
+            for try in $(seq 1 40); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "https://rahman-tawhid.github.io$url?t=$(date +%s)")
+              [ "$code" = 200 ] && echo "live: $url" && break
+              [ "$try" = 40 ] && echo "::error::$url is not live after 10 minutes" && exit 1
+              sleep 15
+            done
+          done < "$RUNNER_TEMP/released"
+
+      - name: Report a waiting piece that cannot be released
+        if: always()
+        run: python3 .github/scripts/publish_due.py --check
